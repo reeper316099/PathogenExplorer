@@ -59,7 +59,8 @@ describe("Go ↔ frontend contract", () => {
 describe("router", () => {
   it("round-trips every route", () => {
     const routes: Route[] = [
-      { name: "home" },
+      { name: "home", folder: "" },
+      { name: "home", folder: "f12" },
       { name: "about" },
       { name: "taxon", id: 562, tab: "genome" },
       { name: "search", q: "baker's yeast & co", group: "fungus" },
@@ -67,7 +68,8 @@ describe("router", () => {
     for (const r of routes) expect(parseRoute(formatRoute(r))).toEqual(r);
   });
   it("rejects bad IDs, tabs and groups", () => {
-    expect(parseRoute("#/taxon/-5")).toEqual({ name: "home" });
+    expect(parseRoute("#/taxon/-5")).toEqual({ name: "home", folder: "" });
+    expect(parseRoute("#/folder/../x")).toEqual({ name: "home", folder: "" });
     expect(parseRoute("#/taxon/562/drop")).toEqual({ name: "taxon", id: 562, tab: "overview" });
     expect(parseRoute("#/search?q=x&group=plants")).toEqual({ name: "search", q: "x", group: "" });
   });

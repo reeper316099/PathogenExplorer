@@ -7,6 +7,15 @@
 //     down, a stale cache entry (if any) is returned and marked Stale, so the UI can say
 //     "Offline — showing data from 3 days ago". Without a stale entry the error is returned.
 //  4. In forced offline mode the network is never touched.
+//
+// Two optional context values change this per call:
+//   - WithTag(ctx, tag) records which saved organism used each cached response (see cache tags).
+//   - WithRefresh(ctx) skips rule 1, so the network is asked even for fresh entries (the
+//     dashboard's Refresh button). Rule 3 still applies: if that fails, the saved copy is kept
+//     and returned as stale, never thrown away.
+//
+// WithTracker(ctx, t) counts what happened, so a caller can say "refreshed" or "kept the saved
+// copy because the network failed".
 package fetch
 
 import (
@@ -37,6 +46,53 @@ type Result struct {
 	Stale     bool
 	// NetErr is the network failure that forced a stale answer (nil otherwise).
 	NetErr error
+}
+
+// ctxKey is the private type for this package's context values.
+type ctxKey int
+
+const (
+	tagKey ctxKey = iota
+	refreshKey
+	trackerKey
+)
+
+// WithTag returns a context whose fetches are tagged (in the cache) with tag.
+func WithTag(ctx context.Context, tag string) context.Context {
+	return context.WithValue(ctx, tagKey, tag)
+}
+
+// WithRefresh returns a context whose fetches skip fresh cache entries and ask the network.
+func WithRefresh(ctx context.Context) context.Context {
+	return context.WithValue(ctx, refreshKey, true)
+}
+
+// Tracker counts the outcomes of the fetches made with its context. Safe for concurrent use.
+type Tracker struct {
+	Network   atomic.Int64 // answered by the network
+	Cached    atomic.Int64 // answered by a fresh cache entry
+	KeptStale atomic.Int64 // network failed; the saved (stale) copy was returned instead
+}
+
+// WithTracker returns a context whose fetches are counted in t.
+func WithTracker(ctx context.Context, t *Tracker) context.Context {
+	return context.WithValue(ctx, trackerKey, t)
+}
+
+// tracker returns the context's Tracker, or a throwaway one.
+func tracker(ctx context.Context) *Tracker {
+	if t, ok := ctx.Value(trackerKey).(*Tracker); ok && t != nil {
+		return t
+	}
+	return &Tracker{}
+}
+
+// tag applies the context's tag (if any) to key. Tagging only feeds the dashboard's size
+// figures, so a failure is not allowed to fail the fetch.
+func (f *Fetcher) tag(ctx context.Context, key string) {
+	if t, ok := ctx.Value(tagKey).(string); ok && t != "" {
+		_ = f.cache.Tag(key, t) // best effort: see comment above
+	}
 }
 
 // Doer is the part of netlayer.Client that fetch needs; tests substitute a fake.
@@ -73,13 +129,19 @@ func (f *Fetcher) Get(ctx context.Context, source string, req netlayer.Request) 
 		return Result{}, errors.New("fetch: unknown source " + source)
 	}
 	key := cache.Key(req.Method, req.URL, req.Body)
+	tr := tracker(ctx)
+	refresh, _ := ctx.Value(refreshKey).(bool)
 	entry, have := f.cache.Get(key)
-	if have && entry.Fresh {
+	if have && entry.Fresh && !refresh {
+		f.tag(ctx, key)
+		tr.Cached.Add(1)
 		return Result{Body: entry.Body, FetchedAt: entry.StoredAt, FromCache: true}, nil
 	}
 	if f.offline.Load() {
 		if have {
-			return Result{Body: entry.Body, FetchedAt: entry.StoredAt, FromCache: true, Stale: true}, nil
+			f.tag(ctx, key)
+			tr.KeptStale.Add(1)
+			return Result{Body: entry.Body, FetchedAt: entry.StoredAt, FromCache: true, Stale: !entry.Fresh}, nil
 		}
 		return Result{}, &netlayer.Error{Kind: netlayer.KindNetworkDown, Err: errors.New("offline mode is on and nothing is cached")}
 	}
@@ -88,17 +150,21 @@ func (f *Fetcher) Get(ctx context.Context, source string, req netlayer.Request) 
 	if err != nil {
 		f.lastNetDown.Store(netlayer.KindOf(err) == netlayer.KindNetworkDown)
 		if have && staleAllowed(netlayer.KindOf(err)) {
-			return Result{Body: entry.Body, FetchedAt: entry.StoredAt, FromCache: true, Stale: true, NetErr: err}, nil
+			f.tag(ctx, key)
+			tr.KeptStale.Add(1)
+			return Result{Body: entry.Body, FetchedAt: entry.StoredAt, FromCache: true, Stale: !entry.Fresh, NetErr: err}, nil
 		}
 		return Result{}, err
 	}
 	f.lastNetDown.Store(false)
+	tr.Network.Add(1)
 	if perr := f.cache.Put(key, cache.Item{Method: req.Method, URL: req.URL, Source: source, Body: resp.Body, TTL: ttl}); perr != nil {
 		// The answer is still good; failing to cache it only costs a refetch later.
 		// Returning it with the error joined would force every caller to special-case this,
 		// so the error is surfaced through the result instead.
 		return Result{Body: resp.Body, FetchedAt: resp.FetchedAt, NetErr: perr}, nil
 	}
+	f.tag(ctx, key)
 	return Result{Body: resp.Body, FetchedAt: resp.FetchedAt}, nil
 }
 

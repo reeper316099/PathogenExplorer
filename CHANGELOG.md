@@ -2,6 +2,39 @@
 
 All notable changes to PathogenExplorer. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.0]
+
+### What's new
+
+- **My organisms: a dashboard of everything you've opened.** Click the PathogenExplorer logo to get
+  there. Every organism you open is saved automatically (no longer just the last 20) and shown as a
+  card:
+  - when you saved it, when you last opened it, and when its data was downloaded;
+  - its coverage ("12 of 19 fields found");
+  - **how much space its saved data uses**, including how much it shares with other organisms;
+  - an **Out of date** label when a source's data has aged. Nothing is refreshed or deleted behind
+    your back; you press **Refresh** when you want new data. If the network fails during a refresh,
+    the saved copy is kept.
+- **Folders, like a file manager.** Make folders and folders inside folders (up to 6 levels), with a
+  clickable path at the top. An organism can be in several folders at once, or in none. Move things
+  with **Move to…**, the **Folders…** checklist, or by **dragging** onto a folder or onto a step of
+  the path.
+- **Safe deleting.** Deleting an organism takes two clicks and removes its saved data, but never data
+  another saved organism still uses. Deleting a folder asks first: "Delete folder only" keeps every
+  organism; "Delete folder and everything inside" names the organisms it would remove.
+- **Browse and Compare buttons in the header.** In 0.1.x the Browse view (groups, curated lists,
+  lineage tree) had no way in from the interface, and Compare was only reachable from a profile.
+- The header logo is now the app's own mark.
+
+### Under the hood
+
+- The cache records which saved organism used each response, in a separate index file, so sizes and
+  deletes are exact.
+- The saved-organisms file moves to version 2. Your existing recents and favorites are upgraded
+  automatically, all at the top level.
+- Three new bound methods (21 in total), each validated in Go: `GetDashboard`, `EditLibrary`,
+  `RefreshOrganism`.
+
 ## [0.1.1]
 
 ### What's new

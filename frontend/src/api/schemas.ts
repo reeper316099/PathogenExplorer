@@ -306,6 +306,55 @@ export const LibrarySchema = z.object({
 });
 export type Library = z.infer<typeof LibrarySchema>;
 
+/** A folder on the dashboard (a label; organisms can be in several). */
+export const FolderSchema = z.object({
+  id: z.string().regex(/^f[0-9]{1,6}$/),
+  name: z.string().min(1),
+  parentId: z.string(),
+});
+export type Folder = z.infer<typeof FolderSchema>;
+
+const count = z.number().int().nonnegative();
+
+/** A saved organism on the dashboard, with what it occupies in the cache. */
+export const DashboardItemSchema = LibraryItemSchema.extend({
+  firstViewedAt: z.string(),
+  favorite: z.boolean(),
+  folderIds: list(z.string()),
+  filled: count,
+  applicable: count,
+  bytes: count,
+  sharedBytes: count,
+  entries: count,
+  dataFrom: z.string(),
+  outOfDate: z.boolean(),
+});
+export type DashboardItem = z.infer<typeof DashboardItemSchema>;
+
+/** AppService.GetDashboard / EditLibrary. */
+export const DashboardSchema = z.object({
+  items: list(DashboardItemSchema),
+  folders: list(FolderSchema),
+  cacheBytes: count,
+  cacheMax: z.number().int().positive(),
+  limits: z.object({ maxDepth: z.number().int().positive(), maxFolderName: z.number().int().positive() }),
+});
+export type Dashboard = z.infer<typeof DashboardSchema>;
+
+/** AppService.RefreshOrganism. */
+export const RefreshResultSchema = z.object({ item: DashboardItemSchema, refreshed: count, kept: count });
+export type RefreshResult = z.infer<typeof RefreshResultSchema>;
+
+/** One change sent to AppService.EditLibrary (Go validates every field again). */
+export type LibraryOp =
+  | { kind: "createFolder"; parentId: string; name: string }
+  | { kind: "renameFolder"; folderId: string; name: string }
+  | { kind: "moveFolder"; folderId: string; parentId: string }
+  | { kind: "deleteFolder"; folderId: string; withContents: boolean }
+  | { kind: "setItemFolders"; taxonId: number; folderIds: string[] }
+  | { kind: "moveItem"; taxonId: number; from: string; to: string }
+  | { kind: "deleteItems"; taxonIds: number[] };
+
 /** The typed error Go puts in a rejected call's `cause`. */
 export const APIErrorSchema = z.object({
   kind: z.string(),

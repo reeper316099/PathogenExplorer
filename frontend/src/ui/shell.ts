@@ -7,6 +7,7 @@ import { navigate, parseRoute, type Route } from "../router";
 import { aboutView } from "./aboutView";
 import { BrowseView } from "./browseView";
 import { CompareView } from "./compareView";
+import { DashboardView } from "./dashboardView";
 import { el } from "./dom";
 import { ProfileView } from "./profileView";
 import { Rail } from "./rail";
@@ -33,6 +34,7 @@ export class Shell {
   private readonly profileView: ProfileView;
   private readonly compareView: CompareView;
   private readonly browseView: BrowseView;
+  private readonly dashboardView: DashboardView;
   private resolved: Resolved = "light";
   private lastCommand: { cmd: MenuCommand; at: number } | undefined;
   private debounce: number | undefined;
@@ -56,6 +58,9 @@ export class Shell {
       },
     });
     this.browseView = new BrowseView(backend);
+    this.dashboardView = new DashboardView(backend, () => {
+      void this.rail.refresh();
+    });
     this.compareView = new CompareView(backend, (m) => {
       this.status.flash(m, 6000);
     });
@@ -127,18 +132,19 @@ export class Shell {
     });
     const home = el(
       "button",
-      { type: "button", class: "brand", "aria-label": "PathogenExplorer home" },
-      el("span", { class: "brand-mark", "aria-hidden": "true" }),
+      { type: "button", class: "brand", "aria-label": "PathogenExplorer home: my saved organisms" },
+      brandMark(),
       "PathogenExplorer",
     );
     home.addEventListener("click", () => {
-      navigate({ name: "home" });
+      navigate({ name: "home", folder: "" });
     });
     const header = el(
       "header",
       { class: "top-bar" },
       home,
       el("div", { class: "search-wrap", role: "search" }, this.search),
+      el("nav", { class: "top-nav", "aria-label": "Sections" }, browseButton, compareButton),
       aboutButton,
       themeButton,
     );
@@ -183,29 +189,34 @@ export class Shell {
     switch (r.name) {
       case "home":
         this.profileView.cancel();
+        this.searchView.cancel();
         this.search.value = "";
-        this.searchView.show("", "");
-        this.workspace.replaceChildren(this.searchView.root);
+        this.dashboardView.show(r.folder);
+        this.workspace.replaceChildren(this.dashboardView.root);
         return;
       case "search":
         this.profileView.cancel();
+        this.dashboardView.cancel();
         if (document.activeElement !== this.search) this.search.value = r.q;
         this.searchView.show(r.q, r.group);
         this.workspace.replaceChildren(this.searchView.root);
         return;
       case "taxon":
         this.searchView.cancel();
+        this.dashboardView.cancel();
         this.profileView.show(r.id, r.tab, this.rail.favorites);
         this.workspace.replaceChildren(this.profileView.root);
         return;
       case "compare":
         this.searchView.cancel();
+        this.dashboardView.cancel();
         this.profileView.cancel();
         this.compareView.show(r.a, r.b, this.rail.known);
         this.workspace.replaceChildren(this.compareView.root);
         return;
       case "browse":
         this.searchView.cancel();
+        this.dashboardView.cancel();
         this.profileView.cancel();
         this.browseView.show(r.tab);
         this.workspace.replaceChildren(this.browseView.root);
@@ -265,4 +276,36 @@ export class Shell {
     if (r.ok) this.status.update(r.value);
     else this.status.showError(r.error.message);
   }
+}
+
+/** brandMark is the app icon's glyph (a magnifier over a rod-shaped bacterium), drawn in white. */
+function brandMark(): SVGSVGElement {
+  const ns = "http://www.w3.org/2000/svg";
+  const make = (tag: string, attrs: Record<string, string>): SVGElement => {
+    const n = document.createElementNS(ns, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    return n;
+  };
+  const svg = make("svg", {
+    viewBox: "150 150 720 720",
+    class: "brand-mark",
+    "aria-hidden": "true",
+    focusable: "false",
+  });
+  const g = make("g", { fill: "none", stroke: "currentColor", "stroke-linecap": "round" });
+  g.append(
+    make("circle", { cx: "452", cy: "452", r: "262", "stroke-width": "72" }),
+    make("path", { d: "M650 650 L812 812", "stroke-width": "110" }),
+  );
+  const cell = make("rect", {
+    x: "315",
+    y: "380",
+    width: "310",
+    height: "120",
+    rx: "60",
+    fill: "currentColor",
+    transform: "rotate(-35 470 440)",
+  });
+  svg.append(g, cell);
+  return svg as SVGSVGElement;
 }

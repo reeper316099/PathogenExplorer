@@ -1,12 +1,12 @@
 {
 	"fixed": {
-		"file_version": "0.1.1",
-		"product_version": "0.1.1"
+		"file_version": "0.2.0",
+		"product_version": "0.2.0"
 	},
 	"info": {
 		"0409": {
-			"FileVersion": "0.1.1",
-			"ProductVersion": "0.1.1",
+			"FileVersion": "0.2.0",
+			"ProductVersion": "0.2.0",
 			"CompanyName": "PathogenExplorer contributors",
 			"FileDescription": "Educational desktop reference for infectious organisms, with the source of every fact shown",
 			"LegalCopyright": "(c) 2026 PathogenExplorer contributors. Code MIT; data belongs to its providers.",

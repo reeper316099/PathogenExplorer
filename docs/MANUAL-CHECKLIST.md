@@ -60,6 +60,24 @@ For each organism: search it, open the profile, and check:
       cache and the status bar says offline. A new organism shows a clear offline message
 - [ ] **Clear cache** in Settings, then reopen a profile. It loads again from the network
 
+## 3b. My organisms dashboard (about 10 min)
+
+- [ ] Click the **PathogenExplorer logo**: the dashboard lists every organism you opened in step 2,
+      most recent first, each with a size, coverage and "Saved" date
+- [ ] The cache total in the dashboard header roughly matches the status bar
+- [ ] **New folder** → "Respiratory"; open it; inside it make "Viral"; the path at the top reads
+      "All organisms › Respiratory › Viral" and each step takes you back
+- [ ] Drag SARS-CoV-2 onto "Respiratory"; use **Folders…** to also put it in a second folder; it
+      shows in both
+- [ ] **Move to…** on "Respiratory" greys out itself and "Viral"
+- [ ] **Refresh** an organism: the message says how many responses were downloaded. Turn Wi-Fi off
+      and Refresh again: it says the saved data was kept, and the card is unchanged
+- [ ] **Delete…** on a folder lists the organisms "everything inside" would remove; "Delete folder
+      only" keeps them all
+- [ ] Delete one organism (two clicks); the dashboard total goes down; reopening it downloads again
+- [ ] Quit and reopen the app: folders and saved organisms are still there
+- [ ] Upgrading from 0.1.x: your old recents and favorites appear on the dashboard
+
 ## 4. Per-OS rendering
 
 - [ ] Fonts, colors, scrollbars and the header gradient look reasonable. Small differences from the

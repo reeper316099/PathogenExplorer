@@ -17,6 +17,7 @@ available".
 |---|---|
 | ![Search with a choice for "yeast"](docs/screenshots/02-search-yeast-light.png) | ![Genome tab for SARS-CoV-2](docs/screenshots/05-sarscov2-genome-dark.png) |
 | ![Sources drawer](docs/screenshots/09-sources-drawer-light.png) | ![Lineage tree](docs/screenshots/17-lineage-tree-dark.png) |
+| ![My organisms dashboard with folders](docs/screenshots/20-dashboard-light.png) | ![Inside a folder](docs/screenshots/21-dashboard-folder-dark.png) |
 
 All screenshots, in light and dark: [docs/screenshots](docs/screenshots).
 
@@ -59,6 +60,11 @@ Full steps, checksums and Linux notes: [docs/INSTALL.md](docs/INSTALL.md).
 - **Browse** 145 organisms from official WHO and CDC priority lists, by group or by list, or as an
   interactive **lineage tree**.
 - **Export** a profile as JSON (with full provenance), or print / save it as PDF.
+- **My organisms dashboard** (click the logo). Every organism you open is saved automatically and
+  shown as a card with its size on disk, coverage, when its data was downloaded and an "Out of
+  date" label when a source's data has aged. Organize them in **nested folders** (up to 6 levels;
+  one organism can be in several), by menu or drag and drop. Refresh or delete each one; deleting a
+  folder asks whether to keep its organisms and names any it would delete.
 - **Offline-friendly.** Anything you've opened is cached and works without internet.
 - **Light and dark themes.** Full keyboard navigation; contrast and colorblind-safe colors are
   tested.
@@ -70,7 +76,7 @@ Full steps, checksums and Linux notes: [docs/INSTALL.md](docs/INSTALL.md).
  │  TypeScript UI  ·  strict CSP: loads nothing from the internet  ·  zod checks every   │
  │  reply from Go                                                                        │
  └───────────────────────────────────────┬──────────────────────────────────────────────┘
-                                         │  18 bound Go methods (typed, generated bindings)
+                                         │  21 bound Go methods (typed, generated bindings)
  ┌───────────────────────────────────────▼──────────────────────────────────────────────┐
  │  Go back end                                                                          │
  │   resolve:  whatever you typed ─► one NCBI taxon ID (handles renames, merges, typos)  │
@@ -126,8 +132,8 @@ More detail:
 |---|---|
 | Fact spot-check against **independent** sources (NCBI E-utilities, the Wikidata entity API, G+C counted from the genome files), 11 organisms across 5 groups | **88 comparisons, 0 mismatches** (3 issues found on the first run, all fixed) |
 | Live smoke test, 18 organisms + merged and deleted IDs | **All PASS**, 0 schema-drift entries |
-| Go tests with the race detector | 20 packages pass; **85.3%** coverage (merge 98.1%, search 95.8%, netlayer 85.3%) |
-| Frontend | Vitest **68/68**; Playwright **55/55** (UI flows, screenshots, print layout) |
+| Go tests with the race detector | 21 packages pass; **86.4%** of `internal/` covered, counting every test (`-coverpkg=./internal/...`). Some packages are mostly tested from others: `merge` is 80.6% from its own unit tests and 98.1% with the profile integration tests; `resolve` is tested only through search and app tests |
+| Frontend | Vitest **79/79**; Playwright **23/23** UI flows (incl. the dashboard and drag and drop) plus **44** light/dark screenshots and the print layout |
 | CI on Ubuntu 24.04, Windows Server 2025, macOS 15 | Lint, tests and builds pass on all three |
 | First profile load, empty cache (live) | 3.2–5.6 s (set by polite rate limits) |
 | Same profile from cache | 20–91 ms |
@@ -182,7 +188,7 @@ through [docs/MANUAL-CHECKLIST.md](docs/MANUAL-CHECKLIST.md).
 
 - The web view has a **strict content security policy**: no remote scripts, styles, images or
   connections.
-- Go exposes exactly **18 methods** to the UI (a test enforces the list), and validates every
+- Go exposes exactly **21 methods** to the UI (a test enforces the list), and validates every
   argument.
 - Network access is limited to an **allowlist of 5 HTTPS hosts**, with size caps and safe redirects.
   External links open in your browser only if they're on a separate link allowlist.

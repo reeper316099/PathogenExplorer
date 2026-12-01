@@ -6,12 +6,15 @@ import type {
   Browse,
   TreeNode,
   Comparison,
+  Dashboard,
   Group,
   Library,
+  LibraryOp,
   MenuCommand,
   NetRetryEvent,
   NetStatus,
   Profile,
+  RefreshResult,
   SearchResult,
   Theme,
   UISettings,
@@ -56,6 +59,12 @@ export interface Backend {
   printProfile(): Promise<Result<null>>;
   getLibrary(): Promise<Result<Library>>;
   toggleFavorite(taxonId: number): Promise<Result<boolean>>;
+  /** The home dashboard: saved organisms with sizes, and folders. */
+  getDashboard(): Promise<Result<Dashboard>>;
+  /** Applies one folder or organism change; resolves to the updated dashboard. */
+  editLibrary(op: LibraryOp): Promise<Result<Dashboard>>;
+  /** Downloads a saved organism's data again (saved copies are kept if the network fails). */
+  refreshOrganism(taxonId: number): Cancellable<RefreshResult>;
   appInfo(): Promise<Result<AppInfo>>;
   netStatus(): Promise<Result<NetStatus>>;
   setOfflineMode(on: boolean): Promise<Result<null>>;

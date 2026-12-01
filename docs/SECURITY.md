@@ -40,7 +40,7 @@ protecting are:
 
 ## Bound methods (the attack surface between UI and Go)
 
-Exactly 18 methods are exported, and `TestBoundMethodsAreExactlyTheDocumentedOnes` fails if one is
+Exactly 21 methods are exported, and `TestBoundMethodsAreExactlyTheDocumentedOnes` fails if one is
 added without updating the list. Every argument is validated in Go:
 
 | Argument | Check |
@@ -50,6 +50,8 @@ added without updating the list. Every argument is validated in Go:
 | Group | one of six known values |
 | Theme | one of three values |
 | URLs | opener allowlist |
+| Library changes (`EditLibrary`) | one of seven fixed kinds; folder IDs must match `f` + digits and exist; names 1–60 characters, no control characters, unique among siblings; nesting ≤ 6 levels and never into itself; at most 2,000 taxon IDs per request |
+| Cache tags | taxon IDs only (letters, digits, `-`, `:`; ≤ 40 characters); the tag index is a separate file, so a corrupt one only resets size figures |
 
 Errors come back as typed `APIError` values, never raw stack traces.
 
@@ -59,6 +61,8 @@ Errors come back as typed `APIError` values, never raw stack traces.
   and are capped at 5 MB. A cancelled dialog writes nothing.
 - **App data** (cache, settings, library, diagnostics) lives in the per-user OS directories with
   `0600`/`0700` permissions. Writes are atomic (temp file + rename).
+- **Deleting saved organisms** removes only cache entries tagged with them alone; responses another
+  saved organism also uses are kept.
 - **Corrupt files never crash the app:**
   - corrupt cache entries are detected by SHA-256 and deleted;
   - a corrupt settings or library file is moved aside and replaced by defaults.

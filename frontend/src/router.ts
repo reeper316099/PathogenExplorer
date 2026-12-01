@@ -12,7 +12,7 @@ export type BrowseTab = (typeof BROWSE_TABS)[number];
 
 /** Route is every screen the app can show. */
 export type Route =
-  | { name: "home" }
+  | { name: "home"; folder: string } // the dashboard; folder "" = top level
   | { name: "search"; q: string; group: Group | "" }
   | { name: "taxon"; id: number; tab: Tab }
   | { name: "compare"; a: number | null; b: number | null }
@@ -37,6 +37,8 @@ export function parseRoute(hash: string): Route {
     return { name: "search", q: params.get("q") ?? "", group: groups.has(g) ? (g as Group) : "" };
   }
   if (parts[0] === "about") return { name: "about" };
+  if (parts[0] === "folder" && parts[1] !== undefined && /^f[0-9]{1,6}$/.test(parts[1]))
+    return { name: "home", folder: parts[1] };
   if (parts[0] === "browse") {
     const t = parts[1] ?? "groups";
     return {
@@ -51,14 +53,14 @@ export function parseRoute(hash: string): Route {
     };
     return { name: "compare", a: id("a"), b: id("b") };
   }
-  return { name: "home" };
+  return { name: "home", folder: "" };
 }
 
 /** formatRoute is the inverse of parseRoute. */
 export function formatRoute(r: Route): string {
   switch (r.name) {
     case "home":
-      return "#/";
+      return r.folder ? `#/folder/${r.folder}` : "#/";
     case "about":
       return "#/about";
     case "browse":

@@ -220,6 +220,25 @@ for more than 30 s, the user sees "rate limited" instead of waiting.
 - offline, stale entries are served and labeled "showing data from N days ago". A real "not found"
   is never hidden behind stale data.
 
+**Saved organisms and their size (the dashboard).**
+- Every profile build runs with the organism's taxon ID as a *tag*. Each cache entry it reads or
+  writes gets that tag, kept in `tags.json` next to the entries.
+- An organism's size is the sum of its tagged entries. An entry with several tags (a response
+  two organisms use) is counted for each and reported as **shared**.
+- **Out of date** = at least one tagged entry is past its source's TTL. Nothing is refreshed or
+  deleted for age; the user presses Refresh.
+- **Refresh** re-asks the network even for fresh entries. If that fails, the saved copy is kept and
+  counted as "kept", never deleted.
+- **Deleting** an organism removes its tag everywhere and deletes only the entries left with no tag.
+- When NCBI has merged the requested ID into another, the tags move to the current ID.
+- LRU eviction still applies at 200 MB; an evicted organism's card says "Not saved offline".
+
+**Folders.** Labels, not containers: an organism can be in several or none (then it is shown at the
+top level). Nesting is limited to 6 levels; a folder can't move into itself; sibling names are
+unique ignoring case. "Delete folder only" moves subfolders up a level and keeps every organism
+(renaming a subfolder to "Name (2)" if it clashes). "Delete folder and everything inside" removes
+the subtree and the organisms filed in it **and nowhere else**, listing them first.
+
 ## 8. Lineage tree (`internal/browse`, `frontend/src/ui/treeLayout.ts`, written from scratch)
 
 **Data.**

@@ -34,6 +34,8 @@ import (
 //   - Search: find organisms by name, synonym, common name or taxon ID (search box).
 //   - GetProfile: load one organism's profile (profile page). Records it in Recents.
 //   - GetLibrary / ToggleFavorite: Recents and Favorites in the left rail; favorite star.
+//   - GetDashboard / EditLibrary / RefreshOrganism: the home dashboard of saved organisms with
+//     their sizes, nested folders, delete, and Refresh (see app_library.go).
 //   - AppInfo: version, platform and contacted hosts (About page).
 //   - NetStatus / SetOfflineMode / ClearCache: status bar, offline mode, Help > Clear cache.
 //   - OpenExternal: open an allowlisted https link in the system browser.
@@ -184,12 +186,12 @@ func (a *AppService) GetProfile(ctx context.Context, taxonID int64) (model.Patho
 	if err != nil {
 		return model.PathogenProfile{}, invalid("That is not a valid NCBI taxon ID.")
 	}
-	p, err := a.builder.Build(ctx, id)
+	p, err := a.buildProfile(ctx, id)
 	if err != nil {
 		return model.PathogenProfile{}, apiError(err)
 	}
-	if err := a.library.AddRecent(library.Item{TaxonID: p.TaxonID, Name: p.ScientificName.Value, Group: p.Group, Rank: p.Rank}); err != nil {
-		// The profile is still valid; failing to remember it only affects the Recents list.
+	if err := a.library.AddViewed(libraryItem(p)); err != nil {
+		// The profile is still valid; failing to save it only affects the dashboard and Recents.
 		p.Errors = append(p.Errors, model.SectionError{Section: "recents", Kind: "internal", Message: err.Error()})
 	}
 	return p, nil
@@ -277,10 +279,10 @@ func (a *AppService) buildPair(ctx context.Context, idA, idB int64) (model.Patho
 	}
 	ch := make(chan res, 1)
 	go func() {
-		p, err := a.builder.Build(ctx, tb)
+		p, err := a.buildProfile(ctx, tb)
 		ch <- res{p, err}
 	}()
-	pa, err := a.builder.Build(ctx, ta)
+	pa, err := a.buildProfile(ctx, ta)
 	rb := <-ch
 	if err != nil {
 		return model.PathogenProfile{}, model.PathogenProfile{}, apiError(err)
@@ -356,7 +358,7 @@ func (a *AppService) GetCitation(ctx context.Context, taxonID int64) (string, er
 	if err != nil {
 		return "", invalid("That is not a valid NCBI taxon ID.")
 	}
-	p, err := a.builder.Build(ctx, id)
+	p, err := a.buildProfile(ctx, id)
 	if err != nil {
 		return "", apiError(err)
 	}
@@ -369,7 +371,7 @@ func (a *AppService) ExportProfileJSON(ctx context.Context, taxonID int64) (stri
 	if err != nil {
 		return "", invalid("That is not a valid NCBI taxon ID.")
 	}
-	p, err := a.builder.Build(ctx, id)
+	p, err := a.buildProfile(ctx, id)
 	if err != nil {
 		return "", apiError(err)
 	}

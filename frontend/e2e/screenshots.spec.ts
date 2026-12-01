@@ -2,8 +2,70 @@
 // Data comes from profiles Go built from recorded API fixtures (see tools/uidata).
 import { expect, test, type Page } from "@playwright/test";
 
-const shots: { name: string; hash: string; ready: string; action?: (p: Page) => Promise<void> }[] = [
+/** organize builds a small folder layout through the UI, as a user would. */
+async function organize(p: Page): Promise<void> {
+  const make = async (name: string): Promise<void> => {
+    await p.getByRole("button", { name: "New folder" }).click();
+    await p.getByRole("textbox", { name: "New folder name" }).fill(name);
+    await p.getByRole("button", { name: "Create" }).click();
+    await expect(p.locator(".folder-card", { hasText: name })).toBeVisible();
+  };
+  await make("Respiratory");
+  await make("Parasites");
+  const into = async (organism: string, folder: string): Promise<void> => {
+    await p
+      .locator(".item-card", { hasText: organism })
+      .dragTo(p.locator(".folder-card", { hasText: folder }));
+    await expect(p.locator(".item-card", { hasText: organism })).toHaveCount(0);
+  };
+  await into("Mycobacterium tuberculosis", "Respiratory");
+  await into("Severe acute respiratory", "Respiratory");
+  await into("Plasmodium falciparum", "Parasites");
+  await into("Taenia solium", "Parasites");
+  await p.locator(".dash-status").evaluate((n) => {
+    n.textContent = "";
+  });
+}
+
+/** Organisms saved before the dashboard screenshots. */
+const SAVED = "saved=562,1280,1773,2697049,5833,5811,6204";
+
+const shots: {
+  name: string;
+  hash: string;
+  ready: string;
+  query?: string;
+  action?: (p: Page) => Promise<void>;
+}[] = [
   { name: "01-home", hash: "#/", ready: ".welcome" },
+  { name: "20-dashboard", hash: "#/", query: SAVED, ready: ".item-card", action: organize },
+  {
+    name: "21-dashboard-folder",
+    hash: "#/",
+    query: SAVED,
+    ready: ".item-card",
+    action: async (p) => {
+      await organize(p);
+      await p
+        .locator(".folder-card", { hasText: "Respiratory" })
+        .getByRole("button", { name: "Respiratory" })
+        .click();
+      await expect(p.locator(".crumb")).toHaveCount(2);
+    },
+  },
+  {
+    name: "22-dashboard-delete-folder",
+    hash: "#/",
+    query: SAVED,
+    ready: ".item-card",
+    action: async (p) => {
+      await organize(p);
+      await p
+        .locator(".folder-card", { hasText: "Parasites" })
+        .locator("summary", { hasText: "Delete…" })
+        .click();
+    },
+  },
   { name: "02-search-yeast", hash: "#/search?q=yeast", ready: "button.result" },
   { name: "03-ecoli-overview", hash: "#/taxon/562/overview", ready: ".profile-header" },
   { name: "04-ecoli-genome", hash: "#/taxon/562/genome", ready: ".data-table" },
@@ -49,7 +111,8 @@ for (const theme of ["light", "dark"] as const) {
   for (const s of shots) {
     test(`screenshot ${s.name} (${theme})`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: theme, reducedMotion: "reduce" });
-      await page.goto(`/test.html${theme === "dark" ? "?theme=dark" : ""}${s.hash}`);
+      const q = [theme === "dark" ? "theme=dark" : "", s.query ?? ""].filter(Boolean).join("&");
+      await page.goto(`/test.html${q ? `?${q}` : ""}${s.hash}`);
       await expect(page.locator(s.ready).first()).toBeVisible();
       if (s.action) await s.action(page);
       await page.waitForTimeout(150);

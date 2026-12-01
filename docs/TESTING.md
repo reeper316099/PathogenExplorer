@@ -35,6 +35,13 @@ matches the Wails build.
   - It tests, then packages for each OS, and attaches the packages plus `SHA256SUMS` to the tag's
     GitHub Release.
 
+## Coverage
+
+`go test -coverpkg=./internal/... ./internal/...` counts every test against every internal package:
+**86.4%** (2026-12-01). A plain `go test -cover` reports each package's own tests only, which is
+lower for packages exercised mainly from elsewhere (`merge` 80.6% alone, `resolve` has no test file
+of its own and is covered by the search, profile and app tests).
+
 ## The fixture pipeline
 
 ```
@@ -57,12 +64,12 @@ live APIs ──(tools/recordfixtures runs the REAL resolver + profile builder)�
 
 | Layer | Examples |
 |---|---|
-| Go unit tests | netlayer (allowlist, dedupe, cancellation, priority, rate limit, Retry-After, size cap, redirects); cache (integrity, LRU, corruption); search (ranking, typos, diacritics); merge (conflicts, genus-level labels, coverage counts); safety filters; SPARQL injection; CSV formula guard |
+| Go unit tests | netlayer (allowlist, dedupe, cancellation, priority, rate limit, Retry-After, size cap, redirects); cache (integrity, LRU, corruption, per-organism tags, shared entries kept on delete); search (ranking, typos, diacritics); merge (conflicts, genus-level labels, coverage counts); safety filters; SPARQL injection; CSV formula guard |
 | Go property tests (`rapid`) | normalization idempotent; exact match always first; ranking independent of input order; edit-distance laws; backoff bounds; cache-key uniqueness |
 | Go contract tests | every fixture parses; broken copies are rejected as schema drift; unknown fields ignored |
-| Go integration (fixtures) | all 19 test organisms build with full provenance; resolver cases (renamed, merged, deleted, ambiguous); offline reload from cache with 0 network calls; bound-method allowlist |
+| Go integration (fixtures) | all 19 test organisms build with full provenance; dashboard sizes, merged-ID tags, folder edits and offline Refresh through the bound methods; library v1 → v2 upgrade, folder nesting/cycle/delete rules; resolver cases (renamed, merged, deleted, ambiguous); offline reload from cache with 0 network calls; bound-method allowlist |
 | Vitest | Go→zod contract for every exported profile; **treatment audit for every organism**; group-specific fields; tree layout property tests; print document completeness; router round-trips; palette colorblind and contrast checks |
-| Playwright | search → disambiguation → profile; tabs and keyboard; per-section retry; offline; rate limit; deleted and merged IDs; sources drawer; compare and CSV; browse; tree keyboard; export menu; print layout rendered to PDF |
+| Playwright | every header button reachable by clicking; dashboard: save on open, folders by menu and drag and drop, breadcrumb, move rules, both delete modes, Refresh online and offline; search → disambiguation → profile; tabs and keyboard; per-section retry; offline; rate limit; deleted and merged IDs; sources drawer; compare and CSV; browse; tree keyboard; export menu; print layout rendered to PDF |
 
 ## What is NOT covered automatically
 

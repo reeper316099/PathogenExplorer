@@ -7,7 +7,7 @@ package version
 // release workflow checks both against the pushed tag.
 var (
 	Name    = "PathogenExplorer"
-	Version = "0.1.1"
+	Version = "0.2.0"
 )
 
 // UserAgent is sent on every API request: project name and version only, never personal data.

@@ -12,15 +12,18 @@ import {
   ProfileSchema,
   type Comparison,
   SearchResultSchema,
+  type Dashboard,
   type Library,
-  type LibraryItem,
+  type LibraryOp,
   type MenuCommand,
   type NetRetryEvent,
   type NetStatus,
   type Profile,
+  type RefreshResult,
   type SearchResult,
   type Theme,
 } from "../src/api/schemas";
+import { FixtureLibrary } from "./fixtureLibrary";
 import profilesJSON from "./data/profiles.json";
 import browseJSON from "./data/browse.json";
 import comparisonsJSON from "./data/comparisons.json";
@@ -65,8 +68,10 @@ export class FixtureBackend implements Backend {
   exported: string[] = [];
   printed = 0;
   private readonly viewed = new Set<number>();
-  private recents: LibraryItem[] = [];
-  private favs: LibraryItem[] = [];
+  /** Saved organisms and folders (same rules as Go's library). */
+  readonly library = new FixtureLibrary();
+  /** now is the clock used for "saved" times; tests may replace it. */
+  now = (): Date => new Date();
   private failedOnce = new Set<string>();
   private menu: ((c: MenuCommand) => void)[] = [];
   private retry: ((e: NetRetryEvent) => void)[] = [];
@@ -173,16 +178,20 @@ export class FixtureBackend implements Backend {
     });
   }
 
-  /** remember mimics Go's AddRecent. */
+  /** remember mimics Go's AddViewed. */
   private remember(p: Profile): void {
-    const item: LibraryItem = {
-      taxonId: p.taxonId,
-      name: p.scientificName.value,
-      group: p.group,
-      rank: p.rank,
-      viewedAt: new Date().toISOString(),
-    };
-    this.recents = [item, ...this.recents.filter((r) => r.taxonId !== p.taxonId)].slice(0, 20);
+    this.library.save(p, this.now());
+  }
+
+  /** seedSaved opens these organisms (without latency) so a test starts with a filled dashboard. */
+  seedSaved(ids: number[]): void {
+    for (const id of [...ids].reverse()) {
+      const p = this.profiles.get(id);
+      if (p) {
+        this.viewed.add(p.taxonId);
+        this.remember(p);
+      }
+    }
   }
 
   compare(a: number, b: number): Cancellable<Comparison> {
@@ -229,18 +238,41 @@ export class FixtureBackend implements Backend {
   }
 
   getLibrary(): Promise<Result<Library>> {
-    return Promise.resolve(ok({ version: 1 as const, recents: this.recents, favorites: this.favs }));
+    const items = this.library.items;
+    return Promise.resolve(
+      ok({ version: 1 as const, recents: items.slice(0, 20), favorites: items.filter((i) => i.favorite) }),
+    );
   }
 
   toggleFavorite(taxonId: number): Promise<Result<boolean>> {
-    if (this.favs.some((f) => f.taxonId === taxonId)) {
-      this.favs = this.favs.filter((f) => f.taxonId !== taxonId);
-      return Promise.resolve(ok(false));
-    }
-    const r = this.recents.find((x) => x.taxonId === taxonId);
-    if (!r) return Promise.resolve(fail("invalid_argument", "not viewed"));
-    this.favs = [...this.favs, r];
-    return Promise.resolve(ok(true));
+    const it = this.library.items.find((x) => x.taxonId === taxonId);
+    if (!it) return Promise.resolve(fail("invalid_argument", "not viewed"));
+    it.favorite = !it.favorite;
+    return Promise.resolve(ok(it.favorite));
+  }
+
+  getDashboard(): Promise<Result<Dashboard>> {
+    return Promise.resolve(ok(this.library.dashboard()));
+  }
+
+  editLibrary(op: LibraryOp): Promise<Result<Dashboard>> {
+    const r = this.library.apply(op);
+    if (!r.ok) return Promise.resolve(r);
+    for (const id of r.value) this.viewed.delete(id);
+    return Promise.resolve(ok(this.library.dashboard()));
+  }
+
+  refreshOrganism(taxonId: number): Cancellable<RefreshResult> {
+    return this.delayed(() => {
+      const it = this.library.items.find((x) => x.taxonId === taxonId);
+      if (!it) return fail("invalid_argument", "That organism is not saved.");
+      if (this.scenario === "offline") return ok({ item: { ...it }, refreshed: 0, kept: it.entries });
+      it.outOfDate = false;
+      it.dataFrom = this.now()
+        .toISOString()
+        .replace(/\.\d+Z$/, "Z");
+      return ok({ item: { ...it }, refreshed: it.entries, kept: 0 });
+    });
   }
 
   appInfo(): ReturnType<Backend["appInfo"]> {
@@ -270,8 +302,8 @@ export class FixtureBackend implements Backend {
         offline,
         forcedOffline: false,
         cache: {
-          entries: this.viewed.size * 9,
-          bytes: this.viewed.size * 61_000,
+          entries: this.library.items.reduce((n, i) => n + i.entries, 0),
+          bytes: this.library.dashboard().cacheBytes,
           maxBytes: 200 * 1024 * 1024,
           hits: 0,
           staleHits: 0,

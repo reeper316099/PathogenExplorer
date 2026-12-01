@@ -73,7 +73,7 @@ The layer also:
 Responses go into a 200 MB disk cache with checksums, so the app works offline for anything you've
 seen before. The User-Agent is generic, so no personal data leaves the machine. On the UI side,
 there's a strict content security policy: the web view can't load anything from the internet, and
-Go only exposes 18 named methods, a list a test enforces.
+Go only exposes 21 named methods, a list a test enforces.
 
 ## 6. Why Go + Wails instead of Electron or Rust + Tauri
 

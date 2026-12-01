@@ -135,6 +135,8 @@ describe("contrast (WCAG ≥ 4.5:1)", () => {
         ["link/surface", v("primary"), v("surface")],
         ["link/surface-2", v("primary"), v("surface-2")],
         ["button", v("on-primary"), v("primary")],
+        ["danger/surface", v("danger"), v("surface")],
+        ["danger/surface-2", v("danger"), v("surface-2")],
       ];
       for (const [name, fg, bg] of pairs) {
         const c = contrast(fg, bg);

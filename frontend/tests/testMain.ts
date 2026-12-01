@@ -1,5 +1,6 @@
 // Entry point for test.html (dev server only): the real shell over the fixture-backed test double.
-// ?scenario=offline|ratelimited|genome-error|slow and ?theme=dark select behaviors for UI tests.
+// ?scenario=offline|ratelimited|genome-error|slow, ?theme=dark and ?saved=<ids> select behaviors
+// for UI tests.
 import "../src/styles/tokens.css";
 import "../src/styles/base.css";
 import "../src/styles/components.css";
@@ -10,6 +11,9 @@ const params = new URLSearchParams(location.search);
 const scenario = (params.get("scenario") ?? "normal") as Scenario;
 const backend = new FixtureBackend(scenario);
 if (params.get("theme") === "dark") backend.theme = "dark";
+// ?saved=562,1280 starts with those organisms already saved (dashboard tests and screenshots).
+const saved = (params.get("saved") ?? "").split(",").filter((x) => /^[0-9]{1,10}$/.test(x));
+backend.seedSaved(saved.map(Number));
 const root = document.getElementById("app");
 if (!root) throw new Error("test.html is missing #app");
 void new Shell(root, backend).start();

@@ -104,8 +104,8 @@ export class SearchView {
   }
 }
 
-/** examples is the starting state: clickable example searches. */
-function examples(): HTMLElement {
+/** examples is the starting state: clickable example searches (also shown on an empty dashboard). */
+export function examples(): HTMLElement {
   return el(
     "div",
     { class: "card welcome" },

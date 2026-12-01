@@ -85,6 +85,8 @@ type Stats struct {
 type meta struct {
 	size       int64
 	lastAccess time.Time
+	storedAt   time.Time
+	expiresAt  time.Time
 }
 
 // Cache is safe for concurrent use.
@@ -95,6 +97,7 @@ type Cache struct {
 
 	mu    sync.Mutex
 	index map[string]*meta
+	tags  map[string]map[string]struct{} // entry key -> tags (see tags.go)
 	total int64
 	stats Stats
 }
@@ -149,18 +152,20 @@ func Open(dir string, maxBytes int64, now func() time.Time) (*Cache, error) {
 		if err != nil {
 			continue // vanished between ReadDir and Info; nothing to index
 		}
-		if _, err := readHeaderFile(path, key); err != nil {
+		h, err := readHeaderFile(path, key)
+		if err != nil {
 			c.stats.Corrupt++
 			if rerr := os.Remove(path); rerr != nil && !errors.Is(rerr, os.ErrNotExist) {
 				return nil, fmt.Errorf("remove corrupt entry: %w", rerr)
 			}
 			continue
 		}
-		c.index[key] = &meta{size: info.Size(), lastAccess: info.ModTime()}
+		c.index[key] = &meta{size: info.Size(), lastAccess: info.ModTime(), storedAt: h.StoredAt, expiresAt: h.ExpiresAt}
 		c.total += info.Size()
 	}
 	c.mu.Lock()
 	defer c.mu.Unlock()
+	c.loadTagsLocked()
 	if err := c.evictLocked(""); err != nil {
 		return nil, err
 	}
@@ -206,7 +211,7 @@ func (c *Cache) Put(key string, it Item) error {
 	if old, ok := c.index[key]; ok {
 		c.total -= old.size
 	}
-	c.index[key] = &meta{size: size, lastAccess: now}
+	c.index[key] = &meta{size: size, lastAccess: now, storedAt: h.StoredAt, expiresAt: h.ExpiresAt}
 	c.total += size
 	return c.evictLocked(key)
 }
@@ -258,6 +263,10 @@ func (c *Cache) Clear() error {
 		}
 		c.total -= c.index[key].size
 		delete(c.index, key)
+		c.forgetTagsLocked(key)
+	}
+	if err := c.saveTagsLocked(); err != nil {
+		errs = append(errs, err)
 	}
 	return errors.Join(errs...)
 }
@@ -294,6 +303,7 @@ func (c *Cache) evictLocked(keep string) error {
 		return a.Before(b)
 	})
 	var errs []error
+	tagsChanged := false
 	for _, k := range keys {
 		if c.total <= c.maxBytes {
 			break
@@ -305,6 +315,14 @@ func (c *Cache) evictLocked(keep string) error {
 		c.total -= c.index[k].size
 		delete(c.index, k)
 		c.stats.Evictions++
+		if c.forgetTagsLocked(k) {
+			tagsChanged = true
+		}
+	}
+	if tagsChanged {
+		if err := c.saveTagsLocked(); err != nil {
+			errs = append(errs, err)
+		}
 	}
 	return errors.Join(errs...)
 }
@@ -314,6 +332,11 @@ func (c *Cache) dropLocked(key string) {
 	if m, ok := c.index[key]; ok {
 		c.total -= m.size
 		delete(c.index, key)
+	}
+	if c.forgetTagsLocked(key) {
+		if err := c.saveTagsLocked(); err != nil {
+			c.stats.TouchErrors++
+		}
 	}
 	if err := removeIfExists(c.path(key)); err != nil {
 		// The index no longer references the file, so it is harmless; Open() retries removal.

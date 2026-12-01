@@ -10,7 +10,10 @@ import {
   BrowseSchema,
   TreeNodeSchema,
   ComparisonSchema,
+  DashboardSchema,
   LibrarySchema,
+  RefreshResultSchema,
+  type LibraryOp,
   MenuCommandSchema,
   NetRetryEventSchema,
   NetStatusSchema,
@@ -76,6 +79,37 @@ function cancellable<S extends z.ZodType>(
   };
 }
 
+/** toWireOp fills every field Go's LibraryOp has, so each change is one fixed shape on the wire. */
+function toWireOp(op: LibraryOp): Parameters<typeof App.EditLibrary>[0] {
+  const wire = {
+    kind: op.kind,
+    folderId: "",
+    parentId: "",
+    name: "",
+    taxonIds: [] as number[],
+    folderIds: [] as string[],
+    from: "",
+    to: "",
+    withContents: false,
+  };
+  switch (op.kind) {
+    case "createFolder":
+      return { ...wire, parentId: op.parentId, name: op.name };
+    case "renameFolder":
+      return { ...wire, folderId: op.folderId, name: op.name };
+    case "moveFolder":
+      return { ...wire, folderId: op.folderId, parentId: op.parentId };
+    case "deleteFolder":
+      return { ...wire, folderId: op.folderId, withContents: op.withContents };
+    case "setItemFolders":
+      return { ...wire, taxonIds: [op.taxonId], folderIds: op.folderIds };
+    case "moveItem":
+      return { ...wire, taxonIds: [op.taxonId], from: op.from, to: op.to };
+    case "deleteItems":
+      return { ...wire, taxonIds: op.taxonIds };
+  }
+}
+
 /** wailsBackend is the production Backend. */
 export const wailsBackend: Backend = {
   search: (query, group) => cancellable(() => App.Search(query, group), SearchResultSchema),
@@ -96,6 +130,9 @@ export const wailsBackend: Backend = {
       return toError(e);
     }
   },
+  getDashboard: () => call(() => App.GetDashboard(), DashboardSchema),
+  editLibrary: (op) => call(() => App.EditLibrary(toWireOp(op)), DashboardSchema),
+  refreshOrganism: (taxonId) => cancellable(() => App.RefreshOrganism(taxonId), RefreshResultSchema),
   appInfo: () => call(() => App.AppInfo(), AppInfoSchema),
   netStatus: () => call(() => App.NetStatus(), NetStatusSchema),
   setOfflineMode: (on) => callVoid(() => App.SetOfflineMode(on)),
