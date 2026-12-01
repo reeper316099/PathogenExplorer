@@ -182,7 +182,7 @@ func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenPr
 		return model.PathogenProfile{}, err
 	}
 	if b.Seed != nil {
-		in.Lists = append(b.Seed.Memberships(t.ID), b.Seed.AncestorMemberships(t.Lineage, t.ID)...)
+		in.Lists = append(b.Seed.Memberships(t.ID), b.Seed.AncestorMemberships(t.ParentIDs, t.ID)...)
 	}
 	return merge.Profile(in)
 }

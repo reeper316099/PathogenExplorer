@@ -1,46 +1,59 @@
 package main
 
 import (
+	"context"
 	"errors"
+	"fmt"
 	"runtime"
 	"sort"
 
 	"github.com/reeper316099/pathogenexplorer/internal/cache"
 	"github.com/reeper316099/pathogenexplorer/internal/fetch"
+	"github.com/reeper316099/pathogenexplorer/internal/library"
+	"github.com/reeper316099/pathogenexplorer/internal/model"
 	"github.com/reeper316099/pathogenexplorer/internal/netlayer"
 	"github.com/reeper316099/pathogenexplorer/internal/opener"
+	"github.com/reeper316099/pathogenexplorer/internal/profile"
+	"github.com/reeper316099/pathogenexplorer/internal/resolve"
+	"github.com/reeper316099/pathogenexplorer/internal/seed"
 	"github.com/reeper316099/pathogenexplorer/internal/settings"
 	"github.com/reeper316099/pathogenexplorer/internal/version"
 )
 
-// AppService is the ONLY Go type bound to the frontend. Every exported method below becomes a
-// callable TypeScript function, so the list is kept short and each method validates its input.
+// AppService is the ONLY Go type bound to the frontend. Every exported method becomes a callable
+// TypeScript function, so the list is short and each method validates its arguments.
 //
-// Bound in Phase 2 (shell):
-//   - AppInfo: name, version, platform and the hosts the app talks to (About page).
-//   - NetStatus: offline flag and cache statistics (status bar).
-//   - SetOfflineMode: user forces offline mode (serve only cached data).
-//   - ClearCache: Help > Clear cache.
+// Bound methods and why the frontend needs them:
+//   - Search: find organisms by name, synonym, common name or taxon ID (search box).
+//   - GetProfile: load one organism's profile (profile page). Records it in Recents.
+//   - GetLibrary / ToggleFavorite: Recents and Favorites in the left rail; favorite star.
+//   - AppInfo: version, platform and contacted hosts (About page).
+//   - NetStatus / SetOfflineMode / ClearCache: status bar, offline mode, Help > Clear cache.
 //   - OpenExternal: open an allowlisted https link in the system browser.
-//   - GetSettings / SetTheme: remember light/dark/system theme.
+//   - GetSettings / SetTheme: remember the theme.
 //
-// Planned for later phases (not bound yet): Search, GetProfile, Compare, Browse, GetTree, Export,
-// SaveFile. Each will be added here with argument validation when its phase starts.
+// Planned for later milestones (not bound yet): Compare, Browse, GetTree, Export, SaveFile.
 type AppService struct {
 	fetcher  *fetch.Fetcher
 	cache    *cache.Cache
 	settings *settings.Store
+	library  *library.Store
 	opener   *opener.Opener
+	builder  *profile.Builder
+	resolver *resolve.Resolver
+	seed     *seed.Seed
 	apiHosts []string
 }
 
 // AppInfo is shown on the About page.
 type AppInfo struct {
-	Name      string   `json:"name"`
-	Version   string   `json:"version"`
-	GoVersion string   `json:"goVersion"`
-	Platform  string   `json:"platform"`
-	APIHosts  []string `json:"apiHosts"`
+	Name        string   `json:"name"`
+	Version     string   `json:"version"`
+	GoVersion   string   `json:"goVersion"`
+	Platform    string   `json:"platform"`
+	APIHosts    []string `json:"apiHosts"`
+	SeedCount   int      `json:"seedCount"`
+	SeedBuiltAt string   `json:"seedBuiltAt"`
 }
 
 // NetStatus feeds the status bar.
@@ -55,24 +68,129 @@ type UISettings struct {
 	Theme string `json:"theme"`
 }
 
-// ErrInvalidArgument is returned when the frontend passes a value Go will not accept.
-var ErrInvalidArgument = errors.New("invalid argument")
+// APIError is the typed error every bound method returns. Wails JSON-encodes it into the
+// JavaScript error's `cause`, where zod validates it, so the UI can react to the kind
+// (offline, rate limited, not found) instead of parsing message text.
+type APIError struct {
+	Kind          string `json:"kind"` // netlayer kind, "invalid_argument", "no_record" or "internal"
+	Message       string `json:"message"`
+	RetryAfterSec int    `json:"retryAfterSec"`
+}
 
-// newAppService wires the service to its dependencies; the API host list comes from the netlayer
-// allowlist so the About page can never drift from what the code actually contacts.
-func newAppService(f *fetch.Fetcher, c *cache.Cache, s *settings.Store, o *opener.Opener) *AppService {
+// Error implements error.
+func (e *APIError) Error() string { return e.Message }
+
+// apiError converts any internal error into an APIError with a friendly message.
+func apiError(err error) *APIError {
+	var ne *netlayer.Error
+	if errors.As(err, &ne) {
+		msgs := map[netlayer.Kind]string{
+			netlayer.KindNetworkDown: "You appear to be offline and this isn't in the cache yet.",
+			netlayer.KindRateLimited: "A data source asked us to slow down. Try again shortly.",
+			netlayer.KindTimeout:     "A data source took too long to answer.",
+			netlayer.KindServerError: "A data source is having problems right now.",
+			netlayer.KindNotFound:    "The data source has no record for this.",
+			netlayer.KindCanceled:    "Request canceled.",
+		}
+		msg := msgs[ne.Kind]
+		if msg == "" {
+			msg = "A data source returned something unexpected."
+		}
+		return &APIError{Kind: string(ne.Kind), Message: msg, RetryAfterSec: int(ne.RetryAfter.Seconds())}
+	}
+	if errors.Is(err, profile.ErrNoRecord) {
+		return &APIError{Kind: "no_record", Message: "NCBI Taxonomy has no current record for this ID. It may have been deleted, or it was never assigned."}
+	}
+	if errors.Is(err, context.Canceled) {
+		return &APIError{Kind: string(netlayer.KindCanceled), Message: "Request canceled."}
+	}
+	return &APIError{Kind: "internal", Message: err.Error()}
+}
+
+// invalid builds an invalid_argument error.
+func invalid(msg string) *APIError { return &APIError{Kind: "invalid_argument", Message: msg} }
+
+// newAppService wires the service. The API host list comes from the netlayer allowlist so the
+// About page can never drift from what the code contacts.
+func newAppService(f *fetch.Fetcher, c *cache.Cache, s *settings.Store, lib *library.Store, o *opener.Opener, b *profile.Builder, sd *seed.Seed) *AppService {
 	hosts := make([]string, 0, len(netlayer.DefaultPolicies()))
 	for h := range netlayer.DefaultPolicies() {
 		hosts = append(hosts, h)
 	}
 	sort.Strings(hosts)
-	return &AppService{fetcher: f, cache: c, settings: s, opener: o, apiHosts: hosts}
+	return &AppService{fetcher: f, cache: c, settings: s, library: lib, opener: o, builder: b,
+		resolver: resolve.New(b.Tax, sd), seed: sd, apiHosts: hosts}
+}
+
+// validGroup accepts "" (all groups) or one of the model groups.
+func validGroup(g string) bool {
+	if g == "" {
+		return true
+	}
+	for _, x := range model.Groups {
+		if string(x) == g {
+			return true
+		}
+	}
+	return false
+}
+
+// Search resolves a query to candidates. ctx is canceled by Wails when the frontend cancels the
+// call (e.g. the user typed another letter), which cancels any in-flight requests.
+func (a *AppService) Search(ctx context.Context, query string, group string) (resolve.Result, error) {
+	if len(query) > 400 {
+		return resolve.Result{}, invalid("Search text is too long.")
+	}
+	if !validGroup(group) {
+		return resolve.Result{}, invalid("Unknown category.")
+	}
+	res, err := a.resolver.Resolve(ctx, query, model.Group(group))
+	if err != nil {
+		return resolve.Result{}, apiError(err)
+	}
+	return res, nil
+}
+
+// GetProfile loads the profile for a taxon ID and records it in Recents.
+func (a *AppService) GetProfile(ctx context.Context, taxonID int64) (model.PathogenProfile, error) {
+	id, err := model.NewTaxonID(taxonID)
+	if err != nil {
+		return model.PathogenProfile{}, invalid("That is not a valid NCBI taxon ID.")
+	}
+	p, err := a.builder.Build(ctx, id)
+	if err != nil {
+		return model.PathogenProfile{}, apiError(err)
+	}
+	if err := a.library.AddRecent(library.Item{TaxonID: p.TaxonID, Name: p.ScientificName.Value, Group: p.Group, Rank: p.Rank}); err != nil {
+		// The profile is still valid; failing to remember it only affects the Recents list.
+		p.Errors = append(p.Errors, model.SectionError{Section: "recents", Kind: "internal", Message: err.Error()})
+	}
+	return p, nil
+}
+
+// GetLibrary returns Recents and Favorites.
+func (a *AppService) GetLibrary() library.Library {
+	return a.library.Get()
+}
+
+// ToggleFavorite stars or unstars a previously viewed organism; returns the new state.
+func (a *AppService) ToggleFavorite(taxonID int64) (bool, error) {
+	id, err := model.NewTaxonID(taxonID)
+	if err != nil {
+		return false, invalid("That is not a valid NCBI taxon ID.")
+	}
+	on, err := a.library.ToggleFavorite(id)
+	if err != nil {
+		return false, invalid(err.Error())
+	}
+	return on, nil
 }
 
 // AppInfo returns static information about this build.
 func (a *AppService) AppInfo() AppInfo {
 	return AppInfo{Name: version.Name, Version: version.Version, GoVersion: runtime.Version(),
-		Platform: runtime.GOOS + "/" + runtime.GOARCH, APIHosts: append([]string(nil), a.apiHosts...)}
+		Platform: runtime.GOOS + "/" + runtime.GOARCH, APIHosts: append([]string(nil), a.apiHosts...),
+		SeedCount: len(a.seed.File.Entries), SeedBuiltAt: a.seed.File.GeneratedAt}
 }
 
 // NetStatus reports offline state and cache statistics.
@@ -87,12 +205,18 @@ func (a *AppService) SetOfflineMode(on bool) {
 
 // ClearCache deletes all cached API responses.
 func (a *AppService) ClearCache() error {
-	return a.cache.Clear()
+	if err := a.cache.Clear(); err != nil {
+		return apiError(err)
+	}
+	return nil
 }
 
 // OpenExternal opens url in the system browser if, and only if, it passes the opener allowlist.
 func (a *AppService) OpenExternal(url string) error {
-	return a.opener.Open(url)
+	if err := a.opener.Open(url); err != nil {
+		return invalid(fmt.Sprintf("Link not opened: %v", err))
+	}
+	return nil
 }
 
 // GetSettings returns the UI-relevant settings.
@@ -104,8 +228,11 @@ func (a *AppService) GetSettings() UISettings {
 func (a *AppService) SetTheme(theme string) error {
 	switch settings.Theme(theme) {
 	case settings.ThemeSystem, settings.ThemeLight, settings.ThemeDark:
-		return a.settings.SetTheme(settings.Theme(theme))
+		if err := a.settings.SetTheme(settings.Theme(theme)); err != nil {
+			return apiError(err)
+		}
+		return nil
 	default:
-		return ErrInvalidArgument
+		return invalid("Unknown theme.")
 	}
 }

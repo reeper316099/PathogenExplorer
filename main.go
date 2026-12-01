@@ -14,9 +14,13 @@ import (
 	"github.com/wailsapp/wails/v3/pkg/events"
 
 	"github.com/reeper316099/pathogenexplorer/internal/cache"
+	"github.com/reeper316099/pathogenexplorer/internal/diag"
 	"github.com/reeper316099/pathogenexplorer/internal/fetch"
+	"github.com/reeper316099/pathogenexplorer/internal/library"
 	"github.com/reeper316099/pathogenexplorer/internal/netlayer"
 	"github.com/reeper316099/pathogenexplorer/internal/opener"
+	"github.com/reeper316099/pathogenexplorer/internal/profile"
+	"github.com/reeper316099/pathogenexplorer/internal/seed"
 	"github.com/reeper316099/pathogenexplorer/internal/settings"
 	"github.com/reeper316099/pathogenexplorer/internal/version"
 )
@@ -80,6 +84,26 @@ func main() {
 		},
 	})
 	fetcher := fetch.New(netClient, respCache)
+	sd, err := seed.Load(seedJSON)
+	if err != nil {
+		log.Fatalf("bundled seed list is invalid: %v", err)
+	}
+	libPath, err := library.DefaultPath()
+	if err != nil {
+		log.Fatal(err)
+	}
+	lib, libRecovered, err := library.Open(libPath, nil)
+	if err != nil {
+		log.Fatal(err)
+	}
+	if libRecovered {
+		log.Printf("library file was corrupt; moved aside and reset")
+	}
+	diagPath, err := diag.DefaultPath()
+	if err != nil {
+		log.Fatal(err)
+	}
+	builder := profile.NewBuilder(fetcher, diag.New(diagPath), sd)
 
 	app = application.New(application.Options{
 		Name:        version.Name,
@@ -87,7 +111,7 @@ func main() {
 		Assets:      application.AssetOptions{Handler: application.AssetFileServerFS(assets)},
 		Mac:         application.MacOptions{ApplicationShouldTerminateAfterLastWindowClosed: true},
 	})
-	svc := newAppService(fetcher, respCache, store, opener.New(app.Browser.OpenURL))
+	svc := newAppService(fetcher, respCache, store, lib, opener.New(app.Browser.OpenURL), builder, sd)
 	app.RegisterService(application.NewService(svc))
 
 	opts := windowOptions(store.Get().Window)

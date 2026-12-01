@@ -1,0 +1,100 @@
+// UI flows for Milestone A, run headless against test.html (fixture-backed test double).
+import { expect, test } from "@playwright/test";
+
+test("search shows grouped results and never opens a match by itself", async ({ page }) => {
+  await page.goto("/test.html");
+  await page.getByRole("searchbox", { name: "Search organisms" }).fill("yeast");
+  await expect(page.locator(".disambiguation")).toContainText("pick the one you mean");
+  await expect(page.locator("button.result").first()).toBeVisible();
+  await expect(page).toHaveURL(/#\/search\?q=yeast/);
+  await page.locator("details.why summary").first().click();
+  await expect(page.locator("details.why p").first()).not.toBeEmpty();
+});
+
+test("a renamed organism resolves uniquely and Enter opens it", async ({ page }) => {
+  await page.goto("/test.html#/search?q=Candida%20auris");
+  await expect(page.locator(".disambiguation")).toContainText("One organism matches exactly");
+  await expect(page.locator(".note").first()).toContainText("Candidozyma auris");
+  await page.getByRole("searchbox", { name: "Search organisms" }).focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".profile-header h1")).toContainText("Candidozyma auris");
+});
+
+test("profile tabs, keyboard navigation and back/forward", async ({ page }) => {
+  await page.goto("/test.html#/taxon/562/overview");
+  await expect(page.locator(".profile-header h1")).toContainText("Escherichia coli");
+  await expect(page.getByText("Appears on:", { exact: true })).toBeVisible();
+  await page.getByRole("tab", { name: "Overview" }).focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByRole("tab", { name: "Genome" })).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator(".data-table").first()).toContainText("GCF_000005845.2");
+  await page.goBack();
+  await expect(page.getByRole("tab", { name: "Overview" })).toHaveAttribute("aria-selected", "true");
+  await page.goForward();
+  await expect(page.getByRole("tab", { name: "Genome" })).toHaveAttribute("aria-selected", "true");
+});
+
+test("organism with no genome assembly says not available", async ({ page }) => {
+  await page.goto("/test.html#/taxon/43352/genome");
+  await expect(page.locator(".not-available").first()).toContainText("Not available");
+});
+
+test("a failed section shows its own retry while the rest of the page works", async ({ page }) => {
+  await page.goto("/test.html?scenario=genome-error#/taxon/1280/genome");
+  await expect(page.locator(".profile-header h1")).toContainText("Staphylococcus aureus");
+  const panel = page.locator(".error-panel");
+  await expect(panel).toContainText("took too long");
+  await page.getByRole("tab", { name: "Overview" }).click();
+  await expect(page.getByRole("heading", { name: "Lineage" })).toBeVisible();
+  await page.getByRole("tab", { name: "Genome" }).click();
+  await panel.getByRole("button", { name: "Retry" }).click();
+  await expect(page.locator(".data-table").first()).toBeVisible();
+});
+
+test("offline: unseen organism explains itself; status bar says offline", async ({ page }) => {
+  await page.goto("/test.html?scenario=offline#/taxon/5833/overview");
+  await expect(page.locator(".error-panel")).toContainText("Offline");
+  await expect(page.locator(".status-network")).toContainText("Offline");
+});
+
+test("rate limited: message with wait time, then retry succeeds", async ({ page }) => {
+  await page.goto("/test.html?scenario=ratelimited#/taxon/5811/overview");
+  await expect(page.locator(".error-panel")).toContainText("Try again in 4 s");
+  await expect(page.locator(".status-message")).toContainText("retrying in 4 s");
+  await page.getByRole("button", { name: "Retry" }).click();
+  await expect(page.locator(".profile-header h1")).toContainText("Toxoplasma gondii");
+});
+
+test("deleted ID and merged ID are explained", async ({ page }) => {
+  await page.goto("/test.html#/taxon/3/overview");
+  await expect(page.locator(".error-panel")).toContainText("no current record");
+  await expect(page.getByRole("button", { name: "Retry" })).toHaveCount(0);
+  await page.goto("/test.html#/taxon/469598/overview");
+  await expect(page.locator(".callout.note-merged")).toContainText("469598 was merged into 562");
+  await expect(page).toHaveURL(/#\/taxon\/562\//);
+});
+
+test("sources drawer lists every source with licence and closes with Escape", async ({ page }) => {
+  await page.goto("/test.html#/taxon/562/overview");
+  const open = page.getByRole("button", { name: /^Sources \(/ });
+  await open.click();
+  const drawer = page.getByRole("dialog", { name: "Sources for this profile" });
+  await expect(drawer).toBeVisible();
+  await expect(drawer).toContainText("Licence");
+  await page.keyboard.press("Escape");
+  await expect(drawer).toBeHidden();
+  await expect(open).toBeFocused();
+});
+
+test("link-outs go through the opener, never navigate the app", async ({ page }) => {
+  await page.goto("/test.html#/taxon/562/overview");
+  await page
+    .getByRole("button", { name: /NCBI Taxonomy \(opens in your browser\)/ })
+    .first()
+    .click();
+  const opened = await page.evaluate(
+    () => (window as unknown as { __backend: { opened: string[] } }).__backend.opened,
+  );
+  expect(opened[0]).toContain("ncbi.nlm.nih.gov");
+  await expect(page).toHaveURL(/test\.html#\/taxon\/562/);
+});

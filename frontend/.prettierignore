@@ -1,3 +1,6 @@
 bindings/
 dist/
 node_modules/
+tests/data/
+test-results/
+playwright-report/

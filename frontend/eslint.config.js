@@ -12,7 +12,10 @@ export default tseslint.config(
     languageOptions: {
       globals: globals.browser,
       parserOptions: {
-        projectService: { allowDefaultProject: ["vite.config.ts"], defaultProject: "tsconfig.node.json" },
+        projectService: {
+          allowDefaultProject: ["vite.config.ts", "playwright.config.ts"],
+          defaultProject: "tsconfig.node.json",
+        },
         tsconfigRootDir: import.meta.dirname,
       },
     },

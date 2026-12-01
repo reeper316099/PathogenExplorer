@@ -36,7 +36,19 @@ function cspPlugin(isDev: boolean): Plugin {
 
 export default defineConfig(({ mode }) => ({
   plugins: [cspPlugin(mode !== "production")],
-  build: { outDir: "../ui/dist", emptyOutDir: true, sourcemap: false, target: "es2023" },
+  build: {
+    outDir: "../ui/dist",
+    emptyOutDir: true,
+    sourcemap: false,
+    target: "es2023",
+    // Only the app page; test.html (test double) must never ship.
+    rolldownOptions: { input: "index.html" },
+  },
   server: { strictPort: true, port: Number(process.env["WAILS_VITE_PORT"] ?? 9245) },
-  test: { environment: "jsdom", include: ["tests/**/*.test.ts"] },
+  test: {
+    environment: "jsdom",
+    include: ["tests/**/*.test.ts"],
+    // Keep CSS content (Vitest blanks CSS by default) so the palette test reads real tokens.
+    css: { include: [/tokens\.css/] },
+  },
 }));

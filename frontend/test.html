@@ -1,0 +1,14 @@
+<!doctype html>
+<!-- Dev-server-only page for UI tests: the real UI over a fixture-backed test double.
+     It is not an input of the production build (vite.config.ts builds index.html only). -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PathogenExplorer (test double)</title>
+  </head>
+  <body>
+    <div id="app" aria-live="polite"></div>
+    <script type="module" src="/tests/testMain.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,1002 @@
+{
+ "3": {
+  "query": "3",
+  "kind": "none",
+  "candidates": [],
+  "message": "NCBI Taxonomy has no current record for ID 3. It may have been deleted, or it was never assigned — NCBI's API does not distinguish these."
+ },
+ "469598": {
+  "query": "469598",
+  "kind": "unique",
+  "candidates": [
+   {
+    "taxonId": 562,
+    "name": "Escherichia coli",
+    "rank": "species",
+    "group": "bacteria",
+    "lists": 1,
+    "origin": "ncbiName",
+    "exact": true,
+    "why": "NCBI taxon ID",
+    "note": "Taxon ID 469598 was merged into 562 (Escherichia coli)."
+   }
+  ],
+  "message": ""
+ },
+ "Candida auris": {
+  "query": "Candida auris",
+  "kind": "unique",
+  "candidates": [
+   {
+    "taxonId": 498019,
+    "name": "Candidozyma auris",
+    "rank": "species",
+    "group": "fungus",
+    "lists": 3,
+    "origin": "curatedList",
+    "exact": true,
+    "why": "Exact match on synonym “Candida auris”; on 3 curated lists",
+    "note": "“Candida auris” is a synonym or former name; NCBI's current name is Candidozyma auris."
+   },
+   {
+    "taxonId": 158441,
+    "name": "Folsomia candida",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 45357,
+    "name": "Candidozyma haemuli",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida haemulonii”)",
+    "note": ""
+   },
+   {
+    "taxonId": 4903,
+    "name": "Williopsis jadinii",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida utilis”)",
+    "note": ""
+   },
+   {
+    "taxonId": 5478,
+    "name": "Nakaseomyces glabratus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida glabrata”)",
+    "note": ""
+   },
+   {
+    "taxonId": 4909,
+    "name": "Pichia kudriavzevii",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida krusei”)",
+    "note": ""
+   },
+   {
+    "taxonId": 5480,
+    "name": "Lodderomyces parapsilosis",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida parapsilosis”)",
+    "note": ""
+   },
+   {
+    "taxonId": 4959,
+    "name": "Debaryomyces hansenii",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida famata”)",
+    "note": ""
+   },
+   {
+    "taxonId": 273371,
+    "name": "Lodderomyces orthopsilosis",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida orthopsilosis”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1231522,
+    "name": "Candidozyma duobushaemuli",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida duobushaemulonii”)",
+    "note": ""
+   },
+   {
+    "taxonId": 273372,
+    "name": "Lodderomyces metapsilosis",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Candida metapsilosis”)",
+    "note": ""
+   }
+  ],
+  "message": ""
+ },
+ "Clostridium difficile": {
+  "query": "Clostridium difficile",
+  "kind": "unique",
+  "candidates": [
+   {
+    "taxonId": 1496,
+    "name": "Clostridioides difficile",
+    "rank": "species",
+    "group": "bacteria",
+    "lists": 1,
+    "origin": "curatedList",
+    "exact": true,
+    "why": "Exact match on synonym “Clostridium difficile”; on 1 curated list",
+    "note": "“Clostridium difficile” is a synonym or former name; NCBI's current name is Clostridioides difficile."
+   },
+   {
+    "taxonId": 864178,
+    "name": "Clostridium phage phiCD6356",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Clostridium difficile phage phiCD6356”)",
+    "note": ""
+   },
+   {
+    "taxonId": 2849703,
+    "name": "Clostridioides phage phiC2",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Clostridium difficile phage phiC2”)",
+    "note": ""
+   },
+   {
+    "taxonId": 2883936,
+    "name": "Clostridium phage phi CD119",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Clostridium difficile bacteriophage phi CD119”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1512,
+    "name": "[Clostridium] symbiosum",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1490,
+    "name": "Paraclostridium bifermentans",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Clostridium bifermentans”)",
+    "note": ""
+   },
+   {
+    "taxonId": 89153,
+    "name": "[Clostridium] hylemonae",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1522,
+    "name": "[Clostridium] innocuum",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1547,
+    "name": "Thomasclavelia ramosa",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Clostridium ramosum”)",
+    "note": ""
+   },
+   {
+    "taxonId": 89152,
+    "name": "Peptacetobacter hiranonis",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Clostridium hiranonis”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1505,
+    "name": "Paraclostridium sordellii",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Clostridium sordellii”)",
+    "note": ""
+   }
+  ],
+  "message": ""
+ },
+ "Escherichia coli": {
+  "query": "Escherichia coli",
+  "kind": "unique",
+  "candidates": [
+   {
+    "taxonId": 562,
+    "name": "Escherichia coli",
+    "rank": "species",
+    "group": "bacteria",
+    "lists": 1,
+    "origin": "curatedList",
+    "exact": true,
+    "why": "Exact match on the scientific name; on 1 curated list",
+    "note": ""
+   },
+   {
+    "taxonId": 511145,
+    "name": "Escherichia coli str. K-12 substr. MG1655",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli MG1655”)",
+    "note": ""
+   },
+   {
+    "taxonId": 399183,
+    "name": "Escherichia phage V5",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli bacteriophage rv5”)",
+    "note": ""
+   },
+   {
+    "taxonId": 340184,
+    "name": "Escherichia coli B7A",
+    "rank": "strain",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli strain B7A”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1054480,
+    "name": "Escherichia phage wV7",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli bacteriophage wV7”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1655307,
+    "name": "Escherichia phage phiAPCEc03",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli bacteriophage APCEc03”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1416028,
+    "name": "Escherichia phage vB_EcoS_AHP42",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli phage bV_EcoS_AHP42”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1340750,
+    "name": "Escherichia phage JH2",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli phage JH2”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1054461,
+    "name": "Escherichia phage vB_EcoP_G7C",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli bacteriophage vB_EcoP_G7C”)",
+    "note": ""
+   },
+   {
+    "taxonId": 2315628,
+    "name": "Escherichia phage LL11",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli podophage LL11”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1655305,
+    "name": "Escherichia phage APCEc01",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Escherichia coli bacteriophage APCEc01”)",
+    "note": ""
+   }
+  ],
+  "message": ""
+ },
+ "e. coli": {
+  "query": "e. coli",
+  "kind": "unique",
+  "candidates": [
+   {
+    "taxonId": 562,
+    "name": "Escherichia coli",
+    "rank": "species",
+    "group": "bacteria",
+    "lists": 1,
+    "origin": "curatedList",
+    "exact": true,
+    "why": "Exact match on common name “E. coli”; on 1 curated list",
+    "note": "NCBI matched “e. coli” to the current name Escherichia coli (a synonym or former name)."
+   },
+   {
+    "taxonId": 1446489,
+    "name": "Escherichia phage vB_EcoS_FFH_1",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “E. coli O157:H7 phage vB_EcoS_FFH1”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1654926,
+    "name": "Escherichia phage HY03",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “E. coli O157:H7 Bacteriophage HY03”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1434323,
+    "name": "Escherichia phage HY01",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “E. coli O157:H7 Bacteriophage HY01”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1446490,
+    "name": "Escherichia phage FFH2",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “E. coli O157:H7 phage vB_EcoM_FFH2”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1527531,
+    "name": "Escherichia phage HY02",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “E. coli O157:H7 Bacteriophage HY02”)",
+    "note": ""
+   },
+   {
+    "taxonId": 12064,
+    "name": "Enterovirus E",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 291484,
+    "name": "Hepatitis E virus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 130308,
+    "name": "Human mastadenovirus E",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 83334,
+    "name": "Escherichia coli O157:H7",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1095630,
+    "name": "Hyaloscypha bicolor E",
+    "rank": "strain",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   }
+  ],
+  "message": ""
+ },
+ "plasmodium falciparum": {
+  "query": "plasmodium falciparum",
+  "kind": "unique",
+  "candidates": [
+   {
+    "taxonId": 5833,
+    "name": "Plasmodium falciparum",
+    "rank": "species",
+    "group": "protozoan",
+    "lists": 1,
+    "origin": "curatedList",
+    "exact": true,
+    "why": "Exact match on the scientific name; on 1 curated list",
+    "note": ""
+   },
+   {
+    "taxonId": 36329,
+    "name": "Plasmodium falciparum 3D7",
+    "rank": "isolate",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 5861,
+    "name": "Plasmodium yoelii",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Plasmodium yoelli”)",
+    "note": ""
+   },
+   {
+    "taxonId": 5855,
+    "name": "Plasmodium vivax",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 208452,
+    "name": "Plasmodium coatneyi",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 5858,
+    "name": "Plasmodium malariae",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 5857,
+    "name": "Plasmodium fragile",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 85471,
+    "name": "Plasmodium relictum",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 5821,
+    "name": "Plasmodium berghei",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 5850,
+    "name": "Plasmodium knowlesi",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 5849,
+    "name": "Plasmodium gallinaceum",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   }
+  ],
+  "message": ""
+ },
+ "staphylococus aureus": {
+  "query": "staphylococus aureus",
+  "kind": "ambiguous",
+  "candidates": [
+   {
+    "taxonId": 1280,
+    "name": "Staphylococcus aureus",
+    "rank": "species",
+    "group": "bacteria",
+    "lists": 3,
+    "origin": "curatedList",
+    "exact": false,
+    "why": "Close spelling: 1 letter different from “Staphylococcus aureus”; on 3 curated lists",
+    "note": ""
+   },
+   {
+    "taxonId": 47969,
+    "name": "Oreochromis aureus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 68724,
+    "name": "Canis aureus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 193461,
+    "name": "Streptomyces aureus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 93061,
+    "name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+    "rank": "strain",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Staphylococcus aureus NCTC 8325”)",
+    "note": ""
+   },
+   {
+    "taxonId": 202796,
+    "name": "Teinopalpus aureus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 3353606,
+    "name": "Chrysochir aurea",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Chrysochir aureus”)",
+    "note": ""
+   },
+   {
+    "taxonId": 443695,
+    "name": "Glossogobius aureus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 10029,
+    "name": "Cricetulus griseus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “Cricetulus aureus”)",
+    "note": ""
+   },
+   {
+    "taxonId": 1569704,
+    "name": "Oreochromis niloticus x Oreochromis aureus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1007127,
+    "name": "Staphylococcus aureus bacteriophage Sb-1",
+    "rank": "no rank",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   }
+  ],
+  "message": ""
+ },
+ "strep": {
+  "query": "strep",
+  "kind": "ambiguous",
+  "candidates": [
+   {
+    "taxonId": 1313,
+    "name": "Streptococcus pneumoniae",
+    "rank": "species",
+    "group": "bacteria",
+    "lists": 2,
+    "origin": "curatedList",
+    "exact": false,
+    "why": "Scientific name starts with “strep”; on 2 curated lists",
+    "note": ""
+   },
+   {
+    "taxonId": 1314,
+    "name": "Streptococcus pyogenes",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1311,
+    "name": "Streptococcus agalactiae",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1308,
+    "name": "Streptococcus thermophilus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1309,
+    "name": "Streptococcus mutans",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 28037,
+    "name": "Streptococcus mitis",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1911,
+    "name": "Streptomyces griseus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1328,
+    "name": "Streptococcus anginosus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1334,
+    "name": "Streptococcus dysgalactiae",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1335,
+    "name": "Streptococcus equinus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 1305,
+    "name": "Streptococcus sanguinis",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   }
+  ],
+  "message": ""
+ },
+ "toxoplasma": {
+  "query": "toxoplasma",
+  "kind": "unique",
+  "candidates": [
+   {
+    "taxonId": 5810,
+    "name": "Toxoplasma",
+    "rank": "genus",
+    "group": "protozoan",
+    "lists": 0,
+    "origin": "ncbiName",
+    "exact": true,
+    "why": "NCBI Taxonomy recognizes this exact name",
+    "note": ""
+   },
+   {
+    "taxonId": 508771,
+    "name": "Toxoplasma gondii ME49",
+    "rank": "strain",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   },
+   {
+    "taxonId": 383379,
+    "name": "Toxoplasma gondii RH",
+    "rank": "strain",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion",
+    "note": ""
+   }
+  ],
+  "message": ""
+ },
+ "yeast": {
+  "query": "yeast",
+  "kind": "ambiguous",
+  "candidates": [
+   {
+    "taxonId": 4932,
+    "name": "Saccharomyces cerevisiae",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “baker's yeast”)",
+    "note": ""
+   },
+   {
+    "taxonId": 4896,
+    "name": "Schizosaccharomyces pombe",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “fission yeast”)",
+    "note": ""
+   },
+   {
+    "taxonId": 27292,
+    "name": "Saccharomyces pastorianus",
+    "rank": "species",
+    "group": "",
+    "lists": 0,
+    "origin": "ncbiSuggest",
+    "exact": false,
+    "why": "NCBI suggestion (matched “lager yeast”)",
+    "note": ""
+   }
+  ],
+  "message": ""
+ }
+}

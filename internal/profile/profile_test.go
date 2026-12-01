@@ -150,6 +150,15 @@ func TestSpecificFacts(t *testing.T) {
 	if sars.Rank != "no rank" || len(sars.Notes) == 0 || sars.Notes[0].Kind != "noRank" {
 		t.Errorf("SARS-CoV-2 should carry a no-rank note: rank %q notes %+v", sars.Rank, sars.Notes)
 	}
+	viaSarbeco := false
+	for _, l := range sars.PathogenLists {
+		if l.Via != nil && l.Via.Name == "Sarbecovirus" {
+			viaSarbeco = true
+		}
+	}
+	if !viaSarbeco {
+		t.Errorf("SARS-CoV-2 should be listed via the subgenus Sarbecovirus: %+v", sars.PathogenLists)
+	}
 	if sars.Genome.MolType == nil || sars.Genome.MolType.Value != "ssRNA(+)" {
 		t.Errorf("SARS-CoV-2 genome type: %+v", sars.Genome.MolType)
 	}

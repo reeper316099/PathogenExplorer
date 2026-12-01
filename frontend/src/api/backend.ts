@@ -1,22 +1,48 @@
 // The Backend interface is everything the UI may ask of Go. The real implementation
-// (wailsBackend.ts) calls the generated bindings; tests and Playwright use a fake that implements
-// the same interface, which is how UI flows are tested without a native window.
-import type { AppInfo, MenuCommand, NetRetryEvent, NetStatus, Theme, UISettings } from "./schemas";
+// (wailsBackend.ts) calls the generated bindings; tests and Playwright use a test double that
+// implements the same interface, which is how UI flows are tested without a native window.
+import type {
+  AppInfo,
+  Group,
+  Library,
+  MenuCommand,
+  NetRetryEvent,
+  NetStatus,
+  Profile,
+  SearchResult,
+  Theme,
+  UISettings,
+} from "./schemas";
 
-/** AppError is the one error shape the UI renders. */
+/**
+ * AppError is the one error shape the UI renders. `kind` is a network kind from Go
+ * ("network_down", "rate_limited", "timeout", "server_error", "not_found", "canceled"),
+ * "no_record", "invalid_argument", "internal", or "validation" (zod rejected the data).
+ */
 export interface AppError {
-  kind: "backend" | "validation";
+  kind: string;
   message: string;
+  retryAfterSec: number;
 }
 
 /** Result is either data or an AppError; UI code never sees a thrown exception from the API. */
 export type Result<T> = { ok: true; value: T } | { ok: false; error: AppError };
+
+/** Cancellable is a result the caller may abandon (e.g. the user typed another letter). */
+export interface Cancellable<T> {
+  result: Promise<Result<T>>;
+  cancel: () => void;
+}
 
 /** Unsubscribe stops an event subscription. */
 export type Unsubscribe = () => void;
 
 /** Backend lists every call and event the frontend uses. */
 export interface Backend {
+  search(query: string, group: Group | ""): Cancellable<SearchResult>;
+  getProfile(taxonId: number): Cancellable<Profile>;
+  getLibrary(): Promise<Result<Library>>;
+  toggleFavorite(taxonId: number): Promise<Result<boolean>>;
   appInfo(): Promise<Result<AppInfo>>;
   netStatus(): Promise<Result<NetStatus>>;
   setOfflineMode(on: boolean): Promise<Result<null>>;
@@ -34,6 +60,6 @@ export function ok<T>(value: T): Result<T> {
 }
 
 /** fail wraps an error. */
-export function fail<T>(kind: AppError["kind"], message: string): Result<T> {
-  return { ok: false, error: { kind, message } };
+export function fail<T>(kind: string, message: string, retryAfterSec = 0): Result<T> {
+  return { ok: false, error: { kind, message, retryAfterSec } };
 }

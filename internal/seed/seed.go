@@ -182,16 +182,24 @@ func (s *Seed) Memberships(id model.TaxonID) []model.ListMembership {
 	return out
 }
 
-// AncestorMemberships returns memberships of ancestors in lineage (e.g. "Enterobacterales" for
-// E. coli), labeled with Via so the UI can say "listed at order level".
-func (s *Seed) AncestorMemberships(lineage []model.LineageNode, self model.TaxonID) []model.ListMembership {
+// AncestorMemberships returns memberships of the taxon's ancestors (e.g. "Enterobacterales" for
+// E. coli, or the subgenus Sarbecovirus for SARS-CoV-2), labeled with Via so the UI can say
+// "listed at order level". ancestors is NCBI's full parent chain, which includes ranks such as
+// subgenus that the major-rank lineage leaves out; names and ranks come from the seed entry.
+func (s *Seed) AncestorMemberships(ancestors []model.TaxonID, self model.TaxonID) []model.ListMembership {
 	var out []model.ListMembership
-	for _, n := range lineage {
-		if n.TaxonID == self {
+	seen := map[model.TaxonID]bool{self: true}
+	for _, id := range ancestors {
+		if seen[id] {
 			continue
 		}
-		for _, m := range s.Memberships(n.TaxonID) {
-			via := model.RankLevel{TaxonID: n.TaxonID, Name: n.Name, Rank: n.Rank}
+		seen[id] = true
+		e, ok := s.byID[id]
+		if !ok {
+			continue
+		}
+		for _, m := range s.Memberships(id) {
+			via := model.RankLevel{TaxonID: id, Name: e.ScientificName, Rank: e.Rank}
 			m.Via = &via
 			out = append(out, m)
 		}

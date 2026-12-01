@@ -1,33 +1,39 @@
 // Real Backend: calls the Wails-generated bindings and validates every reply with zod.
 import { Events } from "@wailsio/runtime";
+import type { z } from "zod";
 import * as App from "../../bindings/github.com/reeper316099/pathogenexplorer/appservice";
 import { MenuCommand as MenuCommandEvent, NetRetry as NetRetryEvent } from "../../bindings/events";
-import { fail, ok, type Backend, type Result } from "./backend";
+import { fail, ok, type Backend, type Cancellable, type Result } from "./backend";
+import { toError } from "./errors";
 import {
   AppInfoSchema,
+  LibrarySchema,
   MenuCommandSchema,
   NetRetryEventSchema,
   NetStatusSchema,
+  ProfileSchema,
+  SearchResultSchema,
   UISettingsSchema,
 } from "./schemas";
-import type { z } from "zod";
 
-/** call runs a binding, converts a rejected promise into an AppError, and validates the reply. */
+/** validate checks a reply against its schema. */
+function validate<S extends z.ZodType>(raw: unknown, schema: S): Result<z.output<S>> {
+  const parsed = schema.safeParse(raw);
+  if (!parsed.success)
+    return fail("validation", `Unexpected data from the app backend: ${parsed.error.message}`);
+  return ok(parsed.data);
+}
+
+/** call runs a binding and validates the reply. */
 async function call<S extends z.ZodType>(
   fn: () => Promise<unknown>,
   schema: S,
 ): Promise<Result<z.output<S>>> {
-  let raw: unknown;
   try {
-    raw = await fn();
+    return validate(await fn(), schema);
   } catch (e: unknown) {
-    return fail("backend", e instanceof Error ? e.message : String(e));
+    return toError(e);
   }
-  const parsed = schema.safeParse(raw);
-  if (!parsed.success) {
-    return fail("validation", `Unexpected data from the app backend: ${parsed.error.message}`);
-  }
-  return ok(parsed.data);
 }
 
 /** callVoid runs a binding that returns nothing. */
@@ -36,12 +42,40 @@ async function callVoid(fn: () => Promise<unknown>): Promise<Result<null>> {
     await fn();
     return ok(null);
   } catch (e: unknown) {
-    return fail("backend", e instanceof Error ? e.message : String(e));
+    return toError(e);
   }
+}
+
+/** cancellable wraps a Wails CancellablePromise so the caller can cancel; Go's ctx is then canceled. */
+function cancellable<S extends z.ZodType>(
+  start: () => Promise<unknown> & { cancel: () => void },
+  schema: S,
+): Cancellable<z.output<S>> {
+  const p = start();
+  return {
+    result: p.then(
+      (raw) => validate(raw, schema),
+      (e: unknown) => toError<z.output<S>>(e),
+    ),
+    cancel: () => {
+      p.cancel();
+    },
+  };
 }
 
 /** wailsBackend is the production Backend. */
 export const wailsBackend: Backend = {
+  search: (query, group) => cancellable(() => App.Search(query, group), SearchResultSchema),
+  getProfile: (taxonId) => cancellable(() => App.GetProfile(taxonId), ProfileSchema),
+  getLibrary: () => call(() => App.GetLibrary(), LibrarySchema),
+  toggleFavorite: async (taxonId) => {
+    try {
+      const v: unknown = await App.ToggleFavorite(taxonId);
+      return typeof v === "boolean" ? ok(v) : fail("validation", "Unexpected favorite state");
+    } catch (e: unknown) {
+      return toError(e);
+    }
+  },
   appInfo: () => call(() => App.AppInfo(), AppInfoSchema),
   netStatus: () => call(() => App.NetStatus(), NetStatusSchema),
   setOfflineMode: (on) => callVoid(() => App.SetOfflineMode(on)),

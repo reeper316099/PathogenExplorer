@@ -14,3 +14,5 @@ frontend/node_modules/
 .task/
 # macOS duplicate copies ("file 2.ext")
 * 2.*
+frontend/test-results/
+frontend/playwright-report/

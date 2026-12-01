@@ -1,92 +1,132 @@
-// The app shell: gradient top bar with search, left rail (recents/favorites), main workspace and
-// status bar. Phase 2 ships the frame only; search, profiles and browsing arrive in Milestones A–C.
+// The app shell: gradient top bar with the search box, left rail (favorites, recents), the
+// workspace that shows the current route, and the status bar. Routing is hash-based, so the
+// browser history gives back/forward.
 import type { Backend } from "../api/backend";
-import type { AppInfo, MenuCommand } from "../api/schemas";
+import type { MenuCommand } from "../api/schemas";
+import { navigate, parseRoute, type Route } from "../router";
+import { aboutView } from "./aboutView";
 import { el } from "./dom";
+import { ProfileView } from "./profileView";
+import { Rail } from "./rail";
+import { SearchView } from "./searchView";
 import { StatusBar, describeRetry } from "./statusBar";
 import { applyTheme, nextTheme, osPrefersDark, resolveTheme, type Resolved } from "./theme";
 
 /** How often the status bar re-reads network and cache state. */
 const STATUS_POLL_MS = 5000;
 
+/** Typing pauses this long before a search runs. */
+const SEARCH_DEBOUNCE_MS = 250;
+
 /** Commands arriving twice this close together (menu accelerator + keydown) run once. */
 const DUPLICATE_WINDOW_MS = 250;
 
-/** Shell holds references the command handlers need. */
+/** Shell holds the long-lived pieces of the UI. */
 export class Shell {
   private readonly status = new StatusBar();
   private readonly search: HTMLInputElement;
-  private readonly dialog: HTMLDialogElement;
+  private readonly workspace: HTMLElement;
+  private readonly rail: Rail;
+  private readonly searchView: SearchView;
+  private readonly profileView: ProfileView;
   private resolved: Resolved = "light";
   private lastCommand: { cmd: MenuCommand; at: number } | undefined;
+  private debounce: number | undefined;
 
   /** constructor builds the static layout inside root. */
   constructor(
     root: HTMLElement,
     private readonly backend: Backend,
   ) {
+    this.rail = new Rail(backend);
+    this.searchView = new SearchView(backend);
+    this.profileView = new ProfileView(backend, {
+      onLoaded: () => {
+        void this.rail.refresh();
+      },
+      onFavoriteChanged: () => {
+        void this.rail.refresh();
+      },
+      flash: (m) => {
+        this.status.flash(m, 4000);
+      },
+    });
     this.search = el("input", {
       type: "search",
       id: "search",
       class: "search-input",
-      placeholder: "Search arrives in Milestone A",
-      "aria-label": "Search organisms (not available in this build yet)",
-      disabled: true,
+      placeholder: "Search organisms — name, common name, synonym or taxon ID (Ctrl/⌘ K)",
+      "aria-label": "Search organisms",
+      autocomplete: "off",
+      spellcheck: "false",
+    });
+    this.search.addEventListener("input", () => {
+      window.clearTimeout(this.debounce);
+      this.debounce = window.setTimeout(() => {
+        const current = parseRoute(location.hash);
+        const group = current.name === "search" ? current.group : "";
+        navigate({ name: "search", q: this.search.value, group }, current.name === "search");
+      }, SEARCH_DEBOUNCE_MS);
+    });
+    this.search.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        window.clearTimeout(this.debounce);
+        const current = parseRoute(location.hash);
+        if (current.name === "search" && current.q === this.search.value) {
+          if (!this.searchView.openUnique())
+            document.querySelector<HTMLButtonElement>("button.result")?.focus();
+        } else {
+          navigate({
+            name: "search",
+            q: this.search.value,
+            group: current.name === "search" ? current.group : "",
+          });
+        }
+      } else if (e.key === "ArrowDown") {
+        document.querySelector<HTMLButtonElement>("button.result")?.focus();
+        e.preventDefault();
+      }
     });
     const themeButton = el(
       "button",
-      { type: "button", class: "icon-button", "aria-label": "Toggle dark mode (Ctrl or Cmd + D)" },
+      { type: "button", class: "icon-button", "aria-label": "Toggle dark mode (Ctrl or ⌘ + D)" },
       "◐",
     );
     themeButton.addEventListener("click", () => void this.run("toggle-theme"));
-
+    const aboutButton = el(
+      "button",
+      { type: "button", class: "icon-button", "aria-label": "About, sources and limitations" },
+      "ⓘ",
+    );
+    aboutButton.addEventListener("click", () => {
+      navigate({ name: "about" });
+    });
+    const home = el(
+      "button",
+      { type: "button", class: "brand", "aria-label": "PathogenExplorer home" },
+      el("span", { class: "brand-mark", "aria-hidden": "true" }),
+      "PathogenExplorer",
+    );
+    home.addEventListener("click", () => {
+      navigate({ name: "home" });
+    });
     const header = el(
       "header",
       { class: "top-bar" },
-      el(
-        "div",
-        { class: "brand" },
-        el("span", { class: "brand-mark", "aria-hidden": "true" }),
-        "PathogenExplorer",
-      ),
-      el("div", { class: "search-wrap" }, this.search),
+      home,
+      el("div", { class: "search-wrap", role: "search" }, this.search),
+      aboutButton,
       themeButton,
     );
-    const rail = el(
-      "nav",
-      { class: "left-rail", "aria-label": "Recents and favorites" },
-      el("h2", {}, "Recents"),
-      el("p", { class: "muted" }, "Organisms you open will be listed here."),
-      el("h2", {}, "Favorites"),
-      el("p", { class: "muted" }, "Star an organism to keep it here."),
+    this.workspace = el("main", { class: "workspace", id: "workspace", tabindex: "-1" });
+    root.replaceChildren(
+      header,
+      el("div", { class: "body" }, this.rail.root, this.workspace),
+      this.status.root,
     );
-    const sourcesButton = el("button", { type: "button", class: "button" }, "Data sources and licences");
-    sourcesButton.addEventListener("click", () => void this.run("data-sources"));
-    const main = el(
-      "main",
-      { class: "workspace", id: "workspace" },
-      el(
-        "section",
-        { class: "card welcome" },
-        el("h1", {}, "An educational reference for infectious organisms"),
-        el(
-          "p",
-          { class: "safety-note" },
-          "Educational reference only. Not medical advice. Every fact will show its source, and gaps are shown as “not available”.",
-        ),
-        el(
-          "p",
-          {},
-          "This build contains the app frame, network layer and cache. Organism search and profiles arrive in Milestone A.",
-        ),
-        sourcesButton,
-      ),
-    );
-    this.dialog = el("dialog", { class: "dialog", "aria-labelledby": "dialog-title" });
-    root.replaceChildren(header, el("div", { class: "body" }, rail, main), this.status.root, this.dialog);
   }
 
-  /** start loads settings, subscribes to events and begins status polling. */
+  /** start loads settings and the library, subscribes to events and shows the current route. */
   async start(): Promise<void> {
     const s = await this.backend.getSettings();
     this.resolved = resolveTheme(s.ok ? s.value.theme : "system", osPrefersDark());
@@ -98,18 +138,46 @@ export class Shell {
       this.status.flash(describeRetry(e), e.waitMs + 1000);
     });
     document.addEventListener("keydown", (e) => {
-      const mod = e.metaKey || e.ctrlKey;
-      if (!mod) return;
-      if (e.key.toLowerCase() === "k") {
+      if (!(e.metaKey || e.ctrlKey)) return;
+      const k = e.key.toLowerCase();
+      if (k === "k" || k === "d") {
         e.preventDefault();
-        void this.run("focus-search");
-      } else if (e.key.toLowerCase() === "d") {
-        e.preventDefault();
-        void this.run("toggle-theme");
+        void this.run(k === "k" ? "focus-search" : "toggle-theme");
       }
     });
+    window.addEventListener("hashchange", () => {
+      this.route(parseRoute(location.hash));
+    });
+    await this.rail.refresh();
+    this.route(parseRoute(location.hash));
     await this.refreshStatus();
     window.setInterval(() => void this.refreshStatus(), STATUS_POLL_MS);
+  }
+
+  /** route shows the view for r. */
+  private route(r: Route): void {
+    switch (r.name) {
+      case "home":
+        this.profileView.cancel();
+        this.search.value = "";
+        this.searchView.show("", "");
+        this.workspace.replaceChildren(this.searchView.root);
+        return;
+      case "search":
+        this.profileView.cancel();
+        if (document.activeElement !== this.search) this.search.value = r.q;
+        this.searchView.show(r.q, r.group);
+        this.workspace.replaceChildren(this.searchView.root);
+        return;
+      case "taxon":
+        this.searchView.cancel();
+        this.profileView.show(r.id, r.tab, this.rail.favorites);
+        this.workspace.replaceChildren(this.profileView.root);
+        return;
+      case "about":
+        this.workspace.replaceChildren(aboutView(this.backend));
+        return;
+    }
   }
 
   /** run executes a command once, even if both the menu accelerator and keydown deliver it. */
@@ -124,12 +192,11 @@ export class Shell {
         return;
       case "focus-search":
         this.search.focus();
+        this.search.select();
         return;
       case "about":
-        await this.showAbout();
-        return;
       case "data-sources":
-        await this.showDataSources();
+        navigate({ name: "about" });
         return;
       case "export":
         this.status.flash("Export arrives in Milestone C.", 4000);
@@ -159,70 +226,4 @@ export class Shell {
     if (r.ok) this.status.update(r.value);
     else this.status.showError(r.error.message);
   }
-
-  /** showAbout opens the About dialog with build info and the educational-use statement. */
-  private async showAbout(): Promise<void> {
-    const info = await this.backend.appInfo();
-    const body = info.ok
-      ? el(
-          "dl",
-          { class: "facts" },
-          ...pair("Version", info.value.version),
-          ...pair("Platform", info.value.platform),
-          ...pair("Built with", info.value.goVersion),
-        )
-      : el("p", { class: "error" }, `Could not read app info: ${info.error.message}`);
-    this.openDialog(
-      "About PathogenExplorer",
-      el("p", {}, "An educational desktop reference for infectious organisms. Not medical advice."),
-      body,
-      el(
-        "p",
-        { class: "muted" },
-        "Code: MIT licence. Data and text belong to their providers under their own licences.",
-      ),
-    );
-  }
-
-  /** showDataSources lists the hosts the app contacts (from Go, so it can't drift from the code). */
-  private async showDataSources(): Promise<void> {
-    const info = await this.backend.appInfo();
-    const list = info.ok ? hostList(info.value) : el("p", { class: "error" }, info.error.message);
-    this.openDialog(
-      "Data sources and licences",
-      el("p", {}, "The app only contacts these hosts, over HTTPS, at polite rates:"),
-      list,
-      el(
-        "p",
-        { class: "muted" },
-        "Full licence and attribution details are added with the profile pages in Milestone A.",
-      ),
-    );
-  }
-
-  /** openDialog fills the shared <dialog> with a title, content and a Close button. */
-  private openDialog(title: string, ...content: Node[]): void {
-    const close = el("button", { type: "button", class: "button" }, "Close");
-    close.addEventListener("click", () => {
-      this.dialog.close();
-    });
-    this.dialog.replaceChildren(
-      el("h2", { id: "dialog-title" }, title),
-      ...content,
-      el("div", { class: "dialog-actions" }, close),
-    );
-    if (typeof this.dialog.showModal === "function") this.dialog.showModal();
-    else this.dialog.setAttribute("open", "");
-    close.focus();
-  }
-}
-
-/** pair builds one term/definition row. */
-function pair(term: string, value: string): HTMLElement[] {
-  return [el("dt", {}, term), el("dd", {}, value)];
-}
-
-/** hostList renders API hosts in monospace. */
-function hostList(info: AppInfo): HTMLElement {
-  return el("ul", { class: "host-list" }, ...info.apiHosts.map((h) => el("li", {}, el("code", {}, h))));
 }

@@ -58,7 +58,7 @@ func TestKnownEntries(t *testing.T) {
 		t.Fatal("Toxoplasma gondii is on none of the lists and must not be in the seed")
 	}
 	// Ancestor membership: E. coli is listed via the order Enterobacterales.
-	via := s.AncestorMemberships([]model.LineageNode{{Rank: "order", Name: "Enterobacterales", TaxonID: 91347}}, 562)
+	via := s.AncestorMemberships([]model.TaxonID{1, 2, 1224, 91347, 543, 561}, 562)
 	if len(via) == 0 || via[0].Via == nil || via[0].Via.Name != "Enterobacterales" {
 		t.Fatalf("expected Enterobacterales membership via ancestor: %+v", via)
 	}

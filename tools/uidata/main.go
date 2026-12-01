@@ -1,0 +1,77 @@
+// Command uidata exports profiles and search results built from the recorded API fixtures (no
+// network) as JSON for the frontend's test double. The UI tests and screenshots therefore show
+// exactly what the Go code produces from real (recorded) API responses — not hand-made data.
+//
+//	go run ./tools/uidata
+package main
+
+import (
+	"context"
+	"encoding/json"
+	"fmt"
+	"log"
+	"os"
+	"path/filepath"
+
+	"github.com/reeper316099/pathogenexplorer/internal/diag"
+	"github.com/reeper316099/pathogenexplorer/internal/model"
+	"github.com/reeper316099/pathogenexplorer/internal/profile"
+	"github.com/reeper316099/pathogenexplorer/internal/resolve"
+	"github.com/reeper316099/pathogenexplorer/internal/seed"
+	"github.com/reeper316099/pathogenexplorer/internal/testfix"
+)
+
+// main builds every test-set profile and every test query from fixtures and writes them out.
+func main() {
+	out := filepath.Join("frontend", "tests", "data")
+	if err := os.MkdirAll(out, 0o750); err != nil {
+		log.Fatal(err)
+	}
+	fs, err := testfix.Load(testfix.Dir())
+	if err != nil {
+		log.Fatal(err)
+	}
+	raw, err := os.ReadFile(filepath.Join("data", "seed-pathogens.json"))
+	if err != nil {
+		log.Fatal(err)
+	}
+	sd, err := seed.Load(raw)
+	if err != nil {
+		log.Fatal(err)
+	}
+	b := profile.NewBuilder(testfix.NewReplayer(fs), diag.New(""), sd)
+	ctx := context.Background()
+	profiles := map[string]model.PathogenProfile{}
+	for _, tc := range testfix.TestSet {
+		id, err := model.ParseTaxonID(tc.ID)
+		if err != nil {
+			log.Fatal(err)
+		}
+		p, err := b.Build(ctx, id)
+		if err != nil {
+			continue // the deleted-ID case has no profile; the UI test double reports no_record
+		}
+		profiles[tc.ID] = p
+	}
+	searches := map[string]resolve.Result{}
+	r := resolve.New(b.Tax, sd)
+	for _, q := range testfix.TestQueries {
+		res, err := r.Resolve(ctx, q, "")
+		if err != nil {
+			log.Fatalf("resolve %q: %v", q, err)
+		}
+		searches[q] = res
+	}
+	write := func(name string, v any) {
+		data, err := json.MarshalIndent(v, "", " ")
+		if err != nil {
+			log.Fatal(err)
+		}
+		if err := os.WriteFile(filepath.Join(out, name), append(data, '\n'), 0o600); err != nil {
+			log.Fatal(err)
+		}
+	}
+	write("profiles.json", profiles)
+	write("searches.json", searches)
+	fmt.Printf("wrote %d profiles and %d searches to %s (built from recorded fixtures)\n", len(profiles), len(searches), out)
+}
