@@ -161,7 +161,8 @@ func main() {
 		e := entries[res.t.ID]
 		if e == nil {
 			e = &seed.Entry{TaxID: int64(res.t.ID), ScientificName: res.t.Name, Rank: res.t.Rank,
-				Group: ncbitax.GroupOf(res.t), Synonyms: []string{}, CommonNames: res.names.CommonNames}
+				Group: ncbitax.GroupOf(res.t), Synonyms: []string{}, CommonNames: res.names.CommonNames,
+				Lineage: lineageWithSelf(res.t)}
 			if e.CommonNames == nil {
 				e.CommonNames = []string{}
 			}
@@ -219,4 +220,14 @@ func pageContains(ctx context.Context, c *netlayer.Client, ev seed.Evidence) boo
 	}
 	text := strings.Join(strings.Fields(html.UnescapeString(tagRE.ReplaceAllString(string(r.Body), " "))), " ")
 	return strings.Contains(strings.ToLower(text), strings.ToLower(ev.Term))
+}
+
+// lineageWithSelf returns NCBI's major-rank lineage, appending the taxon itself when it has no
+// major rank (e.g. "no rank" virus names), so every entry is a node in the browse tree.
+func lineageWithSelf(t ncbitax.Taxon) []model.LineageNode {
+	out := append([]model.LineageNode{}, t.Lineage...)
+	if len(out) == 0 || out[len(out)-1].TaxonID != t.ID {
+		out = append(out, model.LineageNode{Rank: t.Rank, Name: t.Name, TaxonID: t.ID})
+	}
+	return out
 }

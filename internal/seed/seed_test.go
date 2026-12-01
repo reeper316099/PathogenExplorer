@@ -66,7 +66,8 @@ func TestKnownEntries(t *testing.T) {
 
 func TestValidateRejectsBadFiles(t *testing.T) {
 	good := File{SchemaVersion: SchemaVersion, Lists: map[string]List{"l": {Title: "T", Citation: "C", URL: "https://x"}},
-		Entries: []Entry{{TaxID: 1, ScientificName: "A", Rank: "species", Group: model.GroupBacteria, Lists: []Membership{{ListID: "l", Tier: "t", ListedAs: "A"}}}}}
+		Entries: []Entry{{TaxID: 1, ScientificName: "A", Rank: "species", Group: model.GroupBacteria, Lists: []Membership{{ListID: "l", Tier: "t", ListedAs: "A"}},
+			Lineage: []model.LineageNode{{Rank: "domain", Name: "Bacteria", TaxonID: 2}}}}}
 	if err := Validate(good); err != nil {
 		t.Fatalf("good file rejected: %v", err)
 	}
@@ -77,6 +78,7 @@ func TestValidateRejectsBadFiles(t *testing.T) {
 		"bad group":     func(f *File) { f.Entries[0].Group = "plant" },
 		"bad id":        func(f *File) { f.Entries[0].TaxID = 0 },
 		"wrong version": func(f *File) { f.SchemaVersion = 1 },
+		"no lineage":    func(f *File) { f.Entries[0].Lineage = nil },
 		"http evidence": func(f *File) { f.Entries[0].Lists[0].MappingEvidence = &Evidence{URL: "http://x", Term: "t"} },
 	}
 	for name, mutate := range mutations {
@@ -88,7 +90,7 @@ func TestValidateRejectsBadFiles(t *testing.T) {
 			t.Errorf("%s: should be rejected", name)
 		}
 	}
-	if _, err := Load([]byte(`{"schemaVersion":2,"surprise":true}`)); err == nil || !strings.Contains(err.Error(), "unknown field") {
+	if _, err := Load([]byte(`{"schemaVersion":3,"surprise":true}`)); err == nil || !strings.Contains(err.Error(), "unknown field") {
 		t.Errorf("unknown fields in our own file must be rejected, got %v", err)
 	}
 }

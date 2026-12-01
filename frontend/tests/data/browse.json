@@ -1,0 +1,3025 @@
+{
+ "basis": "Counts are organisms in the bundled curated list (145 entries, generated 2026-12-01 from 6 public lists), not every species in a group.",
+ "total": 145,
+ "groups": [
+  {
+   "group": "bacteria",
+   "count": 47,
+   "items": [
+    {
+     "taxonId": 469,
+     "name": "Acinetobacter",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 470,
+     "name": "Acinetobacter baumannii",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 948,
+     "name": "Anaplasma phagocytophilum",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 1392,
+     "name": "Bacillus anthracis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 520,
+     "name": "Bordetella pertussis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 139,
+     "name": "Borreliella burgdorferi",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 234,
+     "name": "Brucella",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 28450,
+     "name": "Burkholderia pseudomallei",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 194,
+     "name": "Campylobacter",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 2
+    },
+    {
+     "taxonId": 813,
+     "name": "Chlamydia trachomatis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2
+    },
+    {
+     "taxonId": 1496,
+     "name": "Clostridioides difficile",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 1491,
+     "name": "Clostridium botulinum",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 1513,
+     "name": "Clostridium tetani",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 1717,
+     "name": "Corynebacterium diphtheriae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 777,
+     "name": "Coxiella burnetii",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 413496,
+     "name": "Cronobacter",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 945,
+     "name": "Ehrlichia chaffeensis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 947,
+     "name": "Ehrlichia ewingii",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 91347,
+     "name": "Enterobacterales",
+     "rank": "order",
+     "group": "bacteria",
+     "lists": 3
+    },
+    {
+     "taxonId": 1350,
+     "name": "Enterococcus",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 1352,
+     "name": "Enterococcus faecium",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 562,
+     "name": "Escherichia coli",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 263,
+     "name": "Francisella tularensis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 727,
+     "name": "Haemophilus influenzae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3
+    },
+    {
+     "taxonId": 573,
+     "name": "Klebsiella pneumoniae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 445,
+     "name": "Legionella",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 171,
+     "name": "Leptospira",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 1639,
+     "name": "Listeria monocytogenes",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 1769,
+     "name": "Mycobacterium leprae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2
+    },
+    {
+     "taxonId": 1773,
+     "name": "Mycobacterium tuberculosis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3
+    },
+    {
+     "taxonId": 1809,
+     "name": "Mycobacterium ulcerans",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 2097,
+     "name": "Mycoplasmoides genitalium",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 485,
+     "name": "Neisseria gonorrhoeae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3
+    },
+    {
+     "taxonId": 487,
+     "name": "Neisseria meningitidis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2
+    },
+    {
+     "taxonId": 287,
+     "name": "Pseudomonas aeruginosa",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2
+    },
+    {
+     "taxonId": 783,
+     "name": "Rickettsia rickettsii",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 28901,
+     "name": "Salmonella enterica",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 4
+    },
+    {
+     "taxonId": 90370,
+     "name": "Salmonella enterica subsp. enterica serovar Typhi",
+     "rank": "no rank",
+     "group": "bacteria",
+     "lists": 3
+    },
+    {
+     "taxonId": 620,
+     "name": "Shigella",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 3
+    },
+    {
+     "taxonId": 622,
+     "name": "Shigella dysenteriae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 1280,
+     "name": "Staphylococcus aureus",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3
+    },
+    {
+     "taxonId": 1313,
+     "name": "Streptococcus pneumoniae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2
+    },
+    {
+     "taxonId": 160,
+     "name": "Treponema pallidum",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 168,
+     "name": "Treponema pallidum subsp. pertenue",
+     "rank": "subspecies",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 662,
+     "name": "Vibrio",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1
+    },
+    {
+     "taxonId": 666,
+     "name": "Vibrio cholerae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2
+    },
+    {
+     "taxonId": 632,
+     "name": "Yersinia pestis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2
+    }
+   ]
+  },
+  {
+   "group": "virus",
+   "count": 56,
+   "items": [
+    {
+     "taxonId": 2955291,
+     "name": "Alphainfluenzavirus influenzae",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3426298,
+     "name": "Alphavirus chikungunya",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3426322,
+     "name": "Alphavirus venezuelan",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 2748958,
+     "name": "Bandavirus dabieense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 37124,
+     "name": "Chikungunya virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 11021,
+     "name": "Eastern equine encephalitis virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3428500,
+     "name": "Enterovirus alphacoxsackie",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3428505,
+     "name": "Enterovirus coxsackiepol",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3428506,
+     "name": "Enterovirus deconjuncti",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052225,
+     "name": "Henipavirus nipahense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3407641,
+     "name": "Hepatovirus ahepa",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 10335,
+     "name": "Human alphaherpesvirus 3",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 11676,
+     "name": "Human immunodeficiency virus 1",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 11320,
+     "name": "Influenza A virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3418650,
+     "name": "Lentivirus humimdef1",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 11292,
+     "name": "Lyssavirus rabies",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3430641,
+     "name": "Mamastrovirus virginiaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 2169991,
+     "name": "Mammarenavirus juninense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3052310,
+     "name": "Mammarenavirus lassaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3052314,
+     "name": "Mammarenavirus lujoense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3052317,
+     "name": "Mammarenavirus machupoense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3241406,
+     "name": "Mastadenovirus blackbeardi",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 2509494,
+     "name": "Merbecovirus",
+     "rank": "subgenus",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3048148,
+     "name": "Metapneumovirus hominis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 1714619,
+     "name": "Orthobornavirus bornaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052429,
+     "name": "Orthobunyavirus oropoucheense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3052460,
+     "name": "Orthoebolavirus sudanense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052462,
+     "name": "Orthoebolavirus zairense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052464,
+     "name": "Orthoflavivirus denguei",
+     "rank": "species",
+     "group": "virus",
+     "lists": 3
+    },
+    {
+     "taxonId": 3052465,
+     "name": "Orthoflavivirus encephalitidis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3046277,
+     "name": "Orthoflavivirus flavi",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3048448,
+     "name": "Orthoflavivirus nilense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3048459,
+     "name": "Orthoflavivirus zikaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3052480,
+     "name": "Orthohantavirus hantanense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052499,
+     "name": "Orthohantavirus sinnombreense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052230,
+     "name": "Orthohepacivirus hominis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3431302,
+     "name": "Orthohepadnavirus hominoidei",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3052505,
+     "name": "Orthomarburgvirus marburgense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3052518,
+     "name": "Orthonairovirus haemorrhagiae",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 2956252,
+     "name": "Orthopicobirnavirus hominis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3431483,
+     "name": "Orthopoxvirus monkeypox",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 10245,
+     "name": "Orthopoxvirus vaccinia",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3431487,
+     "name": "Orthopoxvirus variola",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 3422298,
+     "name": "Orthoreovirus mammalis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052560,
+     "name": "Orthorubulavirus parotitidis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 1678143,
+     "name": "Paslahepevirus balayani",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052676,
+     "name": "Phlebovirus riftense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2
+    },
+    {
+     "taxonId": 11083,
+     "name": "Powassan virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 3052707,
+     "name": "Protoparvovirus carnivoran1",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 10912,
+     "name": "Rotavirus",
+     "rank": "genus",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 2846071,
+     "name": "Rubivirus rubellae",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 2509511,
+     "name": "Sarbecovirus",
+     "rank": "subgenus",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 11080,
+     "name": "St. Louis encephalitis virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 11271,
+     "name": "Vesiculovirus",
+     "rank": "genus",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 11082,
+     "name": "West Nile virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1
+    },
+    {
+     "taxonId": 11039,
+     "name": "Western equine encephalitis virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "group": "fungus",
+   "count": 19,
+   "items": [
+    {
+     "taxonId": 746128,
+     "name": "Aspergillus fumigatus",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 2
+    },
+    {
+     "taxonId": 5475,
+     "name": "Candida",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 5476,
+     "name": "Candida albicans",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 5482,
+     "name": "Candida tropicalis",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 498019,
+     "name": "Candidozyma auris",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 3
+    },
+    {
+     "taxonId": 5500,
+     "name": "Coccidioides",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 2
+    },
+    {
+     "taxonId": 37769,
+     "name": "Cryptococcus gattii",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 5207,
+     "name": "Cryptococcus neoformans",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 5506,
+     "name": "Fusarium",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 5036,
+     "name": "Histoplasma",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 5480,
+     "name": "Lodderomyces parapsilosis",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 41688,
+     "name": "Lomentospora prolificans",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 4827,
+     "name": "Mucorales",
+     "rank": "order",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 5478,
+     "name": "Nakaseomyces glabratus",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 38946,
+     "name": "Paracoccidioides",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 4909,
+     "name": "Pichia kudriavzevii",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 42068,
+     "name": "Pneumocystis jirovecii",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 41687,
+     "name": "Scedosporium",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1
+    },
+    {
+     "taxonId": 37727,
+     "name": "Talaromyces marneffei",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "group": "protozoan",
+   "count": 9,
+   "items": [
+    {
+     "taxonId": 5864,
+     "name": "Babesia",
+     "rank": "genus",
+     "group": "protozoan",
+     "lists": 1
+    },
+    {
+     "taxonId": 5806,
+     "name": "Cryptosporidium",
+     "rank": "genus",
+     "group": "protozoan",
+     "lists": 1
+    },
+    {
+     "taxonId": 88456,
+     "name": "Cyclospora cayetanensis",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1
+    },
+    {
+     "taxonId": 5741,
+     "name": "Giardia duodenalis",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1
+    },
+    {
+     "taxonId": 5658,
+     "name": "Leishmania",
+     "rank": "genus",
+     "group": "protozoan",
+     "lists": 1
+    },
+    {
+     "taxonId": 5820,
+     "name": "Plasmodium",
+     "rank": "genus",
+     "group": "protozoan",
+     "lists": 1
+    },
+    {
+     "taxonId": 5833,
+     "name": "Plasmodium falciparum",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1
+    },
+    {
+     "taxonId": 5691,
+     "name": "Trypanosoma brucei",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1
+    },
+    {
+     "taxonId": 5693,
+     "name": "Trypanosoma cruzi",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "group": "helminth",
+   "count": 13,
+   "items": [
+    {
+     "taxonId": 51022,
+     "name": "Ancylostoma duodenale",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6252,
+     "name": "Ascaris lumbricoides",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6279,
+     "name": "Brugia malayi",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 318479,
+     "name": "Dracunculus medinensis",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6210,
+     "name": "Echinococcus granulosus",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6211,
+     "name": "Echinococcus multilocularis",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 51031,
+     "name": "Necator americanus",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6282,
+     "name": "Onchocerca volvulus",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6181,
+     "name": "Schistosoma",
+     "rank": "genus",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6204,
+     "name": "Taenia solium",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6333,
+     "name": "Trichinella",
+     "rank": "genus",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 36087,
+     "name": "Trichuris trichiura",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    },
+    {
+     "taxonId": 6293,
+     "name": "Wuchereria bancrofti",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1
+    }
+   ]
+  },
+  {
+   "group": "other",
+   "count": 1,
+   "items": [
+    {
+     "taxonId": 52283,
+     "name": "Sarcoptes scabiei",
+     "rank": "species",
+     "group": "other",
+     "lists": 1
+    }
+   ]
+  }
+ ],
+ "lists": [
+  {
+   "id": "cdc-ar-threats-2026",
+   "title": "CDC Antimicrobial Resistance Threats Report, 2026 update",
+   "publisher": "U.S. Centers for Disease Control and Prevention",
+   "year": 2026,
+   "url": "https://arpsp.cdc.gov/artr/antimicrobial-resistance-threats",
+   "citation": "CDC. Antimicrobial Resistance Threats Report, 2026 update. Atlanta, GA: U.S. Department of Health and Human Services, CDC; 2026.",
+   "count": 21,
+   "members": [
+    {
+     "taxonId": 469,
+     "name": "Acinetobacter",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "urgent",
+     "listedAs": "Carbapenem-resistant Acinetobacter",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 498019,
+     "name": "Candidozyma auris",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 3,
+     "tier": "urgent",
+     "listedAs": "Candida auris (C. auris)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 91347,
+     "name": "Enterobacterales",
+     "rank": "order",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "urgent",
+     "listedAs": "Carbapenem-resistant Enterobacterales (CRE)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 485,
+     "name": "Neisseria gonorrhoeae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "urgent",
+     "listedAs": "Drug-resistant Neisseria gonorrhoeae",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 194,
+     "name": "Campylobacter",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "serious",
+     "listedAs": "Drug-resistant Campylobacter",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5475,
+     "name": "Candida",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "serious",
+     "listedAs": "Drug-resistant Candida",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1496,
+     "name": "Clostridioides difficile",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "serious",
+     "listedAs": "Clostridioides difficile (C. diff)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 91347,
+     "name": "Enterobacterales",
+     "rank": "order",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "serious",
+     "listedAs": "Extended-spectrum cephalosporin-resistant Enterobacterales (ESC-RE)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1350,
+     "name": "Enterococcus",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "serious",
+     "listedAs": "Vancomycin-resistant Enterococcus (VRE)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1773,
+     "name": "Mycobacterium tuberculosis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "serious",
+     "listedAs": "Drug-resistant Mycobacterium tuberculosis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 487,
+     "name": "Neisseria meningitidis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "serious",
+     "listedAs": "Drug-resistant Neisseria meningitidis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 287,
+     "name": "Pseudomonas aeruginosa",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "serious",
+     "listedAs": "Multidrug-resistant Pseudomonas aeruginosa",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 28901,
+     "name": "Salmonella enterica",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 4,
+     "tier": "serious",
+     "listedAs": "Drug-resistant nontyphoidal Salmonella",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 90370,
+     "name": "Salmonella enterica subsp. enterica serovar Typhi",
+     "rank": "no rank",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "serious",
+     "listedAs": "Drug-resistant Salmonella Typhi",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 620,
+     "name": "Shigella",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "serious",
+     "listedAs": "Drug-resistant Shigella",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1280,
+     "name": "Staphylococcus aureus",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "serious",
+     "listedAs": "Methicillin-resistant Staphylococcus aureus (MRSA)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1313,
+     "name": "Streptococcus pneumoniae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "serious",
+     "listedAs": "Drug-resistant Streptococcus pneumoniae",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 746128,
+     "name": "Aspergillus fumigatus",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 2,
+     "tier": "watch",
+     "listedAs": "Azole-resistant Aspergillus fumigatus",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 520,
+     "name": "Bordetella pertussis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "watch",
+     "listedAs": "Drug-resistant Bordetella pertussis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 727,
+     "name": "Haemophilus influenzae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "watch",
+     "listedAs": "Drug-resistant Haemophilus influenzae (Hi)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 2097,
+     "name": "Mycoplasmoides genitalium",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "watch",
+     "listedAs": "Drug-resistant Mycoplasma genitalium",
+     "viaMapping": ""
+    }
+   ]
+  },
+  {
+   "id": "cdc-nndss-2026",
+   "title": "CDC National Notifiable Conditions (infectious), 2026",
+   "publisher": "U.S. Centers for Disease Control and Prevention",
+   "year": 2026,
+   "url": "https://ndc.services.cdc.gov/search-results-year/",
+   "citation": "CDC National Notifiable Diseases Surveillance System. 2026 National Notifiable Conditions.",
+   "count": 70,
+   "members": [
+    {
+     "taxonId": 948,
+     "name": "Anaplasma phagocytophilum",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Anaplasma phagocytophilum",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5864,
+     "name": "Babesia",
+     "rank": "genus",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Babesiosis",
+     "viaMapping": "https://www.cdc.gov/babesiosis/about/index.html"
+    },
+    {
+     "taxonId": 1392,
+     "name": "Bacillus anthracis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Anthrax",
+     "viaMapping": "https://medlineplus.gov/anthrax.html"
+    },
+    {
+     "taxonId": 139,
+     "name": "Borreliella burgdorferi",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Lyme disease",
+     "viaMapping": "https://www.cdc.gov/lyme/about/index.html"
+    },
+    {
+     "taxonId": 234,
+     "name": "Brucella",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Brucellosis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/brucellosis"
+    },
+    {
+     "taxonId": 28450,
+     "name": "Burkholderia pseudomallei",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Melioidosis",
+     "viaMapping": "https://www.cdc.gov/melioidosis/about/index.html"
+    },
+    {
+     "taxonId": 194,
+     "name": "Campylobacter",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Campylobacteriosis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/campylobacter"
+    },
+    {
+     "taxonId": 498019,
+     "name": "Candidozyma auris",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Candida auris, clinical",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 37124,
+     "name": "Chikungunya virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Chikungunya virus disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 813,
+     "name": "Chlamydia trachomatis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Chlamydia trachomatis infection",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1491,
+     "name": "Clostridium botulinum",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Botulism",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/botulism"
+    },
+    {
+     "taxonId": 1513,
+     "name": "Clostridium tetani",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Tetanus",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/tetanus"
+    },
+    {
+     "taxonId": 5500,
+     "name": "Coccidioides",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Coccidioidomycosis",
+     "viaMapping": "https://www.cdc.gov/valley-fever/about/index.html"
+    },
+    {
+     "taxonId": 1717,
+     "name": "Corynebacterium diphtheriae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Diphtheria",
+     "viaMapping": "https://medlineplus.gov/ency/article/001608.htm"
+    },
+    {
+     "taxonId": 777,
+     "name": "Coxiella burnetii",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Q fever",
+     "viaMapping": "https://www.cdc.gov/q-fever/about/index.html"
+    },
+    {
+     "taxonId": 413496,
+     "name": "Cronobacter",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Invasive Cronobacter infection among infants",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5806,
+     "name": "Cryptosporidium",
+     "rank": "genus",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Cryptosporidiosis",
+     "viaMapping": "https://www.cdc.gov/cryptosporidium/about/index.html"
+    },
+    {
+     "taxonId": 88456,
+     "name": "Cyclospora cayetanensis",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Cyclosporiasis",
+     "viaMapping": "https://www.cdc.gov/cyclosporiasis/about/index.html"
+    },
+    {
+     "taxonId": 11021,
+     "name": "Eastern equine encephalitis virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Eastern equine encephalitis virus disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 945,
+     "name": "Ehrlichia chaffeensis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Ehrlichia chaffeensis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 947,
+     "name": "Ehrlichia ewingii",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Ehrlichia ewingii",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3428505,
+     "name": "Enterovirus coxsackiepol",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Poliovirus infection",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis"
+    },
+    {
+     "taxonId": 562,
+     "name": "Escherichia coli",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Shiga toxin-producing Escherichia coli",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 263,
+     "name": "Francisella tularensis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Tularemia",
+     "viaMapping": "https://www.cdc.gov/tularemia/about/index.html"
+    },
+    {
+     "taxonId": 5741,
+     "name": "Giardia duodenalis",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Giardiasis",
+     "viaMapping": "https://www.cdc.gov/giardia/about/index.html"
+    },
+    {
+     "taxonId": 727,
+     "name": "Haemophilus influenzae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Haemophilus influenzae, invasive disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3407641,
+     "name": "Hepatovirus ahepa",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Hepatitis A, acute",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
+    },
+    {
+     "taxonId": 10335,
+     "name": "Human alphaherpesvirus 3",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Varicella",
+     "viaMapping": "https://www.cdc.gov/chickenpox/about/index.html"
+    },
+    {
+     "taxonId": 11676,
+     "name": "Human immunodeficiency virus 1",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "HIV infection",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids"
+    },
+    {
+     "taxonId": 11320,
+     "name": "Influenza A virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Novel influenza A virus infections",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 445,
+     "name": "Legionella",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Legionellosis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/legionellosis"
+    },
+    {
+     "taxonId": 171,
+     "name": "Leptospira",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Leptospirosis",
+     "viaMapping": "https://www.cdc.gov/leptospirosis/about/index.html"
+    },
+    {
+     "taxonId": 1639,
+     "name": "Listeria monocytogenes",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Listeriosis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/listeriosis"
+    },
+    {
+     "taxonId": 11292,
+     "name": "Lyssavirus rabies",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Rabies, human",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/rabies"
+    },
+    {
+     "taxonId": 2169991,
+     "name": "Mammarenavirus juninense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "New World arenavirus – Junin virus",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052310,
+     "name": "Mammarenavirus lassaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Lassa virus",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/lassa-fever"
+    },
+    {
+     "taxonId": 3052314,
+     "name": "Mammarenavirus lujoense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Lujo virus",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052317,
+     "name": "Mammarenavirus machupoense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "New World arenavirus – Machupo virus",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1769,
+     "name": "Mycobacterium leprae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Leprosy (Hansen's Disease)",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/leprosy"
+    },
+    {
+     "taxonId": 1773,
+     "name": "Mycobacterium tuberculosis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Tuberculosis",
+     "viaMapping": "https://medlineplus.gov/tuberculosis.html"
+    },
+    {
+     "taxonId": 485,
+     "name": "Neisseria gonorrhoeae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Gonorrhea",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection)"
+    },
+    {
+     "taxonId": 487,
+     "name": "Neisseria meningitidis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Meningococcal disease",
+     "viaMapping": "https://medlineplus.gov/ency/article/000608.htm"
+    },
+    {
+     "taxonId": 3052429,
+     "name": "Orthobunyavirus oropoucheense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Oropouche Virus Disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052464,
+     "name": "Orthoflavivirus denguei",
+     "rank": "species",
+     "group": "virus",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Dengue virus infections",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    },
+    {
+     "taxonId": 3048459,
+     "name": "Orthoflavivirus zikaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Zika virus disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052230,
+     "name": "Orthohepacivirus hominis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Hepatitis C, acute and chronic",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c"
+    },
+    {
+     "taxonId": 3431302,
+     "name": "Orthohepadnavirus hominoidei",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Hepatitis B, acute and chronic",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+    },
+    {
+     "taxonId": 3052505,
+     "name": "Orthomarburgvirus marburgense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Marburg virus",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease"
+    },
+    {
+     "taxonId": 3052518,
+     "name": "Orthonairovirus haemorrhagiae",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Crimean-Congo hemorrhagic fever virus",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever"
+    },
+    {
+     "taxonId": 3431483,
+     "name": "Orthopoxvirus monkeypox",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Mpox virus infection",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3431487,
+     "name": "Orthopoxvirus variola",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Smallpox",
+     "viaMapping": "https://medlineplus.gov/smallpox.html"
+    },
+    {
+     "taxonId": 3052560,
+     "name": "Orthorubulavirus parotitidis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Mumps",
+     "viaMapping": "https://www.cdc.gov/mumps/about/index.html"
+    },
+    {
+     "taxonId": 3052676,
+     "name": "Phlebovirus riftense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Rift Valley fever virus",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever"
+    },
+    {
+     "taxonId": 5820,
+     "name": "Plasmodium",
+     "rank": "genus",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Malaria",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    },
+    {
+     "taxonId": 5833,
+     "name": "Plasmodium falciparum",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Malaria",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    },
+    {
+     "taxonId": 11083,
+     "name": "Powassan virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Powassan virus disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 783,
+     "name": "Rickettsia rickettsii",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Spotted fever rickettsiosis",
+     "viaMapping": "https://medlineplus.gov/ency/article/000654.htm"
+    },
+    {
+     "taxonId": 2846071,
+     "name": "Rubivirus rubellae",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Rubella",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/rubella"
+    },
+    {
+     "taxonId": 28901,
+     "name": "Salmonella enterica",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 4,
+     "tier": "listed",
+     "listedAs": "Salmonellosis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal)"
+    },
+    {
+     "taxonId": 90370,
+     "name": "Salmonella enterica subsp. enterica serovar Typhi",
+     "rank": "no rank",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Salmonella Typhi infection (Salmonella enterica serotype Typhi)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 620,
+     "name": "Shigella",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Shigellosis",
+     "viaMapping": "https://www.cdc.gov/shigella/about/index.html"
+    },
+    {
+     "taxonId": 11080,
+     "name": "St. Louis encephalitis virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "St. Louis encephalitis virus disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1280,
+     "name": "Staphylococcus aureus",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Vancomycin-intermediate and vancomycin-resistant Staphylococcus aureus",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 160,
+     "name": "Treponema pallidum",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Syphilis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/syphilis"
+    },
+    {
+     "taxonId": 6333,
+     "name": "Trichinella",
+     "rank": "genus",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Trichinellosis",
+     "viaMapping": "https://www.cdc.gov/trichinellosis/about/index.html"
+    },
+    {
+     "taxonId": 662,
+     "name": "Vibrio",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Vibriosis",
+     "viaMapping": "https://www.cdc.gov/vibrio/about/index.html"
+    },
+    {
+     "taxonId": 666,
+     "name": "Vibrio cholerae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Cholera",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+    },
+    {
+     "taxonId": 11082,
+     "name": "West Nile virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "West Nile virus disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 11039,
+     "name": "Western equine encephalitis virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Western equine encephalitis virus disease",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 632,
+     "name": "Yersinia pestis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Plague",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/plague"
+    }
+   ]
+  },
+  {
+   "id": "who-bppl-2024",
+   "title": "WHO Bacterial Priority Pathogens List, 2024",
+   "publisher": "World Health Organization",
+   "year": 2024,
+   "url": "https://www.who.int/publications/i/item/9789240093461",
+   "citation": "WHO bacterial priority pathogens list, 2024. Geneva: World Health Organization; 2024. Licence: CC BY-NC-SA 3.0 IGO.",
+   "count": 12,
+   "members": [
+    {
+     "taxonId": 470,
+     "name": "Acinetobacter baumannii",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "critical",
+     "listedAs": "Acinetobacter baumannii, carbapenem-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 91347,
+     "name": "Enterobacterales",
+     "rank": "order",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "critical",
+     "listedAs": "Enterobacterales, third-generation cephalosporin- and carbapenem-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1773,
+     "name": "Mycobacterium tuberculosis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "critical",
+     "listedAs": "Mycobacterium tuberculosis, rifampicin-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1352,
+     "name": "Enterococcus faecium",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "high",
+     "listedAs": "Enterococcus faecium, vancomycin-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 485,
+     "name": "Neisseria gonorrhoeae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "high",
+     "listedAs": "Neisseria gonorrhoeae, third-generation cephalosporin- and/or fluoroquinolone-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 287,
+     "name": "Pseudomonas aeruginosa",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "high",
+     "listedAs": "Pseudomonas aeruginosa, carbapenem-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 28901,
+     "name": "Salmonella enterica",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 4,
+     "tier": "high",
+     "listedAs": "Non-typhoidal Salmonella, fluoroquinolone-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 90370,
+     "name": "Salmonella enterica subsp. enterica serovar Typhi",
+     "rank": "no rank",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "high",
+     "listedAs": "Salmonella Typhi, fluoroquinolone-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 620,
+     "name": "Shigella",
+     "rank": "genus",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "high",
+     "listedAs": "Shigella spp., fluoroquinolone-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1280,
+     "name": "Staphylococcus aureus",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "high",
+     "listedAs": "Staphylococcus aureus, methicillin-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 727,
+     "name": "Haemophilus influenzae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 3,
+     "tier": "medium",
+     "listedAs": "Haemophilus influenzae, ampicillin-resistant",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1313,
+     "name": "Streptococcus pneumoniae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "medium",
+     "listedAs": "Streptococcus pneumoniae, macrolide-resistant",
+     "viaMapping": ""
+    }
+   ]
+  },
+  {
+   "id": "who-epidemic-2024",
+   "title": "WHO Pathogens Prioritization for Epidemic and Pandemic Research Preparedness, 2024 (Table 1)",
+   "publisher": "World Health Organization",
+   "year": 2024,
+   "url": "https://www.who.int/publications/m/item/pathogens-prioritization-a-scientific-framework-for-epidemic-and-pandemic-research-preparedness",
+   "citation": "Pathogens prioritization: a scientific framework for epidemic and pandemic research preparedness. Geneva: World Health Organization; 2024.",
+   "count": 46,
+   "members": [
+    {
+     "taxonId": 2955291,
+     "name": "Alphainfluenzavirus influenzae",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Alphainfluenzavirus influenzae (subtypes H1, H2, H3, H5, H6, H7, H10)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3426298,
+     "name": "Alphavirus chikungunya",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Alphavirus chikungunya",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3426322,
+     "name": "Alphavirus venezuelan",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Alphavirus venezuelan",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 2748958,
+     "name": "Bandavirus dabieense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Bandavirus dabieense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3428500,
+     "name": "Enterovirus alphacoxsackie",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Enterovirus alphacoxsackie (type 71)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3428505,
+     "name": "Enterovirus coxsackiepol",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Enterovirus coxsackiepol",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3428506,
+     "name": "Enterovirus deconjuncti",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Enterovirus deconjucti (type 68)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052225,
+     "name": "Henipavirus nipahense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Henipavirus nipahense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 573,
+     "name": "Klebsiella pneumoniae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Klebsiella pneumoniae",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3418650,
+     "name": "Lentivirus humimdef1",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Lentivirus humimdef1",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3430641,
+     "name": "Mamastrovirus virginiaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Mamastrovirus virginiaense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 2169991,
+     "name": "Mammarenavirus juninense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Mammarenavirus juninense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052310,
+     "name": "Mammarenavirus lassaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Mammarenavirus lassaense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052314,
+     "name": "Mammarenavirus lujoense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Mammarenavirus lujoense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3241406,
+     "name": "Mastadenovirus blackbeardi",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Mastadenovirus blackbeardi (serotype 14)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 2509494,
+     "name": "Merbecovirus",
+     "rank": "subgenus",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Merbecovirus (subgenus)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3048148,
+     "name": "Metapneumovirus hominis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Metapneumovirus hominis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1714619,
+     "name": "Orthobornavirus bornaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthobornavirus bornaense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052429,
+     "name": "Orthobunyavirus oropoucheense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Orthobunyavirus oropoucheense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052460,
+     "name": "Orthoebolavirus sudanense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthoebolavirus sudanense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052462,
+     "name": "Orthoebolavirus zairense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthoebolavirus zairense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052464,
+     "name": "Orthoflavivirus denguei",
+     "rank": "species",
+     "group": "virus",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus denguei",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052465,
+     "name": "Orthoflavivirus encephalitidis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus encephalitidis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3046277,
+     "name": "Orthoflavivirus flavi",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus flavi",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3048448,
+     "name": "Orthoflavivirus nilense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus nilense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3048459,
+     "name": "Orthoflavivirus zikaense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus zikaense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052480,
+     "name": "Orthohantavirus hantanense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthohantavirus hantanense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052499,
+     "name": "Orthohantavirus sinnombreense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthohantavirus sinnombreense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3431302,
+     "name": "Orthohepadnavirus hominoidei",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Orthohepadnavirus hominoidei (genotype C)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052505,
+     "name": "Orthomarburgvirus marburgense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Orthomarburgvirus marburgense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052518,
+     "name": "Orthonairovirus haemorrhagiae",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Orthonairovirus haemorrhagiae",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 2956252,
+     "name": "Orthopicobirnavirus hominis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthopicobirnavirus hominis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3431483,
+     "name": "Orthopoxvirus monkeypox",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Orthopoxvirus monkeypox",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 10245,
+     "name": "Orthopoxvirus vaccinia",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthopoxvirus vaccinia",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3431487,
+     "name": "Orthopoxvirus variola",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Orthopoxvirus variola",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3422298,
+     "name": "Orthoreovirus mammalis",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Orthoreovirus mammalis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 1678143,
+     "name": "Paslahepevirus balayani",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Paslahepevirus balayani (genotype 3)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052676,
+     "name": "Phlebovirus riftense",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Phlebovirus riftense",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 3052707,
+     "name": "Protoparvovirus carnivoran1",
+     "rank": "species",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Protoparvovirus carnivoran",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 10912,
+     "name": "Rotavirus",
+     "rank": "genus",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Rotavirus (genus)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 28901,
+     "name": "Salmonella enterica",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 4,
+     "tier": "listed",
+     "listedAs": "Salmonella enterica (non-typhoidal serovars)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 2509511,
+     "name": "Sarbecovirus",
+     "rank": "subgenus",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Sarbecovirus (subgenus)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 622,
+     "name": "Shigella dysenteriae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Shigella dysenteriae (serotype 1)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 11271,
+     "name": "Vesiculovirus",
+     "rank": "genus",
+     "group": "virus",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Vesiculovirus (genus)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 666,
+     "name": "Vibrio cholerae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Vibrio cholerae (serogroup O139)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 632,
+     "name": "Yersinia pestis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Yersinia pestis",
+     "viaMapping": ""
+    }
+   ]
+  },
+  {
+   "id": "who-fppl-2022",
+   "title": "WHO Fungal Priority Pathogens List, 2022",
+   "publisher": "World Health Organization",
+   "year": 2022,
+   "url": "https://www.who.int/publications/i/item/9789240060241",
+   "citation": "WHO fungal priority pathogens list to guide research, development and public health action. Geneva: World Health Organization; 2022. Licence: CC BY-NC-SA 3.0 IGO.",
+   "count": 18,
+   "members": [
+    {
+     "taxonId": 746128,
+     "name": "Aspergillus fumigatus",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 2,
+     "tier": "critical",
+     "listedAs": "Aspergillus fumigatus",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5476,
+     "name": "Candida albicans",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "critical",
+     "listedAs": "Candida albicans",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 498019,
+     "name": "Candidozyma auris",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 3,
+     "tier": "critical",
+     "listedAs": "Candida auris",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5207,
+     "name": "Cryptococcus neoformans",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "critical",
+     "listedAs": "Cryptococcus neoformans",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5482,
+     "name": "Candida tropicalis",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "high",
+     "listedAs": "Candida tropicalis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5506,
+     "name": "Fusarium",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "high",
+     "listedAs": "Fusarium spp.",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5036,
+     "name": "Histoplasma",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "high",
+     "listedAs": "Histoplasma spp.",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5480,
+     "name": "Lodderomyces parapsilosis",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "high",
+     "listedAs": "Candida parapsilosis",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 4827,
+     "name": "Mucorales",
+     "rank": "order",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "high",
+     "listedAs": "Mucorales",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5478,
+     "name": "Nakaseomyces glabratus",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "high",
+     "listedAs": "Nakaseomyces glabrata (Candida glabrata)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 5500,
+     "name": "Coccidioides",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 2,
+     "tier": "medium",
+     "listedAs": "Coccidioides spp.",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 37769,
+     "name": "Cryptococcus gattii",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "medium",
+     "listedAs": "Cryptococcus gattii",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 41688,
+     "name": "Lomentospora prolificans",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "medium",
+     "listedAs": "Lomentospora prolificans",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 38946,
+     "name": "Paracoccidioides",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "medium",
+     "listedAs": "Paracoccidioides spp.",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 4909,
+     "name": "Pichia kudriavzevii",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "medium",
+     "listedAs": "Pichia kudriavzeveii (Candida krusei)",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 42068,
+     "name": "Pneumocystis jirovecii",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "medium",
+     "listedAs": "Pneumocystis jirovecii",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 41687,
+     "name": "Scedosporium",
+     "rank": "genus",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "medium",
+     "listedAs": "Scedosporium spp.",
+     "viaMapping": ""
+    },
+    {
+     "taxonId": 37727,
+     "name": "Talaromyces marneffei",
+     "rank": "species",
+     "group": "fungus",
+     "lists": 1,
+     "tier": "medium",
+     "listedAs": "Talaromyces marneffei",
+     "viaMapping": ""
+    }
+   ]
+  },
+  {
+   "id": "who-ntd",
+   "title": "WHO list of neglected tropical diseases",
+   "publisher": "World Health Organization",
+   "year": 2026,
+   "url": "https://www.who.int/news-room/questions-and-answers/item/neglected-tropical-diseases",
+   "citation": "World Health Organization. Neglected tropical diseases (Q\u0026A), accessed 2026-11-30.",
+   "count": 23,
+   "members": [
+    {
+     "taxonId": 51022,
+     "name": "Ancylostoma duodenale",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Soil-transmitted helminthiases",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections"
+    },
+    {
+     "taxonId": 6252,
+     "name": "Ascaris lumbricoides",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Soil-transmitted helminthiases",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections"
+    },
+    {
+     "taxonId": 6279,
+     "name": "Brugia malayi",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Lymphatic filariasis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis"
+    },
+    {
+     "taxonId": 37124,
+     "name": "Chikungunya virus",
+     "rank": "no rank",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Chikungunya",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/chikungunya"
+    },
+    {
+     "taxonId": 813,
+     "name": "Chlamydia trachomatis",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Trachoma",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/trachoma"
+    },
+    {
+     "taxonId": 318479,
+     "name": "Dracunculus medinensis",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Dracunculiasis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease)"
+    },
+    {
+     "taxonId": 6210,
+     "name": "Echinococcus granulosus",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Echinococcosis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/echinococcosis"
+    },
+    {
+     "taxonId": 6211,
+     "name": "Echinococcus multilocularis",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Echinococcosis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/echinococcosis"
+    },
+    {
+     "taxonId": 5658,
+     "name": "Leishmania",
+     "rank": "genus",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Leishmaniasis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/leishmaniasis"
+    },
+    {
+     "taxonId": 11292,
+     "name": "Lyssavirus rabies",
+     "rank": "species",
+     "group": "virus",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Rabies",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/rabies"
+    },
+    {
+     "taxonId": 1769,
+     "name": "Mycobacterium leprae",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 2,
+     "tier": "listed",
+     "listedAs": "Leprosy",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/leprosy"
+    },
+    {
+     "taxonId": 1809,
+     "name": "Mycobacterium ulcerans",
+     "rank": "species",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Buruli ulcer",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection)"
+    },
+    {
+     "taxonId": 51031,
+     "name": "Necator americanus",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Soil-transmitted helminthiases",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections"
+    },
+    {
+     "taxonId": 6282,
+     "name": "Onchocerca volvulus",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Onchocerciasis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/onchocerciasis"
+    },
+    {
+     "taxonId": 3052464,
+     "name": "Orthoflavivirus denguei",
+     "rank": "species",
+     "group": "virus",
+     "lists": 3,
+     "tier": "listed",
+     "listedAs": "Dengue",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+    },
+    {
+     "taxonId": 52283,
+     "name": "Sarcoptes scabiei",
+     "rank": "species",
+     "group": "other",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Scabies",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/scabies"
+    },
+    {
+     "taxonId": 6181,
+     "name": "Schistosoma",
+     "rank": "genus",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Schistosomiasis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis"
+    },
+    {
+     "taxonId": 6204,
+     "name": "Taenia solium",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Taeniasis/cysticercosis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/taeniasis-cysticercosis"
+    },
+    {
+     "taxonId": 168,
+     "name": "Treponema pallidum subsp. pertenue",
+     "rank": "subspecies",
+     "group": "bacteria",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Yaws",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/yaws"
+    },
+    {
+     "taxonId": 36087,
+     "name": "Trichuris trichiura",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Soil-transmitted helminthiases",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections"
+    },
+    {
+     "taxonId": 5691,
+     "name": "Trypanosoma brucei",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Human African trypanosomiasis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)"
+    },
+    {
+     "taxonId": 5693,
+     "name": "Trypanosoma cruzi",
+     "rank": "species",
+     "group": "protozoan",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Chagas disease",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)"
+    },
+    {
+     "taxonId": 6293,
+     "name": "Wuchereria bancrofti",
+     "rank": "species",
+     "group": "helminth",
+     "lists": 1,
+     "tier": "listed",
+     "listedAs": "Lymphatic filariasis",
+     "viaMapping": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis"
+    }
+   ]
+  }
+ ]
+}

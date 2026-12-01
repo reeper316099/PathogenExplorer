@@ -209,6 +209,43 @@ for more than 30 s, the user sees "rate limited" instead of waiting.
 - offline, stale entries are served and labeled "showing data from N days ago". A real "not found"
   is never hidden behind stale data.
 
-## 8. Lineage tree layout
+## 8. Lineage tree (`internal/browse`, `frontend/src/ui/treeLayout.ts`, written from scratch)
 
-Added with Milestone C (browse view).
+**Data.**
+- Each curated-list entry stores NCBI's major-rank lineage (seed schema v3).
+- `browse.Tree` merges those paths into a trie keyed by taxon ID: paths that share a prefix share
+  nodes. The root is a virtual "All organisms in the curated list" node.
+- Each node counts the curated organisms at or below it. Children are sorted by name, then by ID.
+
+**Layout** (a left-to-right dendrogram):
+- x = depth × 200 px.
+- Visible leaves get one row each, in tree order: y = row × 30 px.
+- A parent is centered between its first and last visible child.
+- One post-order walk computes it, so the cost grows linearly with the number of nodes.
+- Collapsing a node hides its subtree, turning it into a leaf.
+
+**Property tests:** no two visible nodes share a position; every parent lies within its children's
+vertical span; x always equals depth × dx; the layout is deterministic.
+
+**Interaction:**
+- ARIA tree pattern: Up/Down move through visible nodes, Right expands or goes to the child, Left
+  collapses or goes to the parent, Enter opens a curated organism's profile, Home/End jump.
+- Ctrl/⌘ + wheel zooms, and dragging the background pans.
+- A nested-list text fallback shows the same data.
+
+## 9. Exports (`internal/export`, `internal/compare`)
+
+- **JSON:** the full profile with every provenance record, plus metadata: app version, export time,
+  the licence notice and the citation.
+- **CSV (comparison):**
+  - the first row holds metadata: app version, time, both organisms, and every source;
+  - then a header row, then one row per field;
+  - cells starting with `= + - @`, tab or carriage return get an apostrophe prefix (formula-injection
+    guard).
+- **Citation:** organism and taxon ID, app version and date, then each source with its licence and
+  earliest access date.
+- **PDF:** the UI builds a print-only document with every tab, the treatment banner and the citation.
+  Collapsed sections are opened, and link URLs are printed. `Window.Print()` then opens the OS print
+  dialog, and its "Save as PDF" writes the file.
+- **Files:** every export goes through the native save dialog, gets the right extension, and is
+  capped at 5 MB.

@@ -139,3 +139,46 @@ test("compare: pick from recents, cross-group table with status words, export CS
   await page.getByRole("button", { name: "Swap A and B" }).click();
   await expect(page).toHaveURL(/compare\?a=2697049&b=562/);
 });
+
+test("browse by group and by list, with basis and citations", async ({ page }) => {
+  await page.goto("/test.html#/browse/groups");
+  await expect(page.locator(".basis")).toContainText("not every species");
+  await page.getByRole("button", { name: "Escherichia coli", exact: true }).first().click();
+  await expect(page.locator(".profile-header h1")).toContainText("Escherichia coli");
+  await page.goto("/test.html#/browse/lists");
+  const who = page.locator("section", {
+    has: page.getByRole("heading", { name: /WHO Bacterial Priority Pathogens List, 2024/ }),
+  });
+  await expect(who.locator(".citation")).toContainText("World Health Organization");
+  await expect(who).toContainText("Acinetobacter baumannii");
+});
+
+test("lineage tree is keyboard navigable and has a list fallback", async ({ page }) => {
+  await page.goto("/test.html#/browse/tree");
+  const first = page.locator('[role="treeitem"][tabindex="0"]');
+  await first.focus();
+  await page.keyboard.press("ArrowDown");
+  await expect(page.locator('[role="treeitem"][tabindex="0"]')).not.toHaveAttribute("data-id", "root");
+  await page.keyboard.press("Home");
+  await expect(page.locator('[role="treeitem"][tabindex="0"]')).toHaveAttribute("data-id", "root");
+  await page.getByRole("button", { name: "Switch between the tree drawing and a text list" }).click();
+  await expect(page.locator(".tree-list").first()).toBeVisible();
+});
+
+test("export menu: JSON, print and citation", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/test.html#/taxon/562/overview");
+  await page.locator(".export-menu summary").click();
+  await page.getByRole("menuitem", { name: "Save as JSON…" }).click();
+  await expect(page.locator(".status-message")).toContainText("Saved /tmp/profile-562.json");
+  await page.locator(".export-menu summary").click();
+  await page.getByRole("menuitem", { name: "Print / Save as PDF…" }).click();
+  await expect(page.locator("#print-root")).toHaveCount(1);
+  const printed = await page.evaluate(
+    () => (window as unknown as { __backend: { printed: number } }).__backend.printed,
+  );
+  expect(printed).toBe(1);
+  await page.locator(".export-menu summary").click();
+  await page.getByRole("menuitem", { name: "Copy citation" }).click();
+  await expect(page.locator(".status-message")).toContainText(/Citation copied|NCBI Taxonomy ID 562/);
+});

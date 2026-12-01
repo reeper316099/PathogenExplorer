@@ -7,6 +7,8 @@ import { fail, ok, type Backend, type Cancellable, type Result } from "./backend
 import { toError } from "./errors";
 import {
   AppInfoSchema,
+  BrowseSchema,
+  TreeNodeSchema,
   ComparisonSchema,
   LibrarySchema,
   MenuCommandSchema,
@@ -32,6 +34,16 @@ async function call<S extends z.ZodType>(
 ): Promise<Result<z.output<S>>> {
   try {
     return validate(await fn(), schema);
+  } catch (e: unknown) {
+    return toError(e);
+  }
+}
+
+/** stringCall runs a binding that returns a string (paths, citations). */
+async function stringCall(fn: () => Promise<unknown>): Promise<Result<string>> {
+  try {
+    const v = await fn();
+    return typeof v === "string" ? ok(v) : fail("validation", "Unexpected result type");
   } catch (e: unknown) {
     return toError(e);
   }
@@ -69,14 +81,12 @@ export const wailsBackend: Backend = {
   search: (query, group) => cancellable(() => App.Search(query, group), SearchResultSchema),
   getProfile: (taxonId) => cancellable(() => App.GetProfile(taxonId), ProfileSchema),
   compare: (a, b) => cancellable(() => App.Compare(a, b), ComparisonSchema),
-  exportComparisonCSV: async (a, b) => {
-    try {
-      const v: unknown = await App.ExportComparisonCSV(a, b);
-      return typeof v === "string" ? ok(v) : fail("validation", "Unexpected export result");
-    } catch (e: unknown) {
-      return toError(e);
-    }
-  },
+  exportComparisonCSV: (a, b) => stringCall(() => App.ExportComparisonCSV(a, b)),
+  browse: () => call(() => App.Browse(), BrowseSchema),
+  getTree: () => call(() => App.GetTree(), TreeNodeSchema),
+  getCitation: (id) => stringCall(() => App.GetCitation(id)),
+  exportProfileJSON: (id) => stringCall(() => App.ExportProfileJSON(id)),
+  printProfile: () => callVoid(() => App.PrintProfile()),
   getLibrary: () => call(() => App.GetLibrary(), LibrarySchema),
   toggleFavorite: async (taxonId) => {
     try {

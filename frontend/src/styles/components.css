@@ -845,3 +845,208 @@ caption {
   margin: 0;
   padding-left: 1rem;
 }
+
+/* ---- Milestone C components ---------------------------------------------------------- */
+.browse-view {
+  display: grid;
+  gap: 1rem;
+  max-width: 1100px;
+}
+
+.browse-list {
+  columns: 2;
+  column-gap: 2rem;
+  padding-left: 1rem;
+}
+
+.browse-list li {
+  break-inside: avoid;
+  margin-bottom: 0.3rem;
+}
+
+.basis {
+  margin: 0 0 0.5rem;
+}
+
+.lineage-tree {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.tree-host {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: auto;
+  max-height: 70vh;
+}
+
+.tree-svg {
+  display: block;
+  width: 100%;
+  min-width: 900px;
+  cursor: grab;
+}
+
+.tree-edge {
+  stroke: var(--border);
+  stroke-width: 1.5;
+}
+
+.tree-node {
+  cursor: pointer;
+}
+
+.tree-node circle {
+  fill: var(--surface);
+  stroke: var(--primary);
+  stroke-width: 2;
+}
+
+.tree-node circle.collapsed {
+  fill: var(--primary);
+}
+
+.tree-node.in-seed circle {
+  stroke: var(--secondary);
+  stroke-width: 3;
+}
+
+.tree-node text {
+  fill: var(--text);
+  font-size: 13px;
+}
+
+.tree-node text.italic {
+  font-style: italic;
+}
+
+.tree-node.in-seed text:first-of-type {
+  font-weight: 700;
+}
+
+.tree-node .tree-meta {
+  fill: var(--text-muted);
+  font-size: 10px;
+}
+
+.tree-node:focus {
+  outline: none;
+}
+
+.tree-node:focus circle,
+.tree-node.focused circle {
+  stroke: var(--focus);
+  stroke-width: 4;
+}
+
+.tree-list {
+  list-style: none;
+  padding-left: 1.2rem;
+}
+
+.export-menu {
+  position: relative;
+}
+
+.export-menu summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.export-menu .menu {
+  position: absolute;
+  z-index: 6;
+  right: 0;
+  top: 2.6rem;
+  min-width: 220px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  display: grid;
+  padding: 0.3rem;
+}
+
+.menu-item {
+  font: inherit;
+  text-align: left;
+  background: none;
+  border: none;
+  color: var(--text);
+  padding: 0.45rem 0.7rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.menu-item:hover,
+.menu-item:focus-visible {
+  background: var(--surface-2);
+}
+
+/* ---- Print (PDF export) -------------------------------------------------------------- */
+.print-only {
+  display: none;
+}
+
+@media print {
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f2f5f7;
+    --text: #000000;
+    --text-muted: #333333;
+    --border: #999999;
+    --shadow: none;
+  }
+
+  body {
+    background: #ffffff;
+    font-size: 11pt;
+  }
+
+  #app {
+    display: none;
+  }
+
+  .print-only {
+    display: block;
+  }
+
+  .print-part {
+    break-before: page;
+  }
+
+  .print-part:first-of-type {
+    break-before: auto;
+  }
+
+  .card,
+  .panel,
+  .disease.card,
+  .treatment-banner,
+  li {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .link {
+    color: #000000;
+    text-decoration: none;
+  }
+
+  .link::after {
+    content: " <" attr(title) ">";
+    font-size: 8pt;
+    color: #333333;
+  }
+
+  button:not(.link),
+  details > summary {
+    display: none;
+  }
+
+  details > *:not(summary) {
+    display: block;
+  }
+}

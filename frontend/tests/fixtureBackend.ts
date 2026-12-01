@@ -4,7 +4,11 @@
 // offline mode, rate limiting and a failing genome section. Never part of the production build.
 import { fail, ok, type Backend, type Cancellable, type Result } from "../src/api/backend";
 import {
+  BrowseSchema,
   ComparisonSchema,
+  TreeNodeSchema,
+  type Browse,
+  type TreeNode,
   ProfileSchema,
   type Comparison,
   SearchResultSchema,
@@ -18,7 +22,9 @@ import {
   type Theme,
 } from "../src/api/schemas";
 import profilesJSON from "./data/profiles.json";
+import browseJSON from "./data/browse.json";
 import comparisonsJSON from "./data/comparisons.json";
+import treeJSON from "./data/tree.json";
 import searchesJSON from "./data/searches.json";
 
 /** Scenario switches behavior for UI tests. */
@@ -57,6 +63,7 @@ export class FixtureBackend implements Backend {
   private readonly searches = loadSearches();
   private readonly comparisons = loadComparisons();
   exported: string[] = [];
+  printed = 0;
   private readonly viewed = new Set<number>();
   private recents: LibraryItem[] = [];
   private favs: LibraryItem[] = [];
@@ -189,6 +196,36 @@ export class FixtureBackend implements Backend {
     const path = `/tmp/comparison-${String(a)}-${String(b)}.csv`;
     this.exported.push(path);
     return Promise.resolve(ok(path));
+  }
+
+  browse(): Promise<Result<Browse>> {
+    return Promise.resolve(ok(BrowseSchema.parse(browseJSON)));
+  }
+
+  getTree(): Promise<Result<TreeNode>> {
+    return Promise.resolve(ok(TreeNodeSchema.parse(treeJSON)));
+  }
+
+  getCitation(taxonId: number): Promise<Result<string>> {
+    const p = this.profiles.get(taxonId);
+    if (!p) return Promise.resolve(fail("not_found", "Not in the test data."));
+    const sources = [...new Set(p.sources.map((s) => `${s.source} (${s.license})`))].join("; ");
+    return Promise.resolve(
+      ok(
+        `${p.scientificName.value} (NCBI Taxonomy ID ${String(p.taxonId)}). PathogenExplorer test profile. Sources: ${sources}.`,
+      ),
+    );
+  }
+
+  exportProfileJSON(taxonId: number): Promise<Result<string>> {
+    const path = `/tmp/profile-${String(taxonId)}.json`;
+    this.exported.push(path);
+    return Promise.resolve(ok(path));
+  }
+
+  printProfile(): Promise<Result<null>> {
+    this.printed++;
+    return Promise.resolve(ok(null));
   }
 
   getLibrary(): Promise<Result<Library>> {

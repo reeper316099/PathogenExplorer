@@ -11,6 +11,7 @@ import { biologyTab } from "./biologyTab";
 import { diseaseTab } from "./diseaseTab";
 import { genomeTab } from "./genomeTab";
 import { overviewTab } from "./overviewTab";
+import { printProfile } from "./printView";
 import { SourcesDrawer } from "./sourcesDrawer";
 import { treatmentTab } from "./treatmentTab";
 import type { PanelState } from "./state";
@@ -192,6 +193,7 @@ export class ProfileView {
     compareBtn.addEventListener("click", () => {
       navigate({ name: "compare", a: p.taxonId, b: null });
     });
+    const exportMenu = this.exportMenu(p);
     const common = p.names.common.map((c) => c.value);
     return el(
       "header",
@@ -213,11 +215,55 @@ export class ProfileView {
         coverageMeter(p.coverage),
         sources,
         compareBtn,
+        exportMenu,
       ),
       fromCache
         ? el("p", { class: "muted cache-note" }, `Loaded from cache (fetched ${relativeAge(fetchedAt)}).`)
         : null,
       this.drawer.root,
+    );
+  }
+
+  /** exportMenu offers JSON, print/PDF and citation exports for the profile. */
+  private exportMenu(p: Profile): HTMLElement {
+    const item = (label: string, fn: () => Promise<void>): HTMLElement => {
+      const b = el("button", { type: "button", class: "menu-item", role: "menuitem" }, label);
+      b.addEventListener("click", () => {
+        b.closest("details")?.removeAttribute("open"); // close the menu once an item is chosen
+        void fn();
+      });
+      return b;
+    };
+    return el(
+      "details",
+      { class: "export-menu" },
+      el("summary", { class: "button secondary" }, "Export ▾"),
+      el(
+        "div",
+        { class: "menu", role: "menu" },
+        item("Save as JSON…", async () => {
+          const r = await this.backend.exportProfileJSON(p.taxonId);
+          if (!r.ok) this.hooks.flash(`Export failed: ${r.error.message}`);
+          else if (r.value !== "") this.hooks.flash(`Saved ${r.value}`);
+        }),
+        item("Print / Save as PDF…", async () => {
+          const err = await printProfile(this.backend, p);
+          if (err) this.hooks.flash(`Print failed: ${err}`);
+        }),
+        item("Copy citation", async () => {
+          const r = await this.backend.getCitation(p.taxonId);
+          if (!r.ok) {
+            this.hooks.flash(`Citation failed: ${r.error.message}`);
+            return;
+          }
+          try {
+            await navigator.clipboard.writeText(r.value);
+            this.hooks.flash("Citation copied");
+          } catch {
+            this.hooks.flash(r.value);
+          }
+        }),
+      ),
     );
   }
 

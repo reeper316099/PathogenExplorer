@@ -5,6 +5,7 @@ import type { Backend } from "../api/backend";
 import type { MenuCommand } from "../api/schemas";
 import { navigate, parseRoute, type Route } from "../router";
 import { aboutView } from "./aboutView";
+import { BrowseView } from "./browseView";
 import { CompareView } from "./compareView";
 import { el } from "./dom";
 import { ProfileView } from "./profileView";
@@ -31,6 +32,7 @@ export class Shell {
   private readonly searchView: SearchView;
   private readonly profileView: ProfileView;
   private readonly compareView: CompareView;
+  private readonly browseView: BrowseView;
   private resolved: Resolved = "light";
   private lastCommand: { cmd: MenuCommand; at: number } | undefined;
   private debounce: number | undefined;
@@ -53,6 +55,7 @@ export class Shell {
         this.status.flash(m, 4000);
       },
     });
+    this.browseView = new BrowseView(backend);
     this.compareView = new CompareView(backend, (m) => {
       this.status.flash(m, 6000);
     });
@@ -98,6 +101,14 @@ export class Shell {
       "◐",
     );
     themeButton.addEventListener("click", () => void this.run("toggle-theme"));
+    const browseButton = el(
+      "button",
+      { type: "button", class: "icon-button wide", "aria-label": "Browse organisms by group, list or tree" },
+      "Browse",
+    );
+    browseButton.addEventListener("click", () => {
+      navigate({ name: "browse", tab: "groups" });
+    });
     const compareButton = el(
       "button",
       { type: "button", class: "icon-button wide", "aria-label": "Compare two organisms" },
@@ -193,6 +204,12 @@ export class Shell {
         this.compareView.show(r.a, r.b, this.rail.known);
         this.workspace.replaceChildren(this.compareView.root);
         return;
+      case "browse":
+        this.searchView.cancel();
+        this.profileView.cancel();
+        this.browseView.show(r.tab);
+        this.workspace.replaceChildren(this.browseView.root);
+        return;
       case "about":
         this.workspace.replaceChildren(aboutView(this.backend));
         return;
@@ -217,9 +234,12 @@ export class Shell {
       case "data-sources":
         navigate({ name: "about" });
         return;
-      case "export":
-        this.status.flash("Export arrives in Milestone C.", 4000);
+      case "export": {
+        const r = parseRoute(location.hash);
+        if (r.name === "taxon") document.querySelector<HTMLElement>(".export-menu summary")?.click();
+        else this.status.flash("Open an organism's profile to export it.", 4000);
         return;
+      }
       case "cache-cleared":
         this.status.flash("Cache cleared.", 4000);
         await this.refreshStatus();

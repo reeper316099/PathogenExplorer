@@ -13,6 +13,7 @@ import (
 	"os"
 	"path/filepath"
 
+	"github.com/reeper316099/pathogenexplorer/internal/browse"
 	"github.com/reeper316099/pathogenexplorer/internal/compare"
 	"github.com/reeper316099/pathogenexplorer/internal/diag"
 	"github.com/reeper316099/pathogenexplorer/internal/model"
@@ -63,12 +64,17 @@ func main() {
 		}
 		searches[q] = res
 	}
+	// Only these fixed file names are ever written (they are literals in this file).
+	allowed := map[string]bool{"profiles.json": true, "searches.json": true, "comparisons.json": true, "browse.json": true, "tree.json": true}
 	write := func(name string, v any) {
+		if !allowed[name] {
+			log.Fatalf("refusing to write unexpected file %q", name)
+		}
 		data, err := json.MarshalIndent(v, "", " ")
 		if err != nil {
 			log.Fatal(err)
 		}
-		if err := os.WriteFile(filepath.Join(out, name), append(data, '\n'), 0o600); err != nil {
+		if err := os.WriteFile(filepath.Join(out, name), append(data, '\n'), 0o600); err != nil { //nolint:gosec // name checked against the fixed allowlist above
 			log.Fatal(err)
 		}
 	}
@@ -83,6 +89,12 @@ func main() {
 		comparisons[pair[0]+"-"+pair[1]] = compare.Compare(a, b)
 	}
 	write("comparisons.json", comparisons)
+	ov, err := browse.Build(sd)
+	if err != nil {
+		log.Fatal(err)
+	}
+	write("browse.json", ov)
+	write("tree.json", browse.Tree(sd))
 	write("profiles.json", profiles)
 	write("searches.json", searches)
 	fmt.Printf("wrote %d profiles and %d searches to %s (built from recorded fixtures)\n", len(profiles), len(searches), out)

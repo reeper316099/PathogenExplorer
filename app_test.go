@@ -70,8 +70,12 @@ func newTestService(t *testing.T) (*AppService, *replayDoer) {
 	b := profile.NewBuilder(f, diag.New(""), sd)
 	var opened []string
 	o := opener.New(func(u string) error { opened = append(opened, u); return nil })
-	save := func(name string) (string, error) { return filepath.Join(dir, name), nil }
-	return newAppService(f, c, st, lib, o, b, sd, save), doer
+	save := func(name, _, _ string) (string, error) { return filepath.Join(dir, name), nil }
+	svc, err := newAppService(f, c, st, lib, o, b, sd, save, func() error { return nil })
+	if err != nil {
+		t.Fatal(err)
+	}
+	return svc, doer
 }
 
 // apiKind extracts the APIError kind.
@@ -84,8 +88,9 @@ func apiKind(err error) string {
 }
 
 func TestBoundMethodsAreExactlyTheDocumentedOnes(t *testing.T) {
-	want := []string{"AppInfo", "ClearCache", "Compare", "ExportComparisonCSV", "GetLibrary", "GetProfile", "GetSettings",
-		"NetStatus", "OpenExternal", "Search", "SetOfflineMode", "SetTheme", "ToggleFavorite"}
+	want := []string{"AppInfo", "Browse", "ClearCache", "Compare", "ExportComparisonCSV", "ExportProfileJSON", "GetCitation",
+		"GetLibrary", "GetProfile", "GetSettings", "GetTree", "NetStatus", "OpenExternal", "PrintProfile", "Search",
+		"SetOfflineMode", "SetTheme", "ToggleFavorite"}
 	typ := reflect.TypeFor[*AppService]()
 	var got []string
 	for i := range typ.NumMethod() {
@@ -199,12 +204,42 @@ func TestCompareAndExportCSV(t *testing.T) {
 	if _, err := svc.Compare(ctx, 0, 562); apiKind(err) != "invalid_argument" {
 		t.Fatalf("bad ID: %v", err)
 	}
-	svc.saveFile = func(string) (string, error) { return "", nil }
+	svc.saveFile = func(string, string, string) (string, error) { return "", nil }
 	if p, err := svc.ExportComparisonCSV(ctx, 562, 1280); p != "" || err != nil {
 		t.Fatalf("canceled dialog must write nothing: %q %v", p, err)
 	}
-	svc.saveFile = func(string) (string, error) { return filepath.Join(t.TempDir(), "noext"), nil }
+	svc.saveFile = func(string, string, string) (string, error) { return filepath.Join(t.TempDir(), "noext"), nil }
 	if p, err := svc.ExportComparisonCSV(ctx, 562, 1280); err != nil || filepath.Ext(p) != ".csv" {
 		t.Fatalf("missing extension must become .csv: %q %v", p, err)
+	}
+}
+
+func TestBrowseTreeCitationAndJSONExport(t *testing.T) {
+	svc, _ := newTestService(t)
+	ctx := context.Background()
+	ov := svc.Browse()
+	if ov.Total < 100 || len(ov.Groups) != 6 || len(ov.Lists) != 6 || !strings.Contains(ov.Basis, "not every species") {
+		t.Fatalf("browse overview: total %d groups %d lists %d basis %q", ov.Total, len(ov.Groups), len(ov.Lists), ov.Basis)
+	}
+	if root := svc.GetTree(); root.Count != ov.Total || len(root.Children) == 0 {
+		t.Fatalf("tree root count %d vs %d", root.Count, ov.Total)
+	}
+	cite, err := svc.GetCitation(ctx, 562)
+	if err != nil || !strings.Contains(cite, "Escherichia coli (NCBI Taxonomy ID 562)") || !strings.Contains(cite, "CC BY-SA 4.0") {
+		t.Fatalf("citation: %q %v", cite, err)
+	}
+	path, err := svc.ExportProfileJSON(ctx, 562)
+	if err != nil || filepath.Ext(path) != ".json" {
+		t.Fatalf("json export: %q %v", path, err)
+	}
+	data, err := os.ReadFile(path)
+	if err != nil || !strings.Contains(string(data), `"notice": "Educational reference only.`) {
+		t.Fatalf("json content: %v", err)
+	}
+	if _, err := svc.ExportProfileJSON(ctx, -4); apiKind(err) != "invalid_argument" {
+		t.Fatalf("bad id: %v", err)
+	}
+	if err := svc.PrintProfile(); err != nil {
+		t.Fatal(err)
 	}
 }

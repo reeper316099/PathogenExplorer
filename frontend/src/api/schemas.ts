@@ -232,6 +232,63 @@ export const ComparisonSchema = z.object({
 });
 export type Comparison = z.infer<typeof ComparisonSchema>;
 
+/** Browse views (mirrors browse.Overview). */
+const BrowseItemSchema = z.object({
+  taxonId: TaxonIdSchema,
+  name: z.string(),
+  rank: z.string(),
+  group: GroupSchema,
+  lists: z.number().int(),
+});
+export type BrowseItem = z.infer<typeof BrowseItemSchema>;
+export const BrowseSchema = z.object({
+  basis: z.string(),
+  total: z.number().int(),
+  groups: list(z.object({ group: GroupSchema, count: z.number().int(), items: list(BrowseItemSchema) })),
+  lists: list(
+    z.object({
+      id: z.string(),
+      title: z.string(),
+      publisher: z.string(),
+      year: z.number().int(),
+      url: z.string(),
+      citation: z.string(),
+      count: z.number().int(),
+      members: list(
+        BrowseItemSchema.extend({ tier: z.string(), listedAs: z.string(), viaMapping: z.string() }),
+      ),
+    }),
+  ),
+});
+export type Browse = z.infer<typeof BrowseSchema>;
+
+/** Lineage tree node (mirrors browse.Node); the root has taxonId 0. */
+export interface TreeNode {
+  taxonId: number;
+  name: string;
+  rank: string;
+  inSeed: boolean;
+  group: Group | "";
+  lists: number;
+  count: number;
+  children: TreeNode[];
+}
+export const TreeNodeSchema: z.ZodType<TreeNode> = z.lazy(() =>
+  z.object({
+    taxonId: z.number().int().nonnegative(),
+    name: z.string(),
+    rank: z.string(),
+    inSeed: z.boolean(),
+    group: z.union([GroupSchema, z.literal("")]),
+    lists: z.number().int(),
+    count: z.number().int(),
+    children: z
+      .array(TreeNodeSchema)
+      .nullable()
+      .transform((v) => v ?? []),
+  }),
+);
+
 /** Recents and favorites. */
 export const LibraryItemSchema = z.object({
   taxonId: TaxonIdSchema,

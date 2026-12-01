@@ -3,6 +3,8 @@
 // implements the same interface, which is how UI flows are tested without a native window.
 import type {
   AppInfo,
+  Browse,
+  TreeNode,
   Comparison,
   Group,
   Library,
@@ -45,6 +47,13 @@ export interface Backend {
   compare(a: number, b: number): Cancellable<Comparison>;
   /** Saves the comparison as CSV via the native dialog; resolves to the path, or "" if canceled. */
   exportComparisonCSV(a: number, b: number): Promise<Result<string>>;
+  browse(): Promise<Result<Browse>>;
+  getTree(): Promise<Result<TreeNode>>;
+  getCitation(taxonId: number): Promise<Result<string>>;
+  /** Saves the profile as JSON via the native dialog; resolves to the path, or "" if canceled. */
+  exportProfileJSON(taxonId: number): Promise<Result<string>>;
+  /** Opens the OS print dialog ("Save as PDF" there makes the PDF). */
+  printProfile(): Promise<Result<null>>;
   getLibrary(): Promise<Result<Library>>;
   toggleFavorite(taxonId: number): Promise<Result<boolean>>;
   appInfo(): Promise<Result<AppInfo>>;

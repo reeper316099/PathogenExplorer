@@ -32,6 +32,17 @@ const shots: { name: string; hash: string; ready: string; action?: (p: Page) => 
   { name: "13-saureus-treatment", hash: "#/taxon/1280/treatment", ready: ".treatment-banner" },
   { name: "13b-mtb-treatment-none", hash: "#/taxon/1773/treatment", ready: ".treatment-banner" },
   { name: "14-compare-ecoli-sarscov2", hash: "#/compare?a=562&b=2697049", ready: ".compare-table" },
+  { name: "15-browse-groups", hash: "#/browse/groups", ready: ".browse-list" },
+  { name: "16-browse-lists", hash: "#/browse/lists", ready: ".citation" },
+  { name: "17-lineage-tree", hash: "#/browse/tree", ready: ".tree-svg" },
+  {
+    name: "18-export-menu",
+    hash: "#/taxon/562/overview",
+    ready: ".export-menu",
+    action: async (p) => {
+      await p.locator(".export-menu summary").click();
+    },
+  },
 ];
 
 for (const theme of ["light", "dark"] as const) {

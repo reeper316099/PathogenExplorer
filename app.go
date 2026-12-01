@@ -11,8 +11,10 @@ import (
 	"strings"
 	"time"
 
+	"github.com/reeper316099/pathogenexplorer/internal/browse"
 	"github.com/reeper316099/pathogenexplorer/internal/cache"
 	"github.com/reeper316099/pathogenexplorer/internal/compare"
+	"github.com/reeper316099/pathogenexplorer/internal/export"
 	"github.com/reeper316099/pathogenexplorer/internal/fetch"
 	"github.com/reeper316099/pathogenexplorer/internal/library"
 	"github.com/reeper316099/pathogenexplorer/internal/model"
@@ -38,8 +40,10 @@ import (
 //   - GetSettings / SetTheme: remember the theme.
 //   - Compare: field-by-field comparison of two organisms (compare view).
 //   - ExportComparisonCSV: save that comparison as CSV through the native save dialog.
-//
-// Planned for Milestone C (not bound yet): Browse, GetTree, profile exports.
+//   - Browse / GetTree: offline browse views and lineage tree from the curated seed list.
+//   - ExportProfileJSON: save a profile (with provenance) as JSON through the save dialog.
+//   - GetCitation: a plain-text citation for a profile (copy to clipboard).
+//   - PrintProfile: open the OS print dialog (its "Save as PDF" makes the PDF export).
 type AppService struct {
 	fetcher  *fetch.Fetcher
 	cache    *cache.Cache
@@ -50,8 +54,13 @@ type AppService struct {
 	resolver *resolve.Resolver
 	seed     *seed.Seed
 	apiHosts []string
-	// saveFile asks the user where to save (native dialog); returns "" if they cancel.
-	saveFile func(defaultName string) (string, error)
+	// saveFile asks the user where to save (native dialog, filtered to one file type);
+	// returns "" if they cancel.
+	saveFile func(defaultName, filterLabel, pattern string) (string, error)
+	// printWindow opens the native print dialog for the main window.
+	printWindow func() error
+	browse      browse.Overview
+	tree        *browse.Node
 }
 
 // maxExportBytes caps any file the app writes.
@@ -124,14 +133,20 @@ func invalid(msg string) *APIError { return &APIError{Kind: "invalid_argument", 
 
 // newAppService wires the service. The API host list comes from the netlayer allowlist so the
 // About page can never drift from what the code contacts.
-func newAppService(f *fetch.Fetcher, c *cache.Cache, s *settings.Store, lib *library.Store, o *opener.Opener, b *profile.Builder, sd *seed.Seed, saveFile func(string) (string, error)) *AppService {
+func newAppService(f *fetch.Fetcher, c *cache.Cache, s *settings.Store, lib *library.Store, o *opener.Opener, b *profile.Builder, sd *seed.Seed,
+	saveFile func(defaultName, filterLabel, pattern string) (string, error), printWindow func() error) (*AppService, error) {
 	hosts := make([]string, 0, len(netlayer.DefaultPolicies()))
 	for h := range netlayer.DefaultPolicies() {
 		hosts = append(hosts, h)
 	}
 	sort.Strings(hosts)
+	ov, err := browse.Build(sd)
+	if err != nil {
+		return nil, fmt.Errorf("build browse views: %w", err)
+	}
 	return &AppService{fetcher: f, cache: c, settings: s, library: lib, opener: o, builder: b,
-		resolver: resolve.New(b.Tax, sd), seed: sd, apiHosts: hosts, saveFile: saveFile}
+		resolver: resolve.New(b.Tax, sd), seed: sd, apiHosts: hosts, saveFile: saveFile,
+		printWindow: printWindow, browse: ov, tree: browse.Tree(sd)}, nil
 }
 
 // validGroup accepts "" (all groups) or one of the model groups.
@@ -300,18 +315,76 @@ func (a *AppService) ExportComparisonCSV(ctx context.Context, taxonA, taxonB int
 	if len(data) > maxExportBytes {
 		return "", invalid("The export is unexpectedly large and was not written.")
 	}
-	path, err := a.saveFile(fmt.Sprintf("comparison-%d-%d.csv", pa.TaxonID, pb.TaxonID))
+	return a.writeExport(fmt.Sprintf("comparison-%d-%d.csv", pa.TaxonID, pb.TaxonID), "CSV file", ".csv", data)
+}
+
+// writeExport asks where to save via the native dialog, forces the expected extension, caps the
+// size, and writes the file. Returns "" when the user cancels.
+func (a *AppService) writeExport(defaultName, filterLabel, ext string, data []byte) (string, error) {
+	if len(data) > maxExportBytes {
+		return "", invalid("The export is unexpectedly large and was not written.")
+	}
+	path, err := a.saveFile(defaultName, filterLabel, "*"+ext)
 	if err != nil {
 		return "", apiError(err)
 	}
 	if path == "" {
 		return "", nil // canceled
 	}
-	if !strings.EqualFold(filepath.Ext(path), ".csv") {
-		path += ".csv"
+	if !strings.EqualFold(filepath.Ext(path), ext) {
+		path += ext
 	}
 	if err := os.WriteFile(path, data, 0o600); err != nil {
 		return "", &APIError{Kind: "internal", Message: "Could not write the file: " + err.Error()}
 	}
 	return path, nil
+}
+
+// Browse returns the offline browse views (by group and by curated list).
+func (a *AppService) Browse() browse.Overview {
+	return a.browse
+}
+
+// GetTree returns the lineage tree of the curated list.
+func (a *AppService) GetTree() *browse.Node {
+	return a.tree
+}
+
+// GetCitation builds a citation string for a profile.
+func (a *AppService) GetCitation(ctx context.Context, taxonID int64) (string, error) {
+	id, err := model.NewTaxonID(taxonID)
+	if err != nil {
+		return "", invalid("That is not a valid NCBI taxon ID.")
+	}
+	p, err := a.builder.Build(ctx, id)
+	if err != nil {
+		return "", apiError(err)
+	}
+	return export.Citation(p, version.Version, time.Now()), nil
+}
+
+// ExportProfileJSON saves the full profile, with provenance and a licence notice, as JSON.
+func (a *AppService) ExportProfileJSON(ctx context.Context, taxonID int64) (string, error) {
+	id, err := model.NewTaxonID(taxonID)
+	if err != nil {
+		return "", invalid("That is not a valid NCBI taxon ID.")
+	}
+	p, err := a.builder.Build(ctx, id)
+	if err != nil {
+		return "", apiError(err)
+	}
+	data, err := export.JSON(p, version.Version, time.Now())
+	if err != nil {
+		return "", apiError(err)
+	}
+	return a.writeExport(fmt.Sprintf("profile-%d.json", p.TaxonID), "JSON file", ".json", data)
+}
+
+// PrintProfile opens the OS print dialog for the current window; the frontend has already laid
+// out a print-only version of the whole profile. "Save as PDF" in that dialog makes the PDF.
+func (a *AppService) PrintProfile() error {
+	if err := a.printWindow(); err != nil {
+		return apiError(err)
+	}
+	return nil
 }

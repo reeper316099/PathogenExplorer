@@ -1,5 +1,5 @@
 {
- "schemaVersion": 2,
+ "schemaVersion": 3,
  "generatedAt": "2026-12-01",
  "generator": "go run ./tools/buildseed",
  "lists": {
@@ -60,6 +60,43 @@
      "tier": "urgent",
      "listedAs": "Carbapenem-resistant Acinetobacter"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Moraxellales",
+     "taxonId": 2887326
+    },
+    {
+     "rank": "family",
+     "name": "Moraxellaceae",
+     "taxonId": 468
+    },
+    {
+     "rank": "genus",
+     "name": "Acinetobacter",
+     "taxonId": 469
+    }
    ]
   },
   {
@@ -79,6 +116,48 @@
      "tier": "critical",
      "listedAs": "Acinetobacter baumannii, carbapenem-resistant"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Moraxellales",
+     "taxonId": 2887326
+    },
+    {
+     "rank": "family",
+     "name": "Moraxellaceae",
+     "taxonId": 468
+    },
+    {
+     "rank": "genus",
+     "name": "Acinetobacter",
+     "taxonId": 469
+    },
+    {
+     "rank": "species",
+     "name": "Acinetobacter baumannii",
+     "taxonId": 470
+    }
    ]
   },
   {
@@ -93,6 +172,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Alphainfluenzavirus influenzae (subtypes H1, H2, H3, H5, H6, H7, H10)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Insthoviricetes",
+     "taxonId": 2497577
+    },
+    {
+     "rank": "order",
+     "name": "Articulavirales",
+     "taxonId": 2499411
+    },
+    {
+     "rank": "family",
+     "name": "Orthomyxoviridae",
+     "taxonId": 11308
+    },
+    {
+     "rank": "genus",
+     "name": "Alphainfluenzavirus",
+     "taxonId": 197911
+    },
+    {
+     "rank": "species",
+     "name": "Alphainfluenzavirus influenzae",
+     "taxonId": 2955291
     }
    ]
   },
@@ -109,6 +235,53 @@
      "tier": "listed",
      "listedAs": "Alphavirus chikungunya"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Alsuviricetes",
+     "taxonId": 2732461
+    },
+    {
+     "rank": "order",
+     "name": "Martellivirales",
+     "taxonId": 2732544
+    },
+    {
+     "rank": "family",
+     "name": "Togaviridae",
+     "taxonId": 11018
+    },
+    {
+     "rank": "genus",
+     "name": "Alphavirus",
+     "taxonId": 11019
+    },
+    {
+     "rank": "species",
+     "name": "Alphavirus chikungunya",
+     "taxonId": 3426298
+    }
    ]
   },
   {
@@ -123,6 +296,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Alphavirus venezuelan"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Alsuviricetes",
+     "taxonId": 2732461
+    },
+    {
+     "rank": "order",
+     "name": "Martellivirales",
+     "taxonId": 2732544
+    },
+    {
+     "rank": "family",
+     "name": "Togaviridae",
+     "taxonId": 11018
+    },
+    {
+     "rank": "genus",
+     "name": "Alphavirus",
+     "taxonId": 11019
+    },
+    {
+     "rank": "species",
+     "name": "Alphavirus venezuelan",
+     "taxonId": 3426322
     }
    ]
   },
@@ -150,6 +370,48 @@
      "tier": "listed",
      "listedAs": "Anaplasma phagocytophilum"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Alphaproteobacteria",
+     "taxonId": 28211
+    },
+    {
+     "rank": "order",
+     "name": "Rickettsiales",
+     "taxonId": 766
+    },
+    {
+     "rank": "family",
+     "name": "Anaplasmataceae",
+     "taxonId": 942
+    },
+    {
+     "rank": "genus",
+     "name": "Anaplasma",
+     "taxonId": 768
+    },
+    {
+     "rank": "species",
+     "name": "Anaplasma phagocytophilum",
+     "taxonId": 948
+    }
    ]
   },
   {
@@ -168,6 +430,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
       "term": "Ancylostoma duodenale"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Chromadorea",
+     "taxonId": 119089
+    },
+    {
+     "rank": "order",
+     "name": "Rhabditida",
+     "taxonId": 6236
+    },
+    {
+     "rank": "family",
+     "name": "Ancylostomatidae",
+     "taxonId": 33278
+    },
+    {
+     "rank": "genus",
+     "name": "Ancylostoma",
+     "taxonId": 29169
+    },
+    {
+     "rank": "species",
+     "name": "Ancylostoma duodenale",
+     "taxonId": 51022
     }
    ]
   },
@@ -189,6 +493,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
       "term": "Ascaris lumbricoides"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Chromadorea",
+     "taxonId": 119089
+    },
+    {
+     "rank": "order",
+     "name": "Rhabditida",
+     "taxonId": 6236
+    },
+    {
+     "rank": "family",
+     "name": "Ascarididae",
+     "taxonId": 6250
+    },
+    {
+     "rank": "genus",
+     "name": "Ascaris",
+     "taxonId": 6251
+    },
+    {
+     "rank": "species",
+     "name": "Ascaris lumbricoides",
+     "taxonId": 6252
     }
    ]
   },
@@ -214,6 +560,48 @@
      "tier": "watch",
      "listedAs": "Azole-resistant Aspergillus fumigatus"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Eurotiomycetes",
+     "taxonId": 147545
+    },
+    {
+     "rank": "order",
+     "name": "Eurotiales",
+     "taxonId": 5042
+    },
+    {
+     "rank": "family",
+     "name": "Aspergillaceae",
+     "taxonId": 1131492
+    },
+    {
+     "rank": "genus",
+     "name": "Aspergillus",
+     "taxonId": 5052
+    },
+    {
+     "rank": "species",
+     "name": "Aspergillus fumigatus",
+     "taxonId": 746128
+    }
    ]
   },
   {
@@ -232,6 +620,38 @@
       "url": "https://www.cdc.gov/babesiosis/about/index.html",
       "term": "Babesia"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Apicomplexa",
+     "taxonId": 5794
+    },
+    {
+     "rank": "class",
+     "name": "Aconoidasida",
+     "taxonId": 422676
+    },
+    {
+     "rank": "order",
+     "name": "Piroplasmida",
+     "taxonId": 5863
+    },
+    {
+     "rank": "family",
+     "name": "Babesiidae",
+     "taxonId": 32594
+    },
+    {
+     "rank": "genus",
+     "name": "Babesia",
+     "taxonId": 5864
     }
    ]
   },
@@ -258,6 +678,48 @@
       "term": "Bacillus anthracis"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Bacilli",
+     "taxonId": 91061
+    },
+    {
+     "rank": "order",
+     "name": "Caryophanales",
+     "taxonId": 1385
+    },
+    {
+     "rank": "family",
+     "name": "Bacillaceae",
+     "taxonId": 186817
+    },
+    {
+     "rank": "genus",
+     "name": "Bacillus",
+     "taxonId": 1386
+    },
+    {
+     "rank": "species",
+     "name": "Bacillus anthracis",
+     "taxonId": 1392
+    }
    ]
   },
   {
@@ -276,6 +738,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Bandavirus dabieense"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Hareavirales",
+     "taxonId": 3151839
+    },
+    {
+     "rank": "family",
+     "name": "Phenuiviridae",
+     "taxonId": 1980418
+    },
+    {
+     "rank": "genus",
+     "name": "Bandavirus",
+     "taxonId": 2733256
+    },
+    {
+     "rank": "species",
+     "name": "Bandavirus dabieense",
+     "taxonId": 2748958
     }
    ]
   },
@@ -296,6 +805,48 @@
      "listId": "cdc-ar-threats-2026",
      "tier": "watch",
      "listedAs": "Drug-resistant Bordetella pertussis"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Betaproteobacteria",
+     "taxonId": 28216
+    },
+    {
+     "rank": "order",
+     "name": "Burkholderiales",
+     "taxonId": 80840
+    },
+    {
+     "rank": "family",
+     "name": "Alcaligenaceae",
+     "taxonId": 506
+    },
+    {
+     "rank": "genus",
+     "name": "Bordetella",
+     "taxonId": 517
+    },
+    {
+     "rank": "species",
+     "name": "Bordetella pertussis",
+     "taxonId": 520
     }
    ]
   },
@@ -320,6 +871,48 @@
       "term": "Borrelia burgdorferi"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Spirochaetota",
+     "taxonId": 203691
+    },
+    {
+     "rank": "class",
+     "name": "Spirochaetia",
+     "taxonId": 203692
+    },
+    {
+     "rank": "order",
+     "name": "Spirochaetales",
+     "taxonId": 136
+    },
+    {
+     "rank": "family",
+     "name": "Borreliaceae",
+     "taxonId": 1643685
+    },
+    {
+     "rank": "genus",
+     "name": "Borreliella",
+     "taxonId": 64895
+    },
+    {
+     "rank": "species",
+     "name": "Borreliella burgdorferi",
+     "taxonId": 139
+    }
    ]
   },
   {
@@ -338,6 +931,43 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/brucellosis",
       "term": "Brucella"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Alphaproteobacteria",
+     "taxonId": 28211
+    },
+    {
+     "rank": "order",
+     "name": "Hyphomicrobiales",
+     "taxonId": 356
+    },
+    {
+     "rank": "family",
+     "name": "Brucellaceae",
+     "taxonId": 118882
+    },
+    {
+     "rank": "genus",
+     "name": "Brucella",
+     "taxonId": 234
     }
    ]
   },
@@ -359,6 +989,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
       "term": "Brugia malayi"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Chromadorea",
+     "taxonId": 119089
+    },
+    {
+     "rank": "order",
+     "name": "Rhabditida",
+     "taxonId": 6236
+    },
+    {
+     "rank": "family",
+     "name": "Onchocercidae",
+     "taxonId": 6296
+    },
+    {
+     "rank": "genus",
+     "name": "Brugia",
+     "taxonId": 6278
+    },
+    {
+     "rank": "species",
+     "name": "Brugia malayi",
+     "taxonId": 6279
     }
    ]
   },
@@ -384,6 +1056,48 @@
       "url": "https://www.cdc.gov/melioidosis/about/index.html",
       "term": "Burkholderia pseudomallei"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Betaproteobacteria",
+     "taxonId": 28216
+    },
+    {
+     "rank": "order",
+     "name": "Burkholderiales",
+     "taxonId": 80840
+    },
+    {
+     "rank": "family",
+     "name": "Burkholderiaceae",
+     "taxonId": 119060
+    },
+    {
+     "rank": "genus",
+     "name": "Burkholderia",
+     "taxonId": 32008
+    },
+    {
+     "rank": "species",
+     "name": "Burkholderia pseudomallei",
+     "taxonId": 28450
     }
    ]
   },
@@ -412,6 +1126,43 @@
       "term": "Campylobacter"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Campylobacterota",
+     "taxonId": 29547
+    },
+    {
+     "rank": "class",
+     "name": "Epsilonproteobacteria",
+     "taxonId": 3031852
+    },
+    {
+     "rank": "order",
+     "name": "Campylobacterales",
+     "taxonId": 213849
+    },
+    {
+     "rank": "family",
+     "name": "Campylobacteraceae",
+     "taxonId": 72294
+    },
+    {
+     "rank": "genus",
+     "name": "Campylobacter",
+     "taxonId": 194
+    }
    ]
   },
   {
@@ -428,6 +1179,43 @@
      "listId": "cdc-ar-threats-2026",
      "tier": "serious",
      "listedAs": "Drug-resistant Candida"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Pichiomycetes",
+     "taxonId": 3239874
+    },
+    {
+     "rank": "order",
+     "name": "Serinales",
+     "taxonId": 2916678
+    },
+    {
+     "rank": "family",
+     "name": "Debaryomycetaceae",
+     "taxonId": 766764
+    },
+    {
+     "rank": "genus",
+     "name": "Candida",
+     "taxonId": 5475
     }
    ]
   },
@@ -455,6 +1243,48 @@
      "tier": "critical",
      "listedAs": "Candida albicans"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Pichiomycetes",
+     "taxonId": 3239874
+    },
+    {
+     "rank": "order",
+     "name": "Serinales",
+     "taxonId": 2916678
+    },
+    {
+     "rank": "family",
+     "name": "Debaryomycetaceae",
+     "taxonId": 766764
+    },
+    {
+     "rank": "genus",
+     "name": "Candida",
+     "taxonId": 5475
+    },
+    {
+     "rank": "species",
+     "name": "Candida albicans",
+     "taxonId": 5476
+    }
    ]
   },
   {
@@ -478,6 +1308,48 @@
      "listId": "who-fppl-2022",
      "tier": "high",
      "listedAs": "Candida tropicalis"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Pichiomycetes",
+     "taxonId": 3239874
+    },
+    {
+     "rank": "order",
+     "name": "Serinales",
+     "taxonId": 2916678
+    },
+    {
+     "rank": "family",
+     "name": "Debaryomycetaceae",
+     "taxonId": 766764
+    },
+    {
+     "rank": "genus",
+     "name": "Candida",
+     "taxonId": 5475
+    },
+    {
+     "rank": "species",
+     "name": "Candida tropicalis",
+     "taxonId": 5482
     }
    ]
   },
@@ -506,6 +1378,48 @@
      "tier": "listed",
      "listedAs": "Candida auris, clinical"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Pichiomycetes",
+     "taxonId": 3239874
+    },
+    {
+     "rank": "order",
+     "name": "Serinales",
+     "taxonId": 2916678
+    },
+    {
+     "rank": "family",
+     "name": "Metschnikowiaceae",
+     "taxonId": 27319
+    },
+    {
+     "rank": "genus",
+     "name": "Candidozyma",
+     "taxonId": 3303203
+    },
+    {
+     "rank": "species",
+     "name": "Candidozyma auris",
+     "taxonId": 498019
+    }
    ]
   },
   {
@@ -529,6 +1443,58 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/chikungunya",
       "term": "chikungunya virus"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Alsuviricetes",
+     "taxonId": 2732461
+    },
+    {
+     "rank": "order",
+     "name": "Martellivirales",
+     "taxonId": 2732544
+    },
+    {
+     "rank": "family",
+     "name": "Togaviridae",
+     "taxonId": 11018
+    },
+    {
+     "rank": "genus",
+     "name": "Alphavirus",
+     "taxonId": 11019
+    },
+    {
+     "rank": "species",
+     "name": "Alphavirus chikungunya",
+     "taxonId": 3426298
+    },
+    {
+     "rank": "no rank",
+     "name": "Chikungunya virus",
+     "taxonId": 37124
     }
    ]
   },
@@ -558,6 +1524,48 @@
       "term": "Chlamydia trachomatis"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Chlamydiota",
+     "taxonId": 204428
+    },
+    {
+     "rank": "class",
+     "name": "Chlamydiia",
+     "taxonId": 204429
+    },
+    {
+     "rank": "order",
+     "name": "Chlamydiales",
+     "taxonId": 51291
+    },
+    {
+     "rank": "family",
+     "name": "Chlamydiaceae",
+     "taxonId": 809
+    },
+    {
+     "rank": "genus",
+     "name": "Chlamydia",
+     "taxonId": 810
+    },
+    {
+     "rank": "species",
+     "name": "Chlamydia trachomatis",
+     "taxonId": 813
+    }
    ]
   },
   {
@@ -575,6 +1583,48 @@
      "listId": "cdc-ar-threats-2026",
      "tier": "serious",
      "listedAs": "Clostridioides difficile (C. diff)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Clostridia",
+     "taxonId": 186801
+    },
+    {
+     "rank": "order",
+     "name": "Peptostreptococcales",
+     "taxonId": 3082720
+    },
+    {
+     "rank": "family",
+     "name": "Peptostreptococcaceae",
+     "taxonId": 186804
+    },
+    {
+     "rank": "genus",
+     "name": "Clostridioides",
+     "taxonId": 1870884
+    },
+    {
+     "rank": "species",
+     "name": "Clostridioides difficile",
+     "taxonId": 1496
     }
    ]
   },
@@ -601,6 +1651,48 @@
       "term": "Clostridium botulinum"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Clostridia",
+     "taxonId": 186801
+    },
+    {
+     "rank": "order",
+     "name": "Eubacteriales",
+     "taxonId": 186802
+    },
+    {
+     "rank": "family",
+     "name": "Clostridiaceae",
+     "taxonId": 31979
+    },
+    {
+     "rank": "genus",
+     "name": "Clostridium",
+     "taxonId": 1485
+    },
+    {
+     "rank": "species",
+     "name": "Clostridium botulinum",
+     "taxonId": 1491
+    }
    ]
   },
   {
@@ -621,6 +1713,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/tetanus",
       "term": "Clostridium tetani"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Clostridia",
+     "taxonId": 186801
+    },
+    {
+     "rank": "order",
+     "name": "Eubacteriales",
+     "taxonId": 186802
+    },
+    {
+     "rank": "family",
+     "name": "Clostridiaceae",
+     "taxonId": 31979
+    },
+    {
+     "rank": "genus",
+     "name": "Clostridium",
+     "taxonId": 1485
+    },
+    {
+     "rank": "species",
+     "name": "Clostridium tetani",
+     "taxonId": 1513
     }
    ]
   },
@@ -645,6 +1779,43 @@
       "url": "https://www.cdc.gov/valley-fever/about/index.html",
       "term": "Coccidioides"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Eurotiomycetes",
+     "taxonId": 147545
+    },
+    {
+     "rank": "order",
+     "name": "Onygenales",
+     "taxonId": 33183
+    },
+    {
+     "rank": "family",
+     "name": "Onygenaceae",
+     "taxonId": 33184
+    },
+    {
+     "rank": "genus",
+     "name": "Coccidioides",
+     "taxonId": 5500
     }
    ]
   },
@@ -673,6 +1844,48 @@
       "term": "Corynebacterium diphtheriae"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Actinomycetota",
+     "taxonId": 201174
+    },
+    {
+     "rank": "class",
+     "name": "Actinomycetes",
+     "taxonId": 1760
+    },
+    {
+     "rank": "order",
+     "name": "Mycobacteriales",
+     "taxonId": 85007
+    },
+    {
+     "rank": "family",
+     "name": "Corynebacteriaceae",
+     "taxonId": 1653
+    },
+    {
+     "rank": "genus",
+     "name": "Corynebacterium",
+     "taxonId": 1716
+    },
+    {
+     "rank": "species",
+     "name": "Corynebacterium diphtheriae",
+     "taxonId": 1717
+    }
    ]
   },
   {
@@ -695,6 +1908,48 @@
       "term": "Coxiella burnetii"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Legionellales",
+     "taxonId": 118969
+    },
+    {
+     "rank": "family",
+     "name": "Coxiellaceae",
+     "taxonId": 118968
+    },
+    {
+     "rank": "genus",
+     "name": "Coxiella",
+     "taxonId": 776
+    },
+    {
+     "rank": "species",
+     "name": "Coxiella burnetii",
+     "taxonId": 777
+    }
    ]
   },
   {
@@ -713,6 +1968,43 @@
      "tier": "listed",
      "listedAs": "Invasive Cronobacter infection among infants"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    },
+    {
+     "rank": "family",
+     "name": "Enterobacteriaceae",
+     "taxonId": 543
+    },
+    {
+     "rank": "genus",
+     "name": "Cronobacter",
+     "taxonId": 413496
+    }
    ]
   },
   {
@@ -730,6 +2022,48 @@
      "listId": "who-fppl-2022",
      "tier": "medium",
      "listedAs": "Cryptococcus gattii"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Basidiomycota",
+     "taxonId": 5204
+    },
+    {
+     "rank": "class",
+     "name": "Tremellomycetes",
+     "taxonId": 155616
+    },
+    {
+     "rank": "order",
+     "name": "Tremellales",
+     "taxonId": 5234
+    },
+    {
+     "rank": "family",
+     "name": "Cryptococcaceae",
+     "taxonId": 1884633
+    },
+    {
+     "rank": "genus",
+     "name": "Cryptococcus",
+     "taxonId": 5206
+    },
+    {
+     "rank": "species",
+     "name": "Cryptococcus gattii",
+     "taxonId": 37769
     }
    ]
   },
@@ -756,6 +2090,48 @@
      "tier": "critical",
      "listedAs": "Cryptococcus neoformans"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Basidiomycota",
+     "taxonId": 5204
+    },
+    {
+     "rank": "class",
+     "name": "Tremellomycetes",
+     "taxonId": 155616
+    },
+    {
+     "rank": "order",
+     "name": "Tremellales",
+     "taxonId": 5234
+    },
+    {
+     "rank": "family",
+     "name": "Cryptococcaceae",
+     "taxonId": 1884633
+    },
+    {
+     "rank": "genus",
+     "name": "Cryptococcus",
+     "taxonId": 5206
+    },
+    {
+     "rank": "species",
+     "name": "Cryptococcus neoformans",
+     "taxonId": 5207
+    }
    ]
   },
   {
@@ -775,6 +2151,38 @@
       "term": "Cryptosporidium"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Apicomplexa",
+     "taxonId": 5794
+    },
+    {
+     "rank": "class",
+     "name": "Conoidasida",
+     "taxonId": 1280412
+    },
+    {
+     "rank": "order",
+     "name": "Eucoccidiorida",
+     "taxonId": 75739
+    },
+    {
+     "rank": "family",
+     "name": "Cryptosporidiidae",
+     "taxonId": 35082
+    },
+    {
+     "rank": "genus",
+     "name": "Cryptosporidium",
+     "taxonId": 5806
+    }
    ]
   },
   {
@@ -793,6 +2201,43 @@
       "url": "https://www.cdc.gov/cyclosporiasis/about/index.html",
       "term": "Cyclospora cayetanensis"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Apicomplexa",
+     "taxonId": 5794
+    },
+    {
+     "rank": "class",
+     "name": "Conoidasida",
+     "taxonId": 1280412
+    },
+    {
+     "rank": "order",
+     "name": "Eucoccidiorida",
+     "taxonId": 75739
+    },
+    {
+     "rank": "family",
+     "name": "Eimeriidae",
+     "taxonId": 5799
+    },
+    {
+     "rank": "genus",
+     "name": "Cyclospora",
+     "taxonId": 44417
+    },
+    {
+     "rank": "species",
+     "name": "Cyclospora cayetanensis",
+     "taxonId": 88456
     }
    ]
   },
@@ -817,6 +2262,48 @@
       "term": "Dracunculus medinensis"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Chromadorea",
+     "taxonId": 119089
+    },
+    {
+     "rank": "order",
+     "name": "Rhabditida",
+     "taxonId": 6236
+    },
+    {
+     "rank": "family",
+     "name": "Dracunculidae",
+     "taxonId": 318477
+    },
+    {
+     "rank": "genus",
+     "name": "Dracunculus",
+     "taxonId": 318478
+    },
+    {
+     "rank": "species",
+     "name": "Dracunculus medinensis",
+     "taxonId": 318479
+    }
    ]
   },
   {
@@ -831,6 +2318,58 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "Eastern equine encephalitis virus disease"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Alsuviricetes",
+     "taxonId": 2732461
+    },
+    {
+     "rank": "order",
+     "name": "Martellivirales",
+     "taxonId": 2732544
+    },
+    {
+     "rank": "family",
+     "name": "Togaviridae",
+     "taxonId": 11018
+    },
+    {
+     "rank": "genus",
+     "name": "Alphavirus",
+     "taxonId": 11019
+    },
+    {
+     "rank": "species",
+     "name": "Alphavirus eastern",
+     "taxonId": 3426299
+    },
+    {
+     "rank": "no rank",
+     "name": "Eastern equine encephalitis virus",
+     "taxonId": 11021
     }
    ]
   },
@@ -860,6 +2399,48 @@
       "term": "Echinococcus granulosus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Platyhelminthes",
+     "taxonId": 6157
+    },
+    {
+     "rank": "class",
+     "name": "Cestoda",
+     "taxonId": 6199
+    },
+    {
+     "rank": "order",
+     "name": "Cyclophyllidea",
+     "taxonId": 6201
+    },
+    {
+     "rank": "family",
+     "name": "Taeniidae",
+     "taxonId": 6208
+    },
+    {
+     "rank": "genus",
+     "name": "Echinococcus",
+     "taxonId": 6209
+    },
+    {
+     "rank": "species",
+     "name": "Echinococcus granulosus",
+     "taxonId": 6210
+    }
    ]
   },
   {
@@ -879,6 +2460,48 @@
       "term": "E. multilocularis"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Platyhelminthes",
+     "taxonId": 6157
+    },
+    {
+     "rank": "class",
+     "name": "Cestoda",
+     "taxonId": 6199
+    },
+    {
+     "rank": "order",
+     "name": "Cyclophyllidea",
+     "taxonId": 6201
+    },
+    {
+     "rank": "family",
+     "name": "Taeniidae",
+     "taxonId": 6208
+    },
+    {
+     "rank": "genus",
+     "name": "Echinococcus",
+     "taxonId": 6209
+    },
+    {
+     "rank": "species",
+     "name": "Echinococcus multilocularis",
+     "taxonId": 6211
+    }
    ]
   },
   {
@@ -894,6 +2517,48 @@
      "tier": "listed",
      "listedAs": "Ehrlichia chaffeensis"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Alphaproteobacteria",
+     "taxonId": 28211
+    },
+    {
+     "rank": "order",
+     "name": "Rickettsiales",
+     "taxonId": 766
+    },
+    {
+     "rank": "family",
+     "name": "Anaplasmataceae",
+     "taxonId": 942
+    },
+    {
+     "rank": "genus",
+     "name": "Ehrlichia",
+     "taxonId": 943
+    },
+    {
+     "rank": "species",
+     "name": "Ehrlichia chaffeensis",
+     "taxonId": 945
+    }
    ]
   },
   {
@@ -908,6 +2573,48 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "Ehrlichia ewingii"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Alphaproteobacteria",
+     "taxonId": 28211
+    },
+    {
+     "rank": "order",
+     "name": "Rickettsiales",
+     "taxonId": 766
+    },
+    {
+     "rank": "family",
+     "name": "Anaplasmataceae",
+     "taxonId": 942
+    },
+    {
+     "rank": "genus",
+     "name": "Ehrlichia",
+     "taxonId": 943
+    },
+    {
+     "rank": "species",
+     "name": "Ehrlichia ewingii",
+     "taxonId": 947
     }
    ]
   },
@@ -938,6 +2645,33 @@
      "tier": "serious",
      "listedAs": "Extended-spectrum cephalosporin-resistant Enterobacterales (ESC-RE)"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    }
    ]
   },
   {
@@ -955,6 +2689,43 @@
      "tier": "serious",
      "listedAs": "Vancomycin-resistant Enterococcus (VRE)"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Bacilli",
+     "taxonId": 91061
+    },
+    {
+     "rank": "order",
+     "name": "Lactobacillales",
+     "taxonId": 186826
+    },
+    {
+     "rank": "family",
+     "name": "Enterococcaceae",
+     "taxonId": 81852
+    },
+    {
+     "rank": "genus",
+     "name": "Enterococcus",
+     "taxonId": 1350
+    }
    ]
   },
   {
@@ -970,6 +2741,48 @@
      "tier": "high",
      "listedAs": "Enterococcus faecium, vancomycin-resistant"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Bacilli",
+     "taxonId": 91061
+    },
+    {
+     "rank": "order",
+     "name": "Lactobacillales",
+     "taxonId": 186826
+    },
+    {
+     "rank": "family",
+     "name": "Enterococcaceae",
+     "taxonId": 81852
+    },
+    {
+     "rank": "genus",
+     "name": "Enterococcus",
+     "taxonId": 1350
+    },
+    {
+     "rank": "species",
+     "name": "Enterococcus faecium",
+     "taxonId": 1352
+    }
    ]
   },
   {
@@ -984,6 +2797,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Enterovirus alphacoxsackie (type 71)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Pisuviricota",
+     "taxonId": 2732408
+    },
+    {
+     "rank": "class",
+     "name": "Pisoniviricetes",
+     "taxonId": 2732506
+    },
+    {
+     "rank": "order",
+     "name": "Picornavirales",
+     "taxonId": 464095
+    },
+    {
+     "rank": "family",
+     "name": "Picornaviridae",
+     "taxonId": 12058
+    },
+    {
+     "rank": "genus",
+     "name": "Enterovirus",
+     "taxonId": 12059
+    },
+    {
+     "rank": "species",
+     "name": "Enterovirus alphacoxsackie",
+     "taxonId": 3428500
     }
    ]
   },
@@ -1009,6 +2869,53 @@
       "term": "poliovirus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Pisuviricota",
+     "taxonId": 2732408
+    },
+    {
+     "rank": "class",
+     "name": "Pisoniviricetes",
+     "taxonId": 2732506
+    },
+    {
+     "rank": "order",
+     "name": "Picornavirales",
+     "taxonId": 464095
+    },
+    {
+     "rank": "family",
+     "name": "Picornaviridae",
+     "taxonId": 12058
+    },
+    {
+     "rank": "genus",
+     "name": "Enterovirus",
+     "taxonId": 12059
+    },
+    {
+     "rank": "species",
+     "name": "Enterovirus coxsackiepol",
+     "taxonId": 3428505
+    }
    ]
   },
   {
@@ -1027,6 +2934,53 @@
       "listed": "Enterovirus deconjucti",
       "corrected": "Enterovirus deconjuncti"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Pisuviricota",
+     "taxonId": 2732408
+    },
+    {
+     "rank": "class",
+     "name": "Pisoniviricetes",
+     "taxonId": 2732506
+    },
+    {
+     "rank": "order",
+     "name": "Picornavirales",
+     "taxonId": 464095
+    },
+    {
+     "rank": "family",
+     "name": "Picornaviridae",
+     "taxonId": 12058
+    },
+    {
+     "rank": "genus",
+     "name": "Enterovirus",
+     "taxonId": 12059
+    },
+    {
+     "rank": "species",
+     "name": "Enterovirus deconjuncti",
+     "taxonId": 3428506
     }
    ]
   },
@@ -1049,6 +3003,48 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "Shiga toxin-producing Escherichia coli"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    },
+    {
+     "rank": "family",
+     "name": "Enterobacteriaceae",
+     "taxonId": 543
+    },
+    {
+     "rank": "genus",
+     "name": "Escherichia",
+     "taxonId": 561
+    },
+    {
+     "rank": "species",
+     "name": "Escherichia coli",
+     "taxonId": 562
     }
    ]
   },
@@ -1073,6 +3069,48 @@
       "url": "https://www.cdc.gov/tularemia/about/index.html",
       "term": "Francisella tularensis"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Thiotrichales",
+     "taxonId": 72273
+    },
+    {
+     "rank": "family",
+     "name": "Francisellaceae",
+     "taxonId": 34064
+    },
+    {
+     "rank": "genus",
+     "name": "Francisella",
+     "taxonId": 262
+    },
+    {
+     "rank": "species",
+     "name": "Francisella tularensis",
+     "taxonId": 263
     }
    ]
   },
@@ -1102,6 +3140,43 @@
      "tier": "high",
      "listedAs": "Fusarium spp."
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Sordariomycetes",
+     "taxonId": 147550
+    },
+    {
+     "rank": "order",
+     "name": "Hypocreales",
+     "taxonId": 5125
+    },
+    {
+     "rank": "family",
+     "name": "Nectriaceae",
+     "taxonId": 110618
+    },
+    {
+     "rank": "genus",
+     "name": "Fusarium",
+     "taxonId": 5506
+    }
    ]
   },
   {
@@ -1123,6 +3198,38 @@
       "url": "https://www.cdc.gov/giardia/about/index.html",
       "term": "Giardia duodenalis"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Fornicata",
+     "taxonId": 207245
+    },
+    {
+     "rank": "order",
+     "name": "Diplomonadida",
+     "taxonId": 5738
+    },
+    {
+     "rank": "family",
+     "name": "Hexamitidae",
+     "taxonId": 5739
+    },
+    {
+     "rank": "genus",
+     "name": "Giardia",
+     "taxonId": 5740
+    },
+    {
+     "rank": "species",
+     "name": "Giardia duodenalis",
+     "taxonId": 5741
     }
    ]
   },
@@ -1155,6 +3262,48 @@
      "tier": "listed",
      "listedAs": "Haemophilus influenzae, invasive disease"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Pasteurellales",
+     "taxonId": 135625
+    },
+    {
+     "rank": "family",
+     "name": "Pasteurellaceae",
+     "taxonId": 712
+    },
+    {
+     "rank": "genus",
+     "name": "Haemophilus",
+     "taxonId": 724
+    },
+    {
+     "rank": "species",
+     "name": "Haemophilus influenzae",
+     "taxonId": 727
+    }
    ]
   },
   {
@@ -1169,6 +3318,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Henipavirus nipahense"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Paramyxoviridae",
+     "taxonId": 11158
+    },
+    {
+     "rank": "genus",
+     "name": "Henipavirus",
+     "taxonId": 260964
+    },
+    {
+     "rank": "species",
+     "name": "Henipavirus nipahense",
+     "taxonId": 3052225
     }
    ]
   },
@@ -1189,6 +3385,53 @@
       "term": "hepatitis A virus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Pisuviricota",
+     "taxonId": 2732408
+    },
+    {
+     "rank": "class",
+     "name": "Pisoniviricetes",
+     "taxonId": 2732506
+    },
+    {
+     "rank": "order",
+     "name": "Picornavirales",
+     "taxonId": 464095
+    },
+    {
+     "rank": "family",
+     "name": "Picornaviridae",
+     "taxonId": 12058
+    },
+    {
+     "rank": "genus",
+     "name": "Hepatovirus",
+     "taxonId": 12091
+    },
+    {
+     "rank": "species",
+     "name": "Hepatovirus ahepa",
+     "taxonId": 3407641
+    }
    ]
   },
   {
@@ -1205,6 +3448,43 @@
      "listId": "who-fppl-2022",
      "tier": "high",
      "listedAs": "Histoplasma spp."
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Eurotiomycetes",
+     "taxonId": 147545
+    },
+    {
+     "rank": "order",
+     "name": "Onygenales",
+     "taxonId": 33183
+    },
+    {
+     "rank": "family",
+     "name": "Ajellomycetaceae",
+     "taxonId": 299071
+    },
+    {
+     "rank": "genus",
+     "name": "Histoplasma",
+     "taxonId": 5036
     }
    ]
   },
@@ -1228,6 +3508,58 @@
       "url": "https://www.cdc.gov/chickenpox/about/index.html",
       "term": "varicella-zoster virus"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Duplodnaviria",
+     "taxonId": 2731341
+    },
+    {
+     "rank": "kingdom",
+     "name": "Heunggongvirae",
+     "taxonId": 2731360
+    },
+    {
+     "rank": "phylum",
+     "name": "Peploviricota",
+     "taxonId": 2731361
+    },
+    {
+     "rank": "class",
+     "name": "Herviviricetes",
+     "taxonId": 2731363
+    },
+    {
+     "rank": "order",
+     "name": "Herpesvirales",
+     "taxonId": 548681
+    },
+    {
+     "rank": "family",
+     "name": "Orthoherpesviridae",
+     "taxonId": 3044472
+    },
+    {
+     "rank": "genus",
+     "name": "Varicellovirus",
+     "taxonId": 10319
+    },
+    {
+     "rank": "species",
+     "name": "Varicellovirus humanalpha3",
+     "taxonId": 3050294
+    },
+    {
+     "rank": "no rank",
+     "name": "Human alphaherpesvirus 3",
+     "taxonId": 10335
     }
    ]
   },
@@ -1256,6 +3588,58 @@
       "term": "human immunodeficiency virus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pararnavirae",
+     "taxonId": 2732397
+    },
+    {
+     "rank": "phylum",
+     "name": "Artverviricota",
+     "taxonId": 2732409
+    },
+    {
+     "rank": "class",
+     "name": "Revtraviricetes",
+     "taxonId": 2732514
+    },
+    {
+     "rank": "order",
+     "name": "Ortervirales",
+     "taxonId": 2169561
+    },
+    {
+     "rank": "family",
+     "name": "Retroviridae",
+     "taxonId": 11632
+    },
+    {
+     "rank": "genus",
+     "name": "Lentivirus",
+     "taxonId": 11646
+    },
+    {
+     "rank": "species",
+     "name": "Lentivirus humimdef1",
+     "taxonId": 3418650
+    },
+    {
+     "rank": "no rank",
+     "name": "Human immunodeficiency virus 1",
+     "taxonId": 11676
+    }
    ]
   },
   {
@@ -1272,6 +3656,58 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "Novel influenza A virus infections"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Insthoviricetes",
+     "taxonId": 2497577
+    },
+    {
+     "rank": "order",
+     "name": "Articulavirales",
+     "taxonId": 2499411
+    },
+    {
+     "rank": "family",
+     "name": "Orthomyxoviridae",
+     "taxonId": 11308
+    },
+    {
+     "rank": "genus",
+     "name": "Alphainfluenzavirus",
+     "taxonId": 197911
+    },
+    {
+     "rank": "species",
+     "name": "Alphainfluenzavirus influenzae",
+     "taxonId": 2955291
+    },
+    {
+     "rank": "no rank",
+     "name": "Influenza A virus",
+     "taxonId": 11320
     }
    ]
   },
@@ -1293,6 +3729,48 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Klebsiella pneumoniae"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    },
+    {
+     "rank": "family",
+     "name": "Enterobacteriaceae",
+     "taxonId": 543
+    },
+    {
+     "rank": "genus",
+     "name": "Klebsiella",
+     "taxonId": 570
+    },
+    {
+     "rank": "species",
+     "name": "Klebsiella pneumoniae",
+     "taxonId": 573
     }
    ]
   },
@@ -1316,6 +3794,43 @@
       "term": "Legionella"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Legionellales",
+     "taxonId": 118969
+    },
+    {
+     "rank": "family",
+     "name": "Legionellaceae",
+     "taxonId": 444
+    },
+    {
+     "rank": "genus",
+     "name": "Legionella",
+     "taxonId": 445
+    }
    ]
   },
   {
@@ -1335,6 +3850,38 @@
       "term": "Leishmania"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Euglenozoa",
+     "taxonId": 33682
+    },
+    {
+     "rank": "class",
+     "name": "Kinetoplastea",
+     "taxonId": 5653
+    },
+    {
+     "rank": "order",
+     "name": "Trypanosomatida",
+     "taxonId": 2704949
+    },
+    {
+     "rank": "family",
+     "name": "Trypanosomatidae",
+     "taxonId": 5654
+    },
+    {
+     "rank": "genus",
+     "name": "Leishmania",
+     "taxonId": 5658
+    }
    ]
   },
   {
@@ -1349,6 +3896,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Lentivirus humimdef1"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pararnavirae",
+     "taxonId": 2732397
+    },
+    {
+     "rank": "phylum",
+     "name": "Artverviricota",
+     "taxonId": 2732409
+    },
+    {
+     "rank": "class",
+     "name": "Revtraviricetes",
+     "taxonId": 2732514
+    },
+    {
+     "rank": "order",
+     "name": "Ortervirales",
+     "taxonId": 2169561
+    },
+    {
+     "rank": "family",
+     "name": "Retroviridae",
+     "taxonId": 11632
+    },
+    {
+     "rank": "genus",
+     "name": "Lentivirus",
+     "taxonId": 11646
+    },
+    {
+     "rank": "species",
+     "name": "Lentivirus humimdef1",
+     "taxonId": 3418650
     }
    ]
   },
@@ -1370,6 +3964,43 @@
       "url": "https://www.cdc.gov/leptospirosis/about/index.html",
       "term": "Leptospira"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Spirochaetota",
+     "taxonId": 203691
+    },
+    {
+     "rank": "class",
+     "name": "Leptospiria",
+     "taxonId": 3118682
+    },
+    {
+     "rank": "order",
+     "name": "Leptospirales",
+     "taxonId": 1643688
+    },
+    {
+     "rank": "family",
+     "name": "Leptospiraceae",
+     "taxonId": 170
+    },
+    {
+     "rank": "genus",
+     "name": "Leptospira",
+     "taxonId": 171
     }
    ]
   },
@@ -1396,6 +4027,48 @@
       "term": "Listeria monocytogenes"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Bacilli",
+     "taxonId": 91061
+    },
+    {
+     "rank": "order",
+     "name": "Caryophanales",
+     "taxonId": 1385
+    },
+    {
+     "rank": "family",
+     "name": "Listeriaceae",
+     "taxonId": 186820
+    },
+    {
+     "rank": "genus",
+     "name": "Listeria",
+     "taxonId": 1637
+    },
+    {
+     "rank": "species",
+     "name": "Listeria monocytogenes",
+     "taxonId": 1639
+    }
    ]
   },
   {
@@ -1415,6 +4088,48 @@
      "tier": "high",
      "listedAs": "Candida parapsilosis"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Pichiomycetes",
+     "taxonId": 3239874
+    },
+    {
+     "rank": "order",
+     "name": "Serinales",
+     "taxonId": 2916678
+    },
+    {
+     "rank": "family",
+     "name": "Debaryomycetaceae",
+     "taxonId": 766764
+    },
+    {
+     "rank": "genus",
+     "name": "Lodderomyces",
+     "taxonId": 36913
+    },
+    {
+     "rank": "species",
+     "name": "Lodderomyces parapsilosis",
+     "taxonId": 5480
+    }
    ]
   },
   {
@@ -1432,6 +4147,48 @@
      "listId": "who-fppl-2022",
      "tier": "medium",
      "listedAs": "Lomentospora prolificans"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Sordariomycetes",
+     "taxonId": 147550
+    },
+    {
+     "rank": "order",
+     "name": "Microascales",
+     "taxonId": 5592
+    },
+    {
+     "rank": "family",
+     "name": "Microascaceae",
+     "taxonId": 5593
+    },
+    {
+     "rank": "genus",
+     "name": "Lomentospora",
+     "taxonId": 1549750
+    },
+    {
+     "rank": "species",
+     "name": "Lomentospora prolificans",
+     "taxonId": 41688
     }
    ]
   },
@@ -1461,6 +4218,53 @@
       "term": "rabies virus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Rhabdoviridae",
+     "taxonId": 11270
+    },
+    {
+     "rank": "genus",
+     "name": "Lyssavirus",
+     "taxonId": 11286
+    },
+    {
+     "rank": "species",
+     "name": "Lyssavirus rabies",
+     "taxonId": 11292
+    }
    ]
   },
   {
@@ -1475,6 +4279,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Mamastrovirus virginiaense"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Pisuviricota",
+     "taxonId": 2732408
+    },
+    {
+     "rank": "class",
+     "name": "Stelpaviricetes",
+     "taxonId": 2732507
+    },
+    {
+     "rank": "order",
+     "name": "Stellavirales",
+     "taxonId": 2732551
+    },
+    {
+     "rank": "family",
+     "name": "Astroviridae",
+     "taxonId": 39733
+    },
+    {
+     "rank": "genus",
+     "name": "Mamastrovirus",
+     "taxonId": 249588
+    },
+    {
+     "rank": "species",
+     "name": "Mamastrovirus virginiaense",
+     "taxonId": 3430641
     }
    ]
   },
@@ -1495,6 +4346,53 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "New World arenavirus – Junin virus"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Hareavirales",
+     "taxonId": 3151839
+    },
+    {
+     "rank": "family",
+     "name": "Arenaviridae",
+     "taxonId": 11617
+    },
+    {
+     "rank": "genus",
+     "name": "Mammarenavirus",
+     "taxonId": 1653394
+    },
+    {
+     "rank": "species",
+     "name": "Mammarenavirus juninense",
+     "taxonId": 2169991
     }
    ]
   },
@@ -1520,6 +4418,53 @@
       "term": "Lassa virus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Hareavirales",
+     "taxonId": 3151839
+    },
+    {
+     "rank": "family",
+     "name": "Arenaviridae",
+     "taxonId": 11617
+    },
+    {
+     "rank": "genus",
+     "name": "Mammarenavirus",
+     "taxonId": 1653394
+    },
+    {
+     "rank": "species",
+     "name": "Mammarenavirus lassaense",
+     "taxonId": 3052310
+    }
    ]
   },
   {
@@ -1540,6 +4485,53 @@
      "tier": "listed",
      "listedAs": "Lujo virus"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Hareavirales",
+     "taxonId": 3151839
+    },
+    {
+     "rank": "family",
+     "name": "Arenaviridae",
+     "taxonId": 11617
+    },
+    {
+     "rank": "genus",
+     "name": "Mammarenavirus",
+     "taxonId": 1653394
+    },
+    {
+     "rank": "species",
+     "name": "Mammarenavirus lujoense",
+     "taxonId": 3052314
+    }
    ]
   },
   {
@@ -1554,6 +4546,53 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "New World arenavirus – Machupo virus"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Hareavirales",
+     "taxonId": 3151839
+    },
+    {
+     "rank": "family",
+     "name": "Arenaviridae",
+     "taxonId": 11617
+    },
+    {
+     "rank": "genus",
+     "name": "Mammarenavirus",
+     "taxonId": 1653394
+    },
+    {
+     "rank": "species",
+     "name": "Mammarenavirus machupoense",
+     "taxonId": 3052317
     }
    ]
   },
@@ -1570,6 +4609,53 @@
      "tier": "listed",
      "listedAs": "Mastadenovirus blackbeardi (serotype 14)"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Varidnaviria",
+     "taxonId": 2732004
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bamfordvirae",
+     "taxonId": 2732005
+    },
+    {
+     "rank": "phylum",
+     "name": "Preplasmiviricota",
+     "taxonId": 2732008
+    },
+    {
+     "rank": "class",
+     "name": "Pharingeaviricetes",
+     "taxonId": 3412727
+    },
+    {
+     "rank": "order",
+     "name": "Rowavirales",
+     "taxonId": 2732559
+    },
+    {
+     "rank": "family",
+     "name": "Adenoviridae",
+     "taxonId": 10508
+    },
+    {
+     "rank": "genus",
+     "name": "Mastadenovirus",
+     "taxonId": 10509
+    },
+    {
+     "rank": "species",
+     "name": "Mastadenovirus blackbeardi",
+     "taxonId": 3241406
+    }
    ]
   },
   {
@@ -1585,6 +4671,53 @@
      "tier": "listed",
      "listedAs": "Merbecovirus (subgenus)"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Pisuviricota",
+     "taxonId": 2732408
+    },
+    {
+     "rank": "class",
+     "name": "Pisoniviricetes",
+     "taxonId": 2732506
+    },
+    {
+     "rank": "order",
+     "name": "Nidovirales",
+     "taxonId": 76804
+    },
+    {
+     "rank": "family",
+     "name": "Coronaviridae",
+     "taxonId": 11118
+    },
+    {
+     "rank": "genus",
+     "name": "Betacoronavirus",
+     "taxonId": 694002
+    },
+    {
+     "rank": "subgenus",
+     "name": "Merbecovirus",
+     "taxonId": 2509494
+    }
    ]
   },
   {
@@ -1599,6 +4732,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Metapneumovirus hominis"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Pneumoviridae",
+     "taxonId": 11244
+    },
+    {
+     "rank": "genus",
+     "name": "Metapneumovirus",
+     "taxonId": 162387
+    },
+    {
+     "rank": "species",
+     "name": "Metapneumovirus hominis",
+     "taxonId": 3048148
     }
    ]
   },
@@ -1616,6 +4796,33 @@
      "listId": "who-fppl-2022",
      "tier": "high",
      "listedAs": "Mucorales"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Mucoromycota",
+     "taxonId": 1913637
+    },
+    {
+     "rank": "class",
+     "name": "Mucoromycetes",
+     "taxonId": 2212703
+    },
+    {
+     "rank": "order",
+     "name": "Mucorales",
+     "taxonId": 4827
     }
    ]
   },
@@ -1646,6 +4853,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/leprosy",
       "term": "Mycobacterium leprae"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Actinomycetota",
+     "taxonId": 201174
+    },
+    {
+     "rank": "class",
+     "name": "Actinomycetes",
+     "taxonId": 1760
+    },
+    {
+     "rank": "order",
+     "name": "Mycobacteriales",
+     "taxonId": 85007
+    },
+    {
+     "rank": "family",
+     "name": "Mycobacteriaceae",
+     "taxonId": 1762
+    },
+    {
+     "rank": "genus",
+     "name": "Mycobacterium",
+     "taxonId": 1763
+    },
+    {
+     "rank": "species",
+     "name": "Mycobacterium leprae",
+     "taxonId": 1769
     }
    ]
   },
@@ -1681,6 +4930,48 @@
       "term": "Mycobacterium tuberculosis"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Actinomycetota",
+     "taxonId": 201174
+    },
+    {
+     "rank": "class",
+     "name": "Actinomycetes",
+     "taxonId": 1760
+    },
+    {
+     "rank": "order",
+     "name": "Mycobacteriales",
+     "taxonId": 85007
+    },
+    {
+     "rank": "family",
+     "name": "Mycobacteriaceae",
+     "taxonId": 1762
+    },
+    {
+     "rank": "genus",
+     "name": "Mycobacterium",
+     "taxonId": 1763
+    },
+    {
+     "rank": "species",
+     "name": "Mycobacterium tuberculosis",
+     "taxonId": 1773
+    }
    ]
   },
   {
@@ -1700,6 +4991,48 @@
       "term": "Mycobacterium ulcerans"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Actinomycetota",
+     "taxonId": 201174
+    },
+    {
+     "rank": "class",
+     "name": "Actinomycetes",
+     "taxonId": 1760
+    },
+    {
+     "rank": "order",
+     "name": "Mycobacteriales",
+     "taxonId": 85007
+    },
+    {
+     "rank": "family",
+     "name": "Mycobacteriaceae",
+     "taxonId": 1762
+    },
+    {
+     "rank": "genus",
+     "name": "Mycobacterium",
+     "taxonId": 1763
+    },
+    {
+     "rank": "species",
+     "name": "Mycobacterium ulcerans",
+     "taxonId": 1809
+    }
    ]
   },
   {
@@ -1714,6 +5047,43 @@
      "listId": "cdc-ar-threats-2026",
      "tier": "watch",
      "listedAs": "Drug-resistant Mycoplasma genitalium"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Mycoplasmatota",
+     "taxonId": 544448
+    },
+    {
+     "rank": "order",
+     "name": "Mycoplasmoidales",
+     "taxonId": 2790996
+    },
+    {
+     "rank": "family",
+     "name": "Mycoplasmoidaceae",
+     "taxonId": 2790998
+    },
+    {
+     "rank": "genus",
+     "name": "Mycoplasmoides",
+     "taxonId": 2995234
+    },
+    {
+     "rank": "species",
+     "name": "Mycoplasmoides genitalium",
+     "taxonId": 2097
     }
    ]
   },
@@ -1732,6 +5102,48 @@
      "listId": "who-fppl-2022",
      "tier": "high",
      "listedAs": "Nakaseomyces glabrata (Candida glabrata)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Saccharomycetes",
+     "taxonId": 4891
+    },
+    {
+     "rank": "order",
+     "name": "Saccharomycetales",
+     "taxonId": 4892
+    },
+    {
+     "rank": "family",
+     "name": "Saccharomycetaceae",
+     "taxonId": 4893
+    },
+    {
+     "rank": "genus",
+     "name": "Nakaseomyces",
+     "taxonId": 374468
+    },
+    {
+     "rank": "species",
+     "name": "Nakaseomyces glabratus",
+     "taxonId": 5478
     }
    ]
   },
@@ -1753,6 +5165,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
       "term": "Necator americanus"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Chromadorea",
+     "taxonId": 119089
+    },
+    {
+     "rank": "order",
+     "name": "Rhabditida",
+     "taxonId": 6236
+    },
+    {
+     "rank": "family",
+     "name": "Ancylostomatidae",
+     "taxonId": 33278
+    },
+    {
+     "rank": "genus",
+     "name": "Necator",
+     "taxonId": 51030
+    },
+    {
+     "rank": "species",
+     "name": "Necator americanus",
+     "taxonId": 51031
     }
    ]
   },
@@ -1790,6 +5244,48 @@
       "term": "Neisseria gonorrhoeae"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Betaproteobacteria",
+     "taxonId": 28216
+    },
+    {
+     "rank": "order",
+     "name": "Neisseriales",
+     "taxonId": 206351
+    },
+    {
+     "rank": "family",
+     "name": "Neisseriaceae",
+     "taxonId": 481
+    },
+    {
+     "rank": "genus",
+     "name": "Neisseria",
+     "taxonId": 482
+    },
+    {
+     "rank": "species",
+     "name": "Neisseria gonorrhoeae",
+     "taxonId": 485
+    }
    ]
   },
   {
@@ -1820,6 +5316,48 @@
       "term": "Neisseria meningitidis"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Betaproteobacteria",
+     "taxonId": 28216
+    },
+    {
+     "rank": "order",
+     "name": "Neisseriales",
+     "taxonId": 206351
+    },
+    {
+     "rank": "family",
+     "name": "Neisseriaceae",
+     "taxonId": 481
+    },
+    {
+     "rank": "genus",
+     "name": "Neisseria",
+     "taxonId": 482
+    },
+    {
+     "rank": "species",
+     "name": "Neisseria meningitidis",
+     "taxonId": 487
+    }
    ]
   },
   {
@@ -1839,6 +5377,48 @@
       "term": "Onchocerca volvulus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Chromadorea",
+     "taxonId": 119089
+    },
+    {
+     "rank": "order",
+     "name": "Rhabditida",
+     "taxonId": 6236
+    },
+    {
+     "rank": "family",
+     "name": "Onchocercidae",
+     "taxonId": 6296
+    },
+    {
+     "rank": "genus",
+     "name": "Onchocerca",
+     "taxonId": 6281
+    },
+    {
+     "rank": "species",
+     "name": "Onchocerca volvulus",
+     "taxonId": 6282
+    }
    ]
   },
   {
@@ -1853,6 +5433,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Orthobornavirus bornaense"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Bornaviridae",
+     "taxonId": 178830
+    },
+    {
+     "rank": "genus",
+     "name": "Orthobornavirus",
+     "taxonId": 186458
+    },
+    {
+     "rank": "species",
+     "name": "Orthobornavirus bornaense",
+     "taxonId": 1714619
     }
    ]
   },
@@ -1874,6 +5501,53 @@
      "tier": "listed",
      "listedAs": "Oropouche Virus Disease"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Elliovirales",
+     "taxonId": 3151837
+    },
+    {
+     "rank": "family",
+     "name": "Peribunyaviridae",
+     "taxonId": 1980416
+    },
+    {
+     "rank": "genus",
+     "name": "Orthobunyavirus",
+     "taxonId": 11572
+    },
+    {
+     "rank": "species",
+     "name": "Orthobunyavirus oropoucheense",
+     "taxonId": 3052429
+    }
    ]
   },
   {
@@ -1889,6 +5563,53 @@
      "tier": "listed",
      "listedAs": "Orthoebolavirus sudanense"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Filoviridae",
+     "taxonId": 11266
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoebolavirus",
+     "taxonId": 3044781
+    },
+    {
+     "rank": "species",
+     "name": "Orthoebolavirus sudanense",
+     "taxonId": 3052460
+    }
    ]
   },
   {
@@ -1903,6 +5624,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Orthoebolavirus zairense"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Filoviridae",
+     "taxonId": 11266
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoebolavirus",
+     "taxonId": 3044781
+    },
+    {
+     "rank": "species",
+     "name": "Orthoebolavirus zairense",
+     "taxonId": 3052462
     }
    ]
   },
@@ -1937,6 +5705,53 @@
       "term": "dengue virus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Flaviviridae",
+     "taxonId": 11050
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoflavivirus",
+     "taxonId": 3044782
+    },
+    {
+     "rank": "species",
+     "name": "Orthoflavivirus denguei",
+     "taxonId": 3052464
+    }
    ]
   },
   {
@@ -1951,6 +5766,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Orthoflavivirus encephalitidis"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Flaviviridae",
+     "taxonId": 11050
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoflavivirus",
+     "taxonId": 3044782
+    },
+    {
+     "rank": "species",
+     "name": "Orthoflavivirus encephalitidis",
+     "taxonId": 3052465
     }
    ]
   },
@@ -1967,6 +5829,53 @@
      "tier": "listed",
      "listedAs": "Orthoflavivirus flavi"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Flaviviridae",
+     "taxonId": 11050
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoflavivirus",
+     "taxonId": 3044782
+    },
+    {
+     "rank": "species",
+     "name": "Orthoflavivirus flavi",
+     "taxonId": 3046277
+    }
    ]
   },
   {
@@ -1981,6 +5890,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Orthoflavivirus nilense"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Flaviviridae",
+     "taxonId": 11050
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoflavivirus",
+     "taxonId": 3044782
+    },
+    {
+     "rank": "species",
+     "name": "Orthoflavivirus nilense",
+     "taxonId": 3048448
     }
    ]
   },
@@ -2002,6 +5958,53 @@
      "tier": "listed",
      "listedAs": "Zika virus disease"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Flaviviridae",
+     "taxonId": 11050
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoflavivirus",
+     "taxonId": 3044782
+    },
+    {
+     "rank": "species",
+     "name": "Orthoflavivirus zikaense",
+     "taxonId": 3048459
+    }
    ]
   },
   {
@@ -2017,6 +6020,53 @@
      "tier": "listed",
      "listedAs": "Orthohantavirus hantanense"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Elliovirales",
+     "taxonId": 3151837
+    },
+    {
+     "rank": "family",
+     "name": "Hantaviridae",
+     "taxonId": 1980413
+    },
+    {
+     "rank": "genus",
+     "name": "Orthohantavirus",
+     "taxonId": 1980442
+    },
+    {
+     "rank": "species",
+     "name": "Orthohantavirus hantanense",
+     "taxonId": 3052480
+    }
    ]
   },
   {
@@ -2031,6 +6081,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Orthohantavirus sinnombreense"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Elliovirales",
+     "taxonId": 3151837
+    },
+    {
+     "rank": "family",
+     "name": "Hantaviridae",
+     "taxonId": 1980413
+    },
+    {
+     "rank": "genus",
+     "name": "Orthohantavirus",
+     "taxonId": 1980442
+    },
+    {
+     "rank": "species",
+     "name": "Orthohantavirus sinnombreense",
+     "taxonId": 3052499
     }
    ]
   },
@@ -2052,6 +6149,53 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c",
       "term": "hepatitis C virus"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Hepaciviridae",
+     "taxonId": 3700683
+    },
+    {
+     "rank": "genus",
+     "name": "Orthohepacivirus",
+     "taxonId": 11102
+    },
+    {
+     "rank": "species",
+     "name": "Orthohepacivirus hominis",
+     "taxonId": 3052230
     }
    ]
   },
@@ -2076,6 +6220,53 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
       "term": "hepatitis B virus"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pararnavirae",
+     "taxonId": 2732397
+    },
+    {
+     "rank": "phylum",
+     "name": "Artverviricota",
+     "taxonId": 2732409
+    },
+    {
+     "rank": "class",
+     "name": "Revtraviricetes",
+     "taxonId": 2732514
+    },
+    {
+     "rank": "order",
+     "name": "Blubervirales",
+     "taxonId": 2732515
+    },
+    {
+     "rank": "family",
+     "name": "Hepadnaviridae",
+     "taxonId": 10404
+    },
+    {
+     "rank": "genus",
+     "name": "Orthohepadnavirus",
+     "taxonId": 10405
+    },
+    {
+     "rank": "species",
+     "name": "Orthohepadnavirus hominoidei",
+     "taxonId": 3431302
     }
    ]
   },
@@ -2102,6 +6293,53 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease",
       "term": "Marburg virus"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Filoviridae",
+     "taxonId": 11266
+    },
+    {
+     "rank": "genus",
+     "name": "Orthomarburgvirus",
+     "taxonId": 3044783
+    },
+    {
+     "rank": "species",
+     "name": "Orthomarburgvirus marburgense",
+     "taxonId": 3052505
     }
    ]
   },
@@ -2131,6 +6369,53 @@
       "term": "Crimean-Congo haemorrhagic fever"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Hareavirales",
+     "taxonId": 3151839
+    },
+    {
+     "rank": "family",
+     "name": "Nairoviridae",
+     "taxonId": 1980415
+    },
+    {
+     "rank": "genus",
+     "name": "Orthonairovirus",
+     "taxonId": 1980517
+    },
+    {
+     "rank": "species",
+     "name": "Orthonairovirus haemorrhagiae",
+     "taxonId": 3052518
+    }
    ]
   },
   {
@@ -2145,6 +6430,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Orthopicobirnavirus hominis"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Pisuviricota",
+     "taxonId": 2732408
+    },
+    {
+     "rank": "class",
+     "name": "Duplopiviricetes",
+     "taxonId": 2732505
+    },
+    {
+     "rank": "order",
+     "name": "Durnavirales",
+     "taxonId": 2732549
+    },
+    {
+     "rank": "family",
+     "name": "Picobirnaviridae",
+     "taxonId": 585893
+    },
+    {
+     "rank": "genus",
+     "name": "Orthopicobirnavirus",
+     "taxonId": 2948851
+    },
+    {
+     "rank": "species",
+     "name": "Orthopicobirnavirus hominis",
+     "taxonId": 2956252
     }
    ]
   },
@@ -2166,6 +6498,53 @@
      "tier": "listed",
      "listedAs": "Mpox virus infection"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Varidnaviria",
+     "taxonId": 2732004
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bamfordvirae",
+     "taxonId": 2732005
+    },
+    {
+     "rank": "phylum",
+     "name": "Nucleocytoviricota",
+     "taxonId": 2732007
+    },
+    {
+     "rank": "class",
+     "name": "Pokkesviricetes",
+     "taxonId": 2732525
+    },
+    {
+     "rank": "order",
+     "name": "Chitovirales",
+     "taxonId": 2732527
+    },
+    {
+     "rank": "family",
+     "name": "Poxviridae",
+     "taxonId": 10240
+    },
+    {
+     "rank": "genus",
+     "name": "Orthopoxvirus",
+     "taxonId": 10242
+    },
+    {
+     "rank": "species",
+     "name": "Orthopoxvirus monkeypox",
+     "taxonId": 3431483
+    }
    ]
   },
   {
@@ -2180,6 +6559,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Orthopoxvirus vaccinia"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Varidnaviria",
+     "taxonId": 2732004
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bamfordvirae",
+     "taxonId": 2732005
+    },
+    {
+     "rank": "phylum",
+     "name": "Nucleocytoviricota",
+     "taxonId": 2732007
+    },
+    {
+     "rank": "class",
+     "name": "Pokkesviricetes",
+     "taxonId": 2732525
+    },
+    {
+     "rank": "order",
+     "name": "Chitovirales",
+     "taxonId": 2732527
+    },
+    {
+     "rank": "family",
+     "name": "Poxviridae",
+     "taxonId": 10240
+    },
+    {
+     "rank": "genus",
+     "name": "Orthopoxvirus",
+     "taxonId": 10242
+    },
+    {
+     "rank": "species",
+     "name": "Orthopoxvirus vaccinia",
+     "taxonId": 10245
     }
    ]
   },
@@ -2205,6 +6631,53 @@
       "term": "Variola major virus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Varidnaviria",
+     "taxonId": 2732004
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bamfordvirae",
+     "taxonId": 2732005
+    },
+    {
+     "rank": "phylum",
+     "name": "Nucleocytoviricota",
+     "taxonId": 2732007
+    },
+    {
+     "rank": "class",
+     "name": "Pokkesviricetes",
+     "taxonId": 2732525
+    },
+    {
+     "rank": "order",
+     "name": "Chitovirales",
+     "taxonId": 2732527
+    },
+    {
+     "rank": "family",
+     "name": "Poxviridae",
+     "taxonId": 10240
+    },
+    {
+     "rank": "genus",
+     "name": "Orthopoxvirus",
+     "taxonId": 10242
+    },
+    {
+     "rank": "species",
+     "name": "Orthopoxvirus variola",
+     "taxonId": 3431487
+    }
    ]
   },
   {
@@ -2219,6 +6692,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Orthoreovirus mammalis"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Duplornaviricota",
+     "taxonId": 2732405
+    },
+    {
+     "rank": "class",
+     "name": "Resentoviricetes",
+     "taxonId": 2732459
+    },
+    {
+     "rank": "order",
+     "name": "Reovirales",
+     "taxonId": 2732541
+    },
+    {
+     "rank": "family",
+     "name": "Spinareoviridae",
+     "taxonId": 2946187
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoreovirus",
+     "taxonId": 10882
+    },
+    {
+     "rank": "species",
+     "name": "Orthoreovirus mammalis",
+     "taxonId": 3422298
     }
    ]
   },
@@ -2239,6 +6759,53 @@
       "term": "mumps virus"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Paramyxoviridae",
+     "taxonId": 11158
+    },
+    {
+     "rank": "genus",
+     "name": "Orthorubulavirus",
+     "taxonId": 2560195
+    },
+    {
+     "rank": "species",
+     "name": "Orthorubulavirus parotitidis",
+     "taxonId": 3052560
+    }
    ]
   },
   {
@@ -2256,6 +6823,43 @@
      "tier": "medium",
      "listedAs": "Paracoccidioides spp."
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Eurotiomycetes",
+     "taxonId": 147545
+    },
+    {
+     "rank": "order",
+     "name": "Onygenales",
+     "taxonId": 33183
+    },
+    {
+     "rank": "family",
+     "name": "Ajellomycetaceae",
+     "taxonId": 299071
+    },
+    {
+     "rank": "genus",
+     "name": "Paracoccidioides",
+     "taxonId": 38946
+    }
    ]
   },
   {
@@ -2272,6 +6876,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Paslahepevirus balayani (genotype 3)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Alsuviricetes",
+     "taxonId": 2732461
+    },
+    {
+     "rank": "order",
+     "name": "Hepelivirales",
+     "taxonId": 2732543
+    },
+    {
+     "rank": "family",
+     "name": "Hepeviridae",
+     "taxonId": 3079366
+    },
+    {
+     "rank": "genus",
+     "name": "Paslahepevirus",
+     "taxonId": 2948857
+    },
+    {
+     "rank": "species",
+     "name": "Paslahepevirus balayani",
+     "taxonId": 1678143
     }
    ]
   },
@@ -2297,6 +6948,53 @@
       "term": "Rift Valley fever"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Bunyaviricetes",
+     "taxonId": 3151693
+    },
+    {
+     "rank": "order",
+     "name": "Hareavirales",
+     "taxonId": 3151839
+    },
+    {
+     "rank": "family",
+     "name": "Phenuiviridae",
+     "taxonId": 1980418
+    },
+    {
+     "rank": "genus",
+     "name": "Phlebovirus",
+     "taxonId": 11584
+    },
+    {
+     "rank": "species",
+     "name": "Phlebovirus riftense",
+     "taxonId": 3052676
+    }
    ]
   },
   {
@@ -2316,6 +7014,48 @@
      "listId": "who-fppl-2022",
      "tier": "medium",
      "listedAs": "Pichia kudriavzeveii (Candida krusei)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Pichiomycetes",
+     "taxonId": 3239874
+    },
+    {
+     "rank": "order",
+     "name": "Pichiales",
+     "taxonId": 3243775
+    },
+    {
+     "rank": "family",
+     "name": "Pichiaceae",
+     "taxonId": 1156497
+    },
+    {
+     "rank": "genus",
+     "name": "Pichia",
+     "taxonId": 4919
+    },
+    {
+     "rank": "species",
+     "name": "Pichia kudriavzevii",
+     "taxonId": 4909
     }
    ]
   },
@@ -2337,6 +7077,38 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
       "term": "Plasmodium"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Apicomplexa",
+     "taxonId": 5794
+    },
+    {
+     "rank": "class",
+     "name": "Aconoidasida",
+     "taxonId": 422676
+    },
+    {
+     "rank": "order",
+     "name": "Haemosporida",
+     "taxonId": 5819
+    },
+    {
+     "rank": "family",
+     "name": "Plasmodiidae",
+     "taxonId": 1639119
+    },
+    {
+     "rank": "genus",
+     "name": "Plasmodium",
+     "taxonId": 5820
     }
    ]
   },
@@ -2361,6 +7133,43 @@
       "term": "P. falciparum"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Apicomplexa",
+     "taxonId": 5794
+    },
+    {
+     "rank": "class",
+     "name": "Aconoidasida",
+     "taxonId": 422676
+    },
+    {
+     "rank": "order",
+     "name": "Haemosporida",
+     "taxonId": 5819
+    },
+    {
+     "rank": "family",
+     "name": "Plasmodiidae",
+     "taxonId": 1639119
+    },
+    {
+     "rank": "genus",
+     "name": "Plasmodium",
+     "taxonId": 5820
+    },
+    {
+     "rank": "species",
+     "name": "Plasmodium falciparum",
+     "taxonId": 5833
+    }
    ]
   },
   {
@@ -2376,6 +7185,48 @@
      "tier": "medium",
      "listedAs": "Pneumocystis jirovecii"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Pneumocystomycetes",
+     "taxonId": 147553
+    },
+    {
+     "rank": "order",
+     "name": "Pneumocystales",
+     "taxonId": 37987
+    },
+    {
+     "rank": "family",
+     "name": "Pneumocystaceae",
+     "taxonId": 44281
+    },
+    {
+     "rank": "genus",
+     "name": "Pneumocystis",
+     "taxonId": 4753
+    },
+    {
+     "rank": "species",
+     "name": "Pneumocystis jirovecii",
+     "taxonId": 42068
+    }
    ]
   },
   {
@@ -2390,6 +7241,58 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "Powassan virus disease"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Flaviviridae",
+     "taxonId": 11050
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoflavivirus",
+     "taxonId": 3044782
+    },
+    {
+     "rank": "species",
+     "name": "Orthoflavivirus powassanense",
+     "taxonId": 3048287
+    },
+    {
+     "rank": "no rank",
+     "name": "Powassan virus",
+     "taxonId": 11083
     }
    ]
   },
@@ -2409,6 +7312,53 @@
       "listed": "Protoparvovirus carnivoran",
       "corrected": "Protoparvovirus carnivoran1"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Floreoviria",
+     "taxonId": 2731342
+    },
+    {
+     "rank": "kingdom",
+     "name": "Shotokuvirae",
+     "taxonId": 2732092
+    },
+    {
+     "rank": "phylum",
+     "name": "Cossaviricota",
+     "taxonId": 2732415
+    },
+    {
+     "rank": "class",
+     "name": "Quintoviricetes",
+     "taxonId": 2732422
+    },
+    {
+     "rank": "order",
+     "name": "Piccovirales",
+     "taxonId": 2732534
+    },
+    {
+     "rank": "family",
+     "name": "Parvoviridae",
+     "taxonId": 10780
+    },
+    {
+     "rank": "genus",
+     "name": "Protoparvovirus",
+     "taxonId": 1506574
+    },
+    {
+     "rank": "species",
+     "name": "Protoparvovirus carnivoran1",
+     "taxonId": 3052707
     }
    ]
   },
@@ -2440,6 +7390,48 @@
      "tier": "serious",
      "listedAs": "Multidrug-resistant Pseudomonas aeruginosa"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Pseudomonadales",
+     "taxonId": 72274
+    },
+    {
+     "rank": "family",
+     "name": "Pseudomonadaceae",
+     "taxonId": 135621
+    },
+    {
+     "rank": "genus",
+     "name": "Pseudomonas",
+     "taxonId": 286
+    },
+    {
+     "rank": "species",
+     "name": "Pseudomonas aeruginosa",
+     "taxonId": 287
+    }
    ]
   },
   {
@@ -2459,6 +7451,48 @@
       "term": "Rickettsia rickettsii"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Alphaproteobacteria",
+     "taxonId": 28211
+    },
+    {
+     "rank": "order",
+     "name": "Rickettsiales",
+     "taxonId": 766
+    },
+    {
+     "rank": "family",
+     "name": "Rickettsiaceae",
+     "taxonId": 775
+    },
+    {
+     "rank": "genus",
+     "name": "Rickettsia",
+     "taxonId": 780
+    },
+    {
+     "rank": "species",
+     "name": "Rickettsia rickettsii",
+     "taxonId": 783
+    }
    ]
   },
   {
@@ -2473,6 +7507,48 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Rotavirus (genus)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Duplornaviricota",
+     "taxonId": 2732405
+    },
+    {
+     "rank": "class",
+     "name": "Resentoviricetes",
+     "taxonId": 2732459
+    },
+    {
+     "rank": "order",
+     "name": "Reovirales",
+     "taxonId": 2732541
+    },
+    {
+     "rank": "family",
+     "name": "Sedoreoviridae",
+     "taxonId": 2946186
+    },
+    {
+     "rank": "genus",
+     "name": "Rotavirus",
+     "taxonId": 10912
     }
    ]
   },
@@ -2494,6 +7570,53 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/rubella",
       "term": "rubella virus"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Alsuviricetes",
+     "taxonId": 2732461
+    },
+    {
+     "rank": "order",
+     "name": "Hepelivirales",
+     "taxonId": 2732543
+    },
+    {
+     "rank": "family",
+     "name": "Matonaviridae",
+     "taxonId": 2560066
+    },
+    {
+     "rank": "genus",
+     "name": "Rubivirus",
+     "taxonId": 11040
+    },
+    {
+     "rank": "species",
+     "name": "Rubivirus rubellae",
+     "taxonId": 2846071
     }
    ]
   },
@@ -2535,6 +7658,48 @@
       "term": "Salmonella"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    },
+    {
+     "rank": "family",
+     "name": "Enterobacteriaceae",
+     "taxonId": 543
+    },
+    {
+     "rank": "genus",
+     "name": "Salmonella",
+     "taxonId": 590
+    },
+    {
+     "rank": "species",
+     "name": "Salmonella enterica",
+     "taxonId": 28901
+    }
    ]
   },
   {
@@ -2569,6 +7734,53 @@
      "tier": "listed",
      "listedAs": "Salmonella Typhi infection (Salmonella enterica serotype Typhi)"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    },
+    {
+     "rank": "family",
+     "name": "Enterobacteriaceae",
+     "taxonId": 543
+    },
+    {
+     "rank": "genus",
+     "name": "Salmonella",
+     "taxonId": 590
+    },
+    {
+     "rank": "species",
+     "name": "Salmonella enterica",
+     "taxonId": 28901
+    },
+    {
+     "rank": "no rank",
+     "name": "Salmonella enterica subsp. enterica serovar Typhi",
+     "taxonId": 90370
+    }
    ]
   },
   {
@@ -2583,6 +7795,53 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Sarbecovirus (subgenus)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Pisuviricota",
+     "taxonId": 2732408
+    },
+    {
+     "rank": "class",
+     "name": "Pisoniviricetes",
+     "taxonId": 2732506
+    },
+    {
+     "rank": "order",
+     "name": "Nidovirales",
+     "taxonId": 76804
+    },
+    {
+     "rank": "family",
+     "name": "Coronaviridae",
+     "taxonId": 11118
+    },
+    {
+     "rank": "genus",
+     "name": "Betacoronavirus",
+     "taxonId": 694002
+    },
+    {
+     "rank": "subgenus",
+     "name": "Sarbecovirus",
+     "taxonId": 2509511
     }
    ]
   },
@@ -2617,6 +7876,48 @@
       "term": "Sarcoptes scabiei"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Arthropoda",
+     "taxonId": 6656
+    },
+    {
+     "rank": "class",
+     "name": "Arachnida",
+     "taxonId": 6854
+    },
+    {
+     "rank": "order",
+     "name": "Sarcoptiformes",
+     "taxonId": 83137
+    },
+    {
+     "rank": "family",
+     "name": "Sarcoptidae",
+     "taxonId": 52281
+    },
+    {
+     "rank": "genus",
+     "name": "Sarcoptes",
+     "taxonId": 52282
+    },
+    {
+     "rank": "species",
+     "name": "Sarcoptes scabiei",
+     "taxonId": 52283
+    }
    ]
   },
   {
@@ -2631,6 +7932,43 @@
      "listId": "who-fppl-2022",
      "tier": "medium",
      "listedAs": "Scedosporium spp."
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Sordariomycetes",
+     "taxonId": 147550
+    },
+    {
+     "rank": "order",
+     "name": "Microascales",
+     "taxonId": 5592
+    },
+    {
+     "rank": "family",
+     "name": "Microascaceae",
+     "taxonId": 5593
+    },
+    {
+     "rank": "genus",
+     "name": "Scedosporium",
+     "taxonId": 41687
     }
    ]
   },
@@ -2650,6 +7988,43 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis",
       "term": "Schistosoma"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Platyhelminthes",
+     "taxonId": 6157
+    },
+    {
+     "rank": "class",
+     "name": "Trematoda",
+     "taxonId": 6178
+    },
+    {
+     "rank": "order",
+     "name": "Strigeidida",
+     "taxonId": 6180
+    },
+    {
+     "rank": "family",
+     "name": "Schistosomatidae",
+     "taxonId": 31245
+    },
+    {
+     "rank": "genus",
+     "name": "Schistosoma",
+     "taxonId": 6181
     }
    ]
   },
@@ -2680,6 +8055,43 @@
       "term": "Shigella"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    },
+    {
+     "rank": "family",
+     "name": "Enterobacteriaceae",
+     "taxonId": 543
+    },
+    {
+     "rank": "genus",
+     "name": "Shigella",
+     "taxonId": 620
+    }
    ]
   },
   {
@@ -2701,6 +8113,48 @@
      "tier": "listed",
      "listedAs": "Shigella dysenteriae (serotype 1)"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    },
+    {
+     "rank": "family",
+     "name": "Enterobacteriaceae",
+     "taxonId": 543
+    },
+    {
+     "rank": "genus",
+     "name": "Shigella",
+     "taxonId": 620
+    },
+    {
+     "rank": "species",
+     "name": "Shigella dysenteriae",
+     "taxonId": 622
+    }
    ]
   },
   {
@@ -2715,6 +8169,58 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "St. Louis encephalitis virus disease"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Flaviviridae",
+     "taxonId": 11050
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoflavivirus",
+     "taxonId": 3044782
+    },
+    {
+     "rank": "species",
+     "name": "Orthoflavivirus louisense",
+     "taxonId": 3052468
+    },
+    {
+     "rank": "no rank",
+     "name": "St. Louis encephalitis virus",
+     "taxonId": 11080
     }
    ]
   },
@@ -2748,6 +8254,48 @@
      "tier": "listed",
      "listedAs": "Vancomycin-intermediate and vancomycin-resistant Staphylococcus aureus"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Bacilli",
+     "taxonId": 91061
+    },
+    {
+     "rank": "order",
+     "name": "Caryophanales",
+     "taxonId": 1385
+    },
+    {
+     "rank": "family",
+     "name": "Staphylococcaceae",
+     "taxonId": 90964
+    },
+    {
+     "rank": "genus",
+     "name": "Staphylococcus",
+     "taxonId": 1279
+    },
+    {
+     "rank": "species",
+     "name": "Staphylococcus aureus",
+     "taxonId": 1280
+    }
    ]
   },
   {
@@ -2769,6 +8317,48 @@
      "listId": "cdc-ar-threats-2026",
      "tier": "serious",
      "listedAs": "Drug-resistant Streptococcus pneumoniae"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Bacillati",
+     "taxonId": 1783272
+    },
+    {
+     "rank": "phylum",
+     "name": "Bacillota",
+     "taxonId": 1239
+    },
+    {
+     "rank": "class",
+     "name": "Bacilli",
+     "taxonId": 91061
+    },
+    {
+     "rank": "order",
+     "name": "Lactobacillales",
+     "taxonId": 186826
+    },
+    {
+     "rank": "family",
+     "name": "Streptococcaceae",
+     "taxonId": 1300
+    },
+    {
+     "rank": "genus",
+     "name": "Streptococcus",
+     "taxonId": 1301
+    },
+    {
+     "rank": "species",
+     "name": "Streptococcus pneumoniae",
+     "taxonId": 1313
     }
    ]
   },
@@ -2795,6 +8385,48 @@
       "term": "Taenia solium"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Platyhelminthes",
+     "taxonId": 6157
+    },
+    {
+     "rank": "class",
+     "name": "Cestoda",
+     "taxonId": 6199
+    },
+    {
+     "rank": "order",
+     "name": "Cyclophyllidea",
+     "taxonId": 6201
+    },
+    {
+     "rank": "family",
+     "name": "Taeniidae",
+     "taxonId": 6208
+    },
+    {
+     "rank": "genus",
+     "name": "Taenia",
+     "taxonId": 6202
+    },
+    {
+     "rank": "species",
+     "name": "Taenia solium",
+     "taxonId": 6204
+    }
    ]
   },
   {
@@ -2809,6 +8441,48 @@
      "listId": "who-fppl-2022",
      "tier": "medium",
      "listedAs": "Talaromyces marneffei"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Fungi",
+     "taxonId": 4751
+    },
+    {
+     "rank": "phylum",
+     "name": "Ascomycota",
+     "taxonId": 4890
+    },
+    {
+     "rank": "class",
+     "name": "Eurotiomycetes",
+     "taxonId": 147545
+    },
+    {
+     "rank": "order",
+     "name": "Eurotiales",
+     "taxonId": 5042
+    },
+    {
+     "rank": "family",
+     "name": "Trichocomaceae",
+     "taxonId": 28568
+    },
+    {
+     "rank": "genus",
+     "name": "Talaromyces",
+     "taxonId": 5094
+    },
+    {
+     "rank": "species",
+     "name": "Talaromyces marneffei",
+     "taxonId": 37727
     }
    ]
   },
@@ -2835,6 +8509,48 @@
       "term": "Treponema pallidum"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Spirochaetota",
+     "taxonId": 203691
+    },
+    {
+     "rank": "class",
+     "name": "Spirochaetia",
+     "taxonId": 203692
+    },
+    {
+     "rank": "order",
+     "name": "Treponematales",
+     "taxonId": 3120456
+    },
+    {
+     "rank": "family",
+     "name": "Treponemataceae",
+     "taxonId": 2845253
+    },
+    {
+     "rank": "genus",
+     "name": "Treponema",
+     "taxonId": 157
+    },
+    {
+     "rank": "species",
+     "name": "Treponema pallidum",
+     "taxonId": 160
+    }
    ]
   },
   {
@@ -2860,6 +8576,53 @@
       "term": "Treponema pallidum subspecies pertenue"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Spirochaetota",
+     "taxonId": 203691
+    },
+    {
+     "rank": "class",
+     "name": "Spirochaetia",
+     "taxonId": 203692
+    },
+    {
+     "rank": "order",
+     "name": "Treponematales",
+     "taxonId": 3120456
+    },
+    {
+     "rank": "family",
+     "name": "Treponemataceae",
+     "taxonId": 2845253
+    },
+    {
+     "rank": "genus",
+     "name": "Treponema",
+     "taxonId": 157
+    },
+    {
+     "rank": "species",
+     "name": "Treponema pallidum",
+     "taxonId": 160
+    },
+    {
+     "rank": "subspecies",
+     "name": "Treponema pallidum subsp. pertenue",
+     "taxonId": 168
+    }
    ]
   },
   {
@@ -2878,6 +8641,43 @@
       "url": "https://www.cdc.gov/trichinellosis/about/index.html",
       "term": "Trichinella"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Enoplea",
+     "taxonId": 119088
+    },
+    {
+     "rank": "order",
+     "name": "Trichinellida",
+     "taxonId": 6329
+    },
+    {
+     "rank": "family",
+     "name": "Trichinellidae",
+     "taxonId": 6332
+    },
+    {
+     "rank": "genus",
+     "name": "Trichinella",
+     "taxonId": 6333
     }
    ]
   },
@@ -2899,6 +8699,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
       "term": "Trichuris trichiura"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Enoplea",
+     "taxonId": 119088
+    },
+    {
+     "rank": "order",
+     "name": "Trichinellida",
+     "taxonId": 6329
+    },
+    {
+     "rank": "family",
+     "name": "Trichuridae",
+     "taxonId": 119093
+    },
+    {
+     "rank": "genus",
+     "name": "Trichuris",
+     "taxonId": 36086
+    },
+    {
+     "rank": "species",
+     "name": "Trichuris trichiura",
+     "taxonId": 36087
     }
    ]
   },
@@ -2922,6 +8764,43 @@
       "term": "Trypanosoma brucei"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Euglenozoa",
+     "taxonId": 33682
+    },
+    {
+     "rank": "class",
+     "name": "Kinetoplastea",
+     "taxonId": 5653
+    },
+    {
+     "rank": "order",
+     "name": "Trypanosomatida",
+     "taxonId": 2704949
+    },
+    {
+     "rank": "family",
+     "name": "Trypanosomatidae",
+     "taxonId": 5654
+    },
+    {
+     "rank": "genus",
+     "name": "Trypanosoma",
+     "taxonId": 5690
+    },
+    {
+     "rank": "species",
+     "name": "Trypanosoma brucei",
+     "taxonId": 5691
+    }
    ]
   },
   {
@@ -2941,6 +8820,43 @@
       "term": "Trypanosoma cruzi"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "phylum",
+     "name": "Euglenozoa",
+     "taxonId": 33682
+    },
+    {
+     "rank": "class",
+     "name": "Kinetoplastea",
+     "taxonId": 5653
+    },
+    {
+     "rank": "order",
+     "name": "Trypanosomatida",
+     "taxonId": 2704949
+    },
+    {
+     "rank": "family",
+     "name": "Trypanosomatidae",
+     "taxonId": 5654
+    },
+    {
+     "rank": "genus",
+     "name": "Trypanosoma",
+     "taxonId": 5690
+    },
+    {
+     "rank": "species",
+     "name": "Trypanosoma cruzi",
+     "taxonId": 5693
+    }
    ]
   },
   {
@@ -2955,6 +8871,48 @@
      "listId": "who-epidemic-2024",
      "tier": "listed",
      "listedAs": "Vesiculovirus (genus)"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Negarnaviricota",
+     "taxonId": 2497569
+    },
+    {
+     "rank": "class",
+     "name": "Monjiviricetes",
+     "taxonId": 2497574
+    },
+    {
+     "rank": "order",
+     "name": "Mononegavirales",
+     "taxonId": 11157
+    },
+    {
+     "rank": "family",
+     "name": "Rhabdoviridae",
+     "taxonId": 11270
+    },
+    {
+     "rank": "genus",
+     "name": "Vesiculovirus",
+     "taxonId": 11271
     }
    ]
   },
@@ -2979,6 +8937,43 @@
       "url": "https://www.cdc.gov/vibrio/about/index.html",
       "term": "Vibrio"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Vibrionales",
+     "taxonId": 135623
+    },
+    {
+     "rank": "family",
+     "name": "Vibrionaceae",
+     "taxonId": 641
+    },
+    {
+     "rank": "genus",
+     "name": "Vibrio",
+     "taxonId": 662
     }
    ]
   },
@@ -3019,6 +9014,48 @@
       "term": "Vibrio cholerae"
      }
     }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Vibrionales",
+     "taxonId": 135623
+    },
+    {
+     "rank": "family",
+     "name": "Vibrionaceae",
+     "taxonId": 641
+    },
+    {
+     "rank": "genus",
+     "name": "Vibrio",
+     "taxonId": 662
+    },
+    {
+     "rank": "species",
+     "name": "Vibrio cholerae",
+     "taxonId": 666
+    }
    ]
   },
   {
@@ -3036,6 +9073,58 @@
      "tier": "listed",
      "listedAs": "West Nile virus disease"
     }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Flasuviricetes",
+     "taxonId": 2732462
+    },
+    {
+     "rank": "order",
+     "name": "Amarillovirales",
+     "taxonId": 2732545
+    },
+    {
+     "rank": "family",
+     "name": "Flaviviridae",
+     "taxonId": 11050
+    },
+    {
+     "rank": "genus",
+     "name": "Orthoflavivirus",
+     "taxonId": 3044782
+    },
+    {
+     "rank": "species",
+     "name": "Orthoflavivirus nilense",
+     "taxonId": 3048448
+    },
+    {
+     "rank": "no rank",
+     "name": "West Nile virus",
+     "taxonId": 11082
+    }
    ]
   },
   {
@@ -3052,6 +9141,58 @@
      "listId": "cdc-nndss-2026",
      "tier": "listed",
      "listedAs": "Western equine encephalitis virus disease"
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "acellular root",
+     "name": "Viruses",
+     "taxonId": 10239
+    },
+    {
+     "rank": "realm",
+     "name": "Riboviria",
+     "taxonId": 2559587
+    },
+    {
+     "rank": "kingdom",
+     "name": "Orthornavirae",
+     "taxonId": 2732396
+    },
+    {
+     "rank": "phylum",
+     "name": "Kitrinoviricota",
+     "taxonId": 2732406
+    },
+    {
+     "rank": "class",
+     "name": "Alsuviricetes",
+     "taxonId": 2732461
+    },
+    {
+     "rank": "order",
+     "name": "Martellivirales",
+     "taxonId": 2732544
+    },
+    {
+     "rank": "family",
+     "name": "Togaviridae",
+     "taxonId": 11018
+    },
+    {
+     "rank": "genus",
+     "name": "Alphavirus",
+     "taxonId": 11019
+    },
+    {
+     "rank": "species",
+     "name": "Alphavirus western",
+     "taxonId": 3426323
+    },
+    {
+     "rank": "no rank",
+     "name": "Western equine encephalitis virus",
+     "taxonId": 11039
     }
    ]
   },
@@ -3073,6 +9214,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
       "term": "Wuchereria bancrofti"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Eukaryota",
+     "taxonId": 2759
+    },
+    {
+     "rank": "kingdom",
+     "name": "Metazoa",
+     "taxonId": 33208
+    },
+    {
+     "rank": "phylum",
+     "name": "Nematoda",
+     "taxonId": 6231
+    },
+    {
+     "rank": "class",
+     "name": "Chromadorea",
+     "taxonId": 119089
+    },
+    {
+     "rank": "order",
+     "name": "Rhabditida",
+     "taxonId": 6236
+    },
+    {
+     "rank": "family",
+     "name": "Onchocercidae",
+     "taxonId": 6296
+    },
+    {
+     "rank": "genus",
+     "name": "Wuchereria",
+     "taxonId": 6292
+    },
+    {
+     "rank": "species",
+     "name": "Wuchereria bancrofti",
+     "taxonId": 6293
     }
    ]
   },
@@ -3102,6 +9285,48 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/plague",
       "term": "Yersinia pestis"
      }
+    }
+   ],
+   "lineage": [
+    {
+     "rank": "domain",
+     "name": "Bacteria",
+     "taxonId": 2
+    },
+    {
+     "rank": "kingdom",
+     "name": "Pseudomonadati",
+     "taxonId": 3379134
+    },
+    {
+     "rank": "phylum",
+     "name": "Pseudomonadota",
+     "taxonId": 1224
+    },
+    {
+     "rank": "class",
+     "name": "Gammaproteobacteria",
+     "taxonId": 1236
+    },
+    {
+     "rank": "order",
+     "name": "Enterobacterales",
+     "taxonId": 91347
+    },
+    {
+     "rank": "family",
+     "name": "Yersiniaceae",
+     "taxonId": 1903411
+    },
+    {
+     "rank": "genus",
+     "name": "Yersinia",
+     "taxonId": 629
+    },
+    {
+     "rank": "species",
+     "name": "Yersinia pestis",
+     "taxonId": 632
     }
    ]
   }

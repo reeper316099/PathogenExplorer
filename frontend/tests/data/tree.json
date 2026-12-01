@@ -1,0 +1,4862 @@
+{
+ "taxonId": 0,
+ "name": "Curated list",
+ "rank": "root",
+ "inSeed": false,
+ "group": "",
+ "lists": 0,
+ "count": 145,
+ "children": [
+  {
+   "taxonId": 2,
+   "name": "Bacteria",
+   "rank": "domain",
+   "inSeed": false,
+   "group": "",
+   "lists": 0,
+   "count": 47,
+   "children": [
+    {
+     "taxonId": 1783272,
+     "name": "Bacillati",
+     "rank": "kingdom",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 14,
+     "children": [
+      {
+       "taxonId": 201174,
+       "name": "Actinomycetota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 4,
+       "children": [
+        {
+         "taxonId": 1760,
+         "name": "Actinomycetes",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 4,
+         "children": [
+          {
+           "taxonId": 85007,
+           "name": "Mycobacteriales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 4,
+           "children": [
+            {
+             "taxonId": 1653,
+             "name": "Corynebacteriaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 1716,
+               "name": "Corynebacterium",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 1717,
+                 "name": "Corynebacterium diphtheriae",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 1762,
+             "name": "Mycobacteriaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 3,
+             "children": [
+              {
+               "taxonId": 1763,
+               "name": "Mycobacterium",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 3,
+               "children": [
+                {
+                 "taxonId": 1769,
+                 "name": "Mycobacterium leprae",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 2,
+                 "count": 1,
+                 "children": []
+                },
+                {
+                 "taxonId": 1773,
+                 "name": "Mycobacterium tuberculosis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 3,
+                 "count": 1,
+                 "children": []
+                },
+                {
+                 "taxonId": 1809,
+                 "name": "Mycobacterium ulcerans",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 1239,
+       "name": "Bacillota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 9,
+       "children": [
+        {
+         "taxonId": 91061,
+         "name": "Bacilli",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 6,
+         "children": [
+          {
+           "taxonId": 1385,
+           "name": "Caryophanales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 3,
+           "children": [
+            {
+             "taxonId": 186817,
+             "name": "Bacillaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 1386,
+               "name": "Bacillus",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 1392,
+                 "name": "Bacillus anthracis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 186820,
+             "name": "Listeriaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 1637,
+               "name": "Listeria",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 1639,
+                 "name": "Listeria monocytogenes",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 90964,
+             "name": "Staphylococcaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 1279,
+               "name": "Staphylococcus",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 1280,
+                 "name": "Staphylococcus aureus",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 3,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 186826,
+           "name": "Lactobacillales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 3,
+           "children": [
+            {
+             "taxonId": 81852,
+             "name": "Enterococcaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 1350,
+               "name": "Enterococcus",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 1,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 1352,
+                 "name": "Enterococcus faecium",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 1300,
+             "name": "Streptococcaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 1301,
+               "name": "Streptococcus",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 1313,
+                 "name": "Streptococcus pneumoniae",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 2,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 186801,
+         "name": "Clostridia",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 3,
+         "children": [
+          {
+           "taxonId": 186802,
+           "name": "Eubacteriales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 31979,
+             "name": "Clostridiaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 1485,
+               "name": "Clostridium",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 1491,
+                 "name": "Clostridium botulinum",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                },
+                {
+                 "taxonId": 1513,
+                 "name": "Clostridium tetani",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 3082720,
+           "name": "Peptostreptococcales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 186804,
+             "name": "Peptostreptococcaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 1870884,
+               "name": "Clostridioides",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 1496,
+                 "name": "Clostridioides difficile",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 544448,
+       "name": "Mycoplasmatota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 1,
+       "children": [
+        {
+         "taxonId": 2790996,
+         "name": "Mycoplasmoidales",
+         "rank": "order",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 2790998,
+           "name": "Mycoplasmoidaceae",
+           "rank": "family",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 2995234,
+             "name": "Mycoplasmoides",
+             "rank": "genus",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 2097,
+               "name": "Mycoplasmoides genitalium",
+               "rank": "species",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "taxonId": 3379134,
+     "name": "Pseudomonadati",
+     "rank": "kingdom",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 33,
+     "children": [
+      {
+       "taxonId": 29547,
+       "name": "Campylobacterota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 1,
+       "children": [
+        {
+         "taxonId": 3031852,
+         "name": "Epsilonproteobacteria",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 213849,
+           "name": "Campylobacterales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 72294,
+             "name": "Campylobacteraceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 194,
+               "name": "Campylobacter",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 2,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 204428,
+       "name": "Chlamydiota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 1,
+       "children": [
+        {
+         "taxonId": 204429,
+         "name": "Chlamydiia",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 51291,
+           "name": "Chlamydiales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 809,
+             "name": "Chlamydiaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 810,
+               "name": "Chlamydia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 813,
+                 "name": "Chlamydia trachomatis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 2,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 1224,
+       "name": "Pseudomonadota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 27,
+       "children": [
+        {
+         "taxonId": 28211,
+         "name": "Alphaproteobacteria",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 5,
+         "children": [
+          {
+           "taxonId": 356,
+           "name": "Hyphomicrobiales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 118882,
+             "name": "Brucellaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 234,
+               "name": "Brucella",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 766,
+           "name": "Rickettsiales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 4,
+           "children": [
+            {
+             "taxonId": 942,
+             "name": "Anaplasmataceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 3,
+             "children": [
+              {
+               "taxonId": 768,
+               "name": "Anaplasma",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 948,
+                 "name": "Anaplasma phagocytophilum",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 943,
+               "name": "Ehrlichia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 945,
+                 "name": "Ehrlichia chaffeensis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                },
+                {
+                 "taxonId": 947,
+                 "name": "Ehrlichia ewingii",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 775,
+             "name": "Rickettsiaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 780,
+               "name": "Rickettsia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 783,
+                 "name": "Rickettsia rickettsii",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 28216,
+         "name": "Betaproteobacteria",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 4,
+         "children": [
+          {
+           "taxonId": 80840,
+           "name": "Burkholderiales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 506,
+             "name": "Alcaligenaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 517,
+               "name": "Bordetella",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 520,
+                 "name": "Bordetella pertussis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 119060,
+             "name": "Burkholderiaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 32008,
+               "name": "Burkholderia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 28450,
+                 "name": "Burkholderia pseudomallei",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 206351,
+           "name": "Neisseriales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 481,
+             "name": "Neisseriaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 482,
+               "name": "Neisseria",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 485,
+                 "name": "Neisseria gonorrhoeae",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 3,
+                 "count": 1,
+                 "children": []
+                },
+                {
+                 "taxonId": 487,
+                 "name": "Neisseria meningitidis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 2,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 1236,
+         "name": "Gammaproteobacteria",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 18,
+         "children": [
+          {
+           "taxonId": 91347,
+           "name": "Enterobacterales",
+           "rank": "order",
+           "inSeed": true,
+           "group": "bacteria",
+           "lists": 3,
+           "count": 9,
+           "children": [
+            {
+             "taxonId": 543,
+             "name": "Enterobacteriaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 7,
+             "children": [
+              {
+               "taxonId": 413496,
+               "name": "Cronobacter",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              },
+              {
+               "taxonId": 561,
+               "name": "Escherichia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 562,
+                 "name": "Escherichia coli",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 570,
+               "name": "Klebsiella",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 573,
+                 "name": "Klebsiella pneumoniae",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 590,
+               "name": "Salmonella",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 28901,
+                 "name": "Salmonella enterica",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 4,
+                 "count": 2,
+                 "children": [
+                  {
+                   "taxonId": 90370,
+                   "name": "Salmonella enterica subsp. enterica serovar Typhi",
+                   "rank": "no rank",
+                   "inSeed": true,
+                   "group": "bacteria",
+                   "lists": 3,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 620,
+               "name": "Shigella",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 3,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 622,
+                 "name": "Shigella dysenteriae",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 1903411,
+             "name": "Yersiniaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 629,
+               "name": "Yersinia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 632,
+                 "name": "Yersinia pestis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 2,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 118969,
+           "name": "Legionellales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 118968,
+             "name": "Coxiellaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 776,
+               "name": "Coxiella",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 777,
+                 "name": "Coxiella burnetii",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 444,
+             "name": "Legionellaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 445,
+               "name": "Legionella",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 2887326,
+           "name": "Moraxellales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 468,
+             "name": "Moraxellaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 469,
+               "name": "Acinetobacter",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 1,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 470,
+                 "name": "Acinetobacter baumannii",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 135625,
+           "name": "Pasteurellales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 712,
+             "name": "Pasteurellaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 724,
+               "name": "Haemophilus",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 727,
+                 "name": "Haemophilus influenzae",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 3,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 72274,
+           "name": "Pseudomonadales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 135621,
+             "name": "Pseudomonadaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 286,
+               "name": "Pseudomonas",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 287,
+                 "name": "Pseudomonas aeruginosa",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 2,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 72273,
+           "name": "Thiotrichales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 34064,
+             "name": "Francisellaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 262,
+               "name": "Francisella",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 263,
+                 "name": "Francisella tularensis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 135623,
+           "name": "Vibrionales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 641,
+             "name": "Vibrionaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 662,
+               "name": "Vibrio",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 1,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 666,
+                 "name": "Vibrio cholerae",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 2,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 203691,
+       "name": "Spirochaetota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 4,
+       "children": [
+        {
+         "taxonId": 3118682,
+         "name": "Leptospiria",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 1643688,
+           "name": "Leptospirales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 170,
+             "name": "Leptospiraceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 171,
+               "name": "Leptospira",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "bacteria",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 203692,
+         "name": "Spirochaetia",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 3,
+         "children": [
+          {
+           "taxonId": 136,
+           "name": "Spirochaetales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 1643685,
+             "name": "Borreliaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 64895,
+               "name": "Borreliella",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 139,
+                 "name": "Borreliella burgdorferi",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 3120456,
+           "name": "Treponematales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 2845253,
+             "name": "Treponemataceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 157,
+               "name": "Treponema",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 160,
+                 "name": "Treponema pallidum",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "bacteria",
+                 "lists": 1,
+                 "count": 2,
+                 "children": [
+                  {
+                   "taxonId": 168,
+                   "name": "Treponema pallidum subsp. pertenue",
+                   "rank": "subspecies",
+                   "inSeed": true,
+                   "group": "bacteria",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "taxonId": 2759,
+   "name": "Eukaryota",
+   "rank": "domain",
+   "inSeed": false,
+   "group": "",
+   "lists": 0,
+   "count": 42,
+   "children": [
+    {
+     "taxonId": 5794,
+     "name": "Apicomplexa",
+     "rank": "phylum",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 5,
+     "children": [
+      {
+       "taxonId": 422676,
+       "name": "Aconoidasida",
+       "rank": "class",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 3,
+       "children": [
+        {
+         "taxonId": 5819,
+         "name": "Haemosporida",
+         "rank": "order",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 2,
+         "children": [
+          {
+           "taxonId": 1639119,
+           "name": "Plasmodiidae",
+           "rank": "family",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 5820,
+             "name": "Plasmodium",
+             "rank": "genus",
+             "inSeed": true,
+             "group": "protozoan",
+             "lists": 1,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 5833,
+               "name": "Plasmodium falciparum",
+               "rank": "species",
+               "inSeed": true,
+               "group": "protozoan",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 5863,
+         "name": "Piroplasmida",
+         "rank": "order",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 32594,
+           "name": "Babesiidae",
+           "rank": "family",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 5864,
+             "name": "Babesia",
+             "rank": "genus",
+             "inSeed": true,
+             "group": "protozoan",
+             "lists": 1,
+             "count": 1,
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 1280412,
+       "name": "Conoidasida",
+       "rank": "class",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 2,
+       "children": [
+        {
+         "taxonId": 75739,
+         "name": "Eucoccidiorida",
+         "rank": "order",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 2,
+         "children": [
+          {
+           "taxonId": 35082,
+           "name": "Cryptosporidiidae",
+           "rank": "family",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 5806,
+             "name": "Cryptosporidium",
+             "rank": "genus",
+             "inSeed": true,
+             "group": "protozoan",
+             "lists": 1,
+             "count": 1,
+             "children": []
+            }
+           ]
+          },
+          {
+           "taxonId": 5799,
+           "name": "Eimeriidae",
+           "rank": "family",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 44417,
+             "name": "Cyclospora",
+             "rank": "genus",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 88456,
+               "name": "Cyclospora cayetanensis",
+               "rank": "species",
+               "inSeed": true,
+               "group": "protozoan",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "taxonId": 33682,
+     "name": "Euglenozoa",
+     "rank": "phylum",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 3,
+     "children": [
+      {
+       "taxonId": 5653,
+       "name": "Kinetoplastea",
+       "rank": "class",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 3,
+       "children": [
+        {
+         "taxonId": 2704949,
+         "name": "Trypanosomatida",
+         "rank": "order",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 3,
+         "children": [
+          {
+           "taxonId": 5654,
+           "name": "Trypanosomatidae",
+           "rank": "family",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 3,
+           "children": [
+            {
+             "taxonId": 5658,
+             "name": "Leishmania",
+             "rank": "genus",
+             "inSeed": true,
+             "group": "protozoan",
+             "lists": 1,
+             "count": 1,
+             "children": []
+            },
+            {
+             "taxonId": 5690,
+             "name": "Trypanosoma",
+             "rank": "genus",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 5691,
+               "name": "Trypanosoma brucei",
+               "rank": "species",
+               "inSeed": true,
+               "group": "protozoan",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              },
+              {
+               "taxonId": 5693,
+               "name": "Trypanosoma cruzi",
+               "rank": "species",
+               "inSeed": true,
+               "group": "protozoan",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "taxonId": 207245,
+     "name": "Fornicata",
+     "rank": "phylum",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 1,
+     "children": [
+      {
+       "taxonId": 5738,
+       "name": "Diplomonadida",
+       "rank": "order",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 1,
+       "children": [
+        {
+         "taxonId": 5739,
+         "name": "Hexamitidae",
+         "rank": "family",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 5740,
+           "name": "Giardia",
+           "rank": "genus",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 5741,
+             "name": "Giardia duodenalis",
+             "rank": "species",
+             "inSeed": true,
+             "group": "protozoan",
+             "lists": 1,
+             "count": 1,
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "taxonId": 4751,
+     "name": "Fungi",
+     "rank": "kingdom",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 19,
+     "children": [
+      {
+       "taxonId": 4890,
+       "name": "Ascomycota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 16,
+       "children": [
+        {
+         "taxonId": 147545,
+         "name": "Eurotiomycetes",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 5,
+         "children": [
+          {
+           "taxonId": 5042,
+           "name": "Eurotiales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 1131492,
+             "name": "Aspergillaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 5052,
+               "name": "Aspergillus",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 746128,
+                 "name": "Aspergillus fumigatus",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 2,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 28568,
+             "name": "Trichocomaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 5094,
+               "name": "Talaromyces",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 37727,
+                 "name": "Talaromyces marneffei",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 33183,
+           "name": "Onygenales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 3,
+           "children": [
+            {
+             "taxonId": 299071,
+             "name": "Ajellomycetaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 5036,
+               "name": "Histoplasma",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "fungus",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              },
+              {
+               "taxonId": 38946,
+               "name": "Paracoccidioides",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "fungus",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            },
+            {
+             "taxonId": 33184,
+             "name": "Onygenaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 5500,
+               "name": "Coccidioides",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "fungus",
+               "lists": 2,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 3239874,
+         "name": "Pichiomycetes",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 6,
+         "children": [
+          {
+           "taxonId": 3243775,
+           "name": "Pichiales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 1156497,
+             "name": "Pichiaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 4919,
+               "name": "Pichia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 4909,
+                 "name": "Pichia kudriavzevii",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 2916678,
+           "name": "Serinales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 5,
+           "children": [
+            {
+             "taxonId": 766764,
+             "name": "Debaryomycetaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 4,
+             "children": [
+              {
+               "taxonId": 5475,
+               "name": "Candida",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "fungus",
+               "lists": 1,
+               "count": 3,
+               "children": [
+                {
+                 "taxonId": 5476,
+                 "name": "Candida albicans",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                },
+                {
+                 "taxonId": 5482,
+                 "name": "Candida tropicalis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 36913,
+               "name": "Lodderomyces",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 5480,
+                 "name": "Lodderomyces parapsilosis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 27319,
+             "name": "Metschnikowiaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 3303203,
+               "name": "Candidozyma",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 498019,
+                 "name": "Candidozyma auris",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 3,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 147553,
+         "name": "Pneumocystomycetes",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 37987,
+           "name": "Pneumocystales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 44281,
+             "name": "Pneumocystaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 4753,
+               "name": "Pneumocystis",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 42068,
+                 "name": "Pneumocystis jirovecii",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 4891,
+         "name": "Saccharomycetes",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 4892,
+           "name": "Saccharomycetales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 4893,
+             "name": "Saccharomycetaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 374468,
+               "name": "Nakaseomyces",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 5478,
+                 "name": "Nakaseomyces glabratus",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 147550,
+         "name": "Sordariomycetes",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 3,
+         "children": [
+          {
+           "taxonId": 5125,
+           "name": "Hypocreales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 110618,
+             "name": "Nectriaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 5506,
+               "name": "Fusarium",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "fungus",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 5592,
+           "name": "Microascales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 5593,
+             "name": "Microascaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 1549750,
+               "name": "Lomentospora",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 41688,
+                 "name": "Lomentospora prolificans",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 41687,
+               "name": "Scedosporium",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "fungus",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 5204,
+       "name": "Basidiomycota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 2,
+       "children": [
+        {
+         "taxonId": 155616,
+         "name": "Tremellomycetes",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 2,
+         "children": [
+          {
+           "taxonId": 5234,
+           "name": "Tremellales",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 1884633,
+             "name": "Cryptococcaceae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 5206,
+               "name": "Cryptococcus",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 37769,
+                 "name": "Cryptococcus gattii",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                },
+                {
+                 "taxonId": 5207,
+                 "name": "Cryptococcus neoformans",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "fungus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 1913637,
+       "name": "Mucoromycota",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 1,
+       "children": [
+        {
+         "taxonId": 2212703,
+         "name": "Mucoromycetes",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 4827,
+           "name": "Mucorales",
+           "rank": "order",
+           "inSeed": true,
+           "group": "fungus",
+           "lists": 1,
+           "count": 1,
+           "children": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "taxonId": 33208,
+     "name": "Metazoa",
+     "rank": "kingdom",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 14,
+     "children": [
+      {
+       "taxonId": 6656,
+       "name": "Arthropoda",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 1,
+       "children": [
+        {
+         "taxonId": 6854,
+         "name": "Arachnida",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 83137,
+           "name": "Sarcoptiformes",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 52281,
+             "name": "Sarcoptidae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 52282,
+               "name": "Sarcoptes",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 52283,
+                 "name": "Sarcoptes scabiei",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "other",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 6231,
+       "name": "Nematoda",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 9,
+       "children": [
+        {
+         "taxonId": 119089,
+         "name": "Chromadorea",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 7,
+         "children": [
+          {
+           "taxonId": 6236,
+           "name": "Rhabditida",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 7,
+           "children": [
+            {
+             "taxonId": 33278,
+             "name": "Ancylostomatidae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 29169,
+               "name": "Ancylostoma",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 51022,
+                 "name": "Ancylostoma duodenale",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 51030,
+               "name": "Necator",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 51031,
+                 "name": "Necator americanus",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 6250,
+             "name": "Ascarididae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 6251,
+               "name": "Ascaris",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 6252,
+                 "name": "Ascaris lumbricoides",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 318477,
+             "name": "Dracunculidae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 318478,
+               "name": "Dracunculus",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 318479,
+                 "name": "Dracunculus medinensis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 6296,
+             "name": "Onchocercidae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 3,
+             "children": [
+              {
+               "taxonId": 6278,
+               "name": "Brugia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 6279,
+                 "name": "Brugia malayi",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 6281,
+               "name": "Onchocerca",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 6282,
+                 "name": "Onchocerca volvulus",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 6292,
+               "name": "Wuchereria",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 6293,
+                 "name": "Wuchereria bancrofti",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 119088,
+         "name": "Enoplea",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 2,
+         "children": [
+          {
+           "taxonId": 6329,
+           "name": "Trichinellida",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 6332,
+             "name": "Trichinellidae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 6333,
+               "name": "Trichinella",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "helminth",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            },
+            {
+             "taxonId": 119093,
+             "name": "Trichuridae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 36086,
+               "name": "Trichuris",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 36087,
+                 "name": "Trichuris trichiura",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 6157,
+       "name": "Platyhelminthes",
+       "rank": "phylum",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 4,
+       "children": [
+        {
+         "taxonId": 6199,
+         "name": "Cestoda",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 3,
+         "children": [
+          {
+           "taxonId": 6201,
+           "name": "Cyclophyllidea",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 3,
+           "children": [
+            {
+             "taxonId": 6208,
+             "name": "Taeniidae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 3,
+             "children": [
+              {
+               "taxonId": 6209,
+               "name": "Echinococcus",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 6210,
+                 "name": "Echinococcus granulosus",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                },
+                {
+                 "taxonId": 6211,
+                 "name": "Echinococcus multilocularis",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 6202,
+               "name": "Taenia",
+               "rank": "genus",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 6204,
+                 "name": "Taenia solium",
+                 "rank": "species",
+                 "inSeed": true,
+                 "group": "helminth",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 6178,
+         "name": "Trematoda",
+         "rank": "class",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 6180,
+           "name": "Strigeidida",
+           "rank": "order",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 31245,
+             "name": "Schistosomatidae",
+             "rank": "family",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 6181,
+               "name": "Schistosoma",
+               "rank": "genus",
+               "inSeed": true,
+               "group": "helminth",
+               "lists": 1,
+               "count": 1,
+               "children": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "taxonId": 10239,
+   "name": "Viruses",
+   "rank": "acellular root",
+   "inSeed": false,
+   "group": "",
+   "lists": 0,
+   "count": 56,
+   "children": [
+    {
+     "taxonId": 2731341,
+     "name": "Duplodnaviria",
+     "rank": "realm",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 1,
+     "children": [
+      {
+       "taxonId": 2731360,
+       "name": "Heunggongvirae",
+       "rank": "kingdom",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 1,
+       "children": [
+        {
+         "taxonId": 2731361,
+         "name": "Peploviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 2731363,
+           "name": "Herviviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 548681,
+             "name": "Herpesvirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 3044472,
+               "name": "Orthoherpesviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 10319,
+                 "name": "Varicellovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3050294,
+                   "name": "Varicellovirus humanalpha3",
+                   "rank": "species",
+                   "inSeed": false,
+                   "group": "",
+                   "lists": 0,
+                   "count": 1,
+                   "children": [
+                    {
+                     "taxonId": 10335,
+                     "name": "Human alphaherpesvirus 3",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 1,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "taxonId": 2731342,
+     "name": "Floreoviria",
+     "rank": "realm",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 1,
+     "children": [
+      {
+       "taxonId": 2732092,
+       "name": "Shotokuvirae",
+       "rank": "kingdom",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 1,
+       "children": [
+        {
+         "taxonId": 2732415,
+         "name": "Cossaviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 2732422,
+           "name": "Quintoviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 2732534,
+             "name": "Piccovirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 10780,
+               "name": "Parvoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 1506574,
+                 "name": "Protoparvovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3052707,
+                   "name": "Protoparvovirus carnivoran1",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "taxonId": 2559587,
+     "name": "Riboviria",
+     "rank": "realm",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 50,
+     "children": [
+      {
+       "taxonId": 2732396,
+       "name": "Orthornavirae",
+       "rank": "kingdom",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 47,
+       "children": [
+        {
+         "taxonId": 2732405,
+         "name": "Duplornaviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 2,
+         "children": [
+          {
+           "taxonId": 2732459,
+           "name": "Resentoviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 2732541,
+             "name": "Reovirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 2946186,
+               "name": "Sedoreoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 10912,
+                 "name": "Rotavirus",
+                 "rank": "genus",
+                 "inSeed": true,
+                 "group": "virus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              },
+              {
+               "taxonId": 2946187,
+               "name": "Spinareoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 10882,
+                 "name": "Orthoreovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3422298,
+                   "name": "Orthoreovirus mammalis",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 2732406,
+         "name": "Kitrinoviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 16,
+         "children": [
+          {
+           "taxonId": 2732461,
+           "name": "Alsuviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 7,
+           "children": [
+            {
+             "taxonId": 2732543,
+             "name": "Hepelivirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 3079366,
+               "name": "Hepeviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 2948857,
+                 "name": "Paslahepevirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 1678143,
+                   "name": "Paslahepevirus balayani",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 2560066,
+               "name": "Matonaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 11040,
+                 "name": "Rubivirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 2846071,
+                   "name": "Rubivirus rubellae",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 2732544,
+             "name": "Martellivirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 5,
+             "children": [
+              {
+               "taxonId": 11018,
+               "name": "Togaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 5,
+               "children": [
+                {
+                 "taxonId": 11019,
+                 "name": "Alphavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 5,
+                 "children": [
+                  {
+                   "taxonId": 3426298,
+                   "name": "Alphavirus chikungunya",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 2,
+                   "children": [
+                    {
+                     "taxonId": 37124,
+                     "name": "Chikungunya virus",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 2,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  },
+                  {
+                   "taxonId": 3426299,
+                   "name": "Alphavirus eastern",
+                   "rank": "species",
+                   "inSeed": false,
+                   "group": "",
+                   "lists": 0,
+                   "count": 1,
+                   "children": [
+                    {
+                     "taxonId": 11021,
+                     "name": "Eastern equine encephalitis virus",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 1,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  },
+                  {
+                   "taxonId": 3426322,
+                   "name": "Alphavirus venezuelan",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3426323,
+                   "name": "Alphavirus western",
+                   "rank": "species",
+                   "inSeed": false,
+                   "group": "",
+                   "lists": 0,
+                   "count": 1,
+                   "children": [
+                    {
+                     "taxonId": 11039,
+                     "name": "Western equine encephalitis virus",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 1,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 2732462,
+           "name": "Flasuviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 9,
+           "children": [
+            {
+             "taxonId": 2732545,
+             "name": "Amarillovirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 9,
+             "children": [
+              {
+               "taxonId": 11050,
+               "name": "Flaviviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 8,
+               "children": [
+                {
+                 "taxonId": 3044782,
+                 "name": "Orthoflavivirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 8,
+                 "children": [
+                  {
+                   "taxonId": 3052464,
+                   "name": "Orthoflavivirus denguei",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 3,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3052465,
+                   "name": "Orthoflavivirus encephalitidis",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3046277,
+                   "name": "Orthoflavivirus flavi",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3052468,
+                   "name": "Orthoflavivirus louisense",
+                   "rank": "species",
+                   "inSeed": false,
+                   "group": "",
+                   "lists": 0,
+                   "count": 1,
+                   "children": [
+                    {
+                     "taxonId": 11080,
+                     "name": "St. Louis encephalitis virus",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 1,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  },
+                  {
+                   "taxonId": 3048448,
+                   "name": "Orthoflavivirus nilense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 2,
+                   "children": [
+                    {
+                     "taxonId": 11082,
+                     "name": "West Nile virus",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 1,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  },
+                  {
+                   "taxonId": 3048287,
+                   "name": "Orthoflavivirus powassanense",
+                   "rank": "species",
+                   "inSeed": false,
+                   "group": "",
+                   "lists": 0,
+                   "count": 1,
+                   "children": [
+                    {
+                     "taxonId": 11083,
+                     "name": "Powassan virus",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 1,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  },
+                  {
+                   "taxonId": 3048459,
+                   "name": "Orthoflavivirus zikaense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 3700683,
+               "name": "Hepaciviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 11102,
+                 "name": "Orthohepacivirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3052230,
+                   "name": "Orthohepacivirus hominis",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 2497569,
+         "name": "Negarnaviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 21,
+         "children": [
+          {
+           "taxonId": 3151693,
+           "name": "Bunyaviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 10,
+           "children": [
+            {
+             "taxonId": 3151837,
+             "name": "Elliovirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 3,
+             "children": [
+              {
+               "taxonId": 1980413,
+               "name": "Hantaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 1980442,
+                 "name": "Orthohantavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 2,
+                 "children": [
+                  {
+                   "taxonId": 3052480,
+                   "name": "Orthohantavirus hantanense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3052499,
+                   "name": "Orthohantavirus sinnombreense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 1980416,
+               "name": "Peribunyaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 11572,
+                 "name": "Orthobunyavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3052429,
+                   "name": "Orthobunyavirus oropoucheense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 3151839,
+             "name": "Hareavirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 7,
+             "children": [
+              {
+               "taxonId": 11617,
+               "name": "Arenaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 4,
+               "children": [
+                {
+                 "taxonId": 1653394,
+                 "name": "Mammarenavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 4,
+                 "children": [
+                  {
+                   "taxonId": 2169991,
+                   "name": "Mammarenavirus juninense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3052310,
+                   "name": "Mammarenavirus lassaense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3052314,
+                   "name": "Mammarenavirus lujoense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3052317,
+                   "name": "Mammarenavirus machupoense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 1980415,
+               "name": "Nairoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 1980517,
+                 "name": "Orthonairovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3052518,
+                   "name": "Orthonairovirus haemorrhagiae",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 1980418,
+               "name": "Phenuiviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 2733256,
+                 "name": "Bandavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 2748958,
+                   "name": "Bandavirus dabieense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                },
+                {
+                 "taxonId": 11584,
+                 "name": "Phlebovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3052676,
+                   "name": "Phlebovirus riftense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 2497577,
+           "name": "Insthoviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 2,
+           "children": [
+            {
+             "taxonId": 2499411,
+             "name": "Articulavirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 11308,
+               "name": "Orthomyxoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 197911,
+                 "name": "Alphainfluenzavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 2,
+                 "children": [
+                  {
+                   "taxonId": 2955291,
+                   "name": "Alphainfluenzavirus influenzae",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 2,
+                   "children": [
+                    {
+                     "taxonId": 11320,
+                     "name": "Influenza A virus",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 1,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 2497574,
+           "name": "Monjiviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 9,
+           "children": [
+            {
+             "taxonId": 11157,
+             "name": "Mononegavirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 9,
+             "children": [
+              {
+               "taxonId": 178830,
+               "name": "Bornaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 186458,
+                 "name": "Orthobornavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 1714619,
+                   "name": "Orthobornavirus bornaense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 11266,
+               "name": "Filoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 3,
+               "children": [
+                {
+                 "taxonId": 3044781,
+                 "name": "Orthoebolavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 2,
+                 "children": [
+                  {
+                   "taxonId": 3052460,
+                   "name": "Orthoebolavirus sudanense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3052462,
+                   "name": "Orthoebolavirus zairense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                },
+                {
+                 "taxonId": 3044783,
+                 "name": "Orthomarburgvirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3052505,
+                   "name": "Orthomarburgvirus marburgense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 11158,
+               "name": "Paramyxoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 260964,
+                 "name": "Henipavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3052225,
+                   "name": "Henipavirus nipahense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                },
+                {
+                 "taxonId": 2560195,
+                 "name": "Orthorubulavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3052560,
+                   "name": "Orthorubulavirus parotitidis",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 11244,
+               "name": "Pneumoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 162387,
+                 "name": "Metapneumovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3048148,
+                   "name": "Metapneumovirus hominis",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "taxonId": 11270,
+               "name": "Rhabdoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 11286,
+                 "name": "Lyssavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 11292,
+                   "name": "Lyssavirus rabies",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                },
+                {
+                 "taxonId": 11271,
+                 "name": "Vesiculovirus",
+                 "rank": "genus",
+                 "inSeed": true,
+                 "group": "virus",
+                 "lists": 1,
+                 "count": 1,
+                 "children": []
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 2732408,
+         "name": "Pisuviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 8,
+         "children": [
+          {
+           "taxonId": 2732505,
+           "name": "Duplopiviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 2732549,
+             "name": "Durnavirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 585893,
+               "name": "Picobirnaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 2948851,
+                 "name": "Orthopicobirnavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 2956252,
+                   "name": "Orthopicobirnavirus hominis",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 2732506,
+           "name": "Pisoniviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 6,
+           "children": [
+            {
+             "taxonId": 76804,
+             "name": "Nidovirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 11118,
+               "name": "Coronaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 694002,
+                 "name": "Betacoronavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 2,
+                 "children": [
+                  {
+                   "taxonId": 2509494,
+                   "name": "Merbecovirus",
+                   "rank": "subgenus",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 2509511,
+                   "name": "Sarbecovirus",
+                   "rank": "subgenus",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 464095,
+             "name": "Picornavirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 4,
+             "children": [
+              {
+               "taxonId": 12058,
+               "name": "Picornaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 4,
+               "children": [
+                {
+                 "taxonId": 12059,
+                 "name": "Enterovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 3,
+                 "children": [
+                  {
+                   "taxonId": 3428500,
+                   "name": "Enterovirus alphacoxsackie",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3428505,
+                   "name": "Enterovirus coxsackiepol",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3428506,
+                   "name": "Enterovirus deconjuncti",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                },
+                {
+                 "taxonId": 12091,
+                 "name": "Hepatovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3407641,
+                   "name": "Hepatovirus ahepa",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "taxonId": 2732507,
+           "name": "Stelpaviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 2732551,
+             "name": "Stellavirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 39733,
+               "name": "Astroviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 249588,
+                 "name": "Mamastrovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3430641,
+                   "name": "Mamastrovirus virginiaense",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "taxonId": 2732397,
+       "name": "Pararnavirae",
+       "rank": "kingdom",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 3,
+       "children": [
+        {
+         "taxonId": 2732409,
+         "name": "Artverviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 3,
+         "children": [
+          {
+           "taxonId": 2732514,
+           "name": "Revtraviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 3,
+           "children": [
+            {
+             "taxonId": 2732515,
+             "name": "Blubervirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 10404,
+               "name": "Hepadnaviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 10405,
+                 "name": "Orthohepadnavirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3431302,
+                   "name": "Orthohepadnavirus hominoidei",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "taxonId": 2169561,
+             "name": "Ortervirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 2,
+             "children": [
+              {
+               "taxonId": 11632,
+               "name": "Retroviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 2,
+               "children": [
+                {
+                 "taxonId": 11646,
+                 "name": "Lentivirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 2,
+                 "children": [
+                  {
+                   "taxonId": 3418650,
+                   "name": "Lentivirus humimdef1",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 2,
+                   "children": [
+                    {
+                     "taxonId": 11676,
+                     "name": "Human immunodeficiency virus 1",
+                     "rank": "no rank",
+                     "inSeed": true,
+                     "group": "virus",
+                     "lists": 1,
+                     "count": 1,
+                     "children": []
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "taxonId": 2732004,
+     "name": "Varidnaviria",
+     "rank": "realm",
+     "inSeed": false,
+     "group": "",
+     "lists": 0,
+     "count": 4,
+     "children": [
+      {
+       "taxonId": 2732005,
+       "name": "Bamfordvirae",
+       "rank": "kingdom",
+       "inSeed": false,
+       "group": "",
+       "lists": 0,
+       "count": 4,
+       "children": [
+        {
+         "taxonId": 2732007,
+         "name": "Nucleocytoviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 3,
+         "children": [
+          {
+           "taxonId": 2732525,
+           "name": "Pokkesviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 3,
+           "children": [
+            {
+             "taxonId": 2732527,
+             "name": "Chitovirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 3,
+             "children": [
+              {
+               "taxonId": 10240,
+               "name": "Poxviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 3,
+               "children": [
+                {
+                 "taxonId": 10242,
+                 "name": "Orthopoxvirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 3,
+                 "children": [
+                  {
+                   "taxonId": 3431483,
+                   "name": "Orthopoxvirus monkeypox",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 10245,
+                   "name": "Orthopoxvirus vaccinia",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  },
+                  {
+                   "taxonId": 3431487,
+                   "name": "Orthopoxvirus variola",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 2,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "taxonId": 2732008,
+         "name": "Preplasmiviricota",
+         "rank": "phylum",
+         "inSeed": false,
+         "group": "",
+         "lists": 0,
+         "count": 1,
+         "children": [
+          {
+           "taxonId": 3412727,
+           "name": "Pharingeaviricetes",
+           "rank": "class",
+           "inSeed": false,
+           "group": "",
+           "lists": 0,
+           "count": 1,
+           "children": [
+            {
+             "taxonId": 2732559,
+             "name": "Rowavirales",
+             "rank": "order",
+             "inSeed": false,
+             "group": "",
+             "lists": 0,
+             "count": 1,
+             "children": [
+              {
+               "taxonId": 10508,
+               "name": "Adenoviridae",
+               "rank": "family",
+               "inSeed": false,
+               "group": "",
+               "lists": 0,
+               "count": 1,
+               "children": [
+                {
+                 "taxonId": 10509,
+                 "name": "Mastadenovirus",
+                 "rank": "genus",
+                 "inSeed": false,
+                 "group": "",
+                 "lists": 0,
+                 "count": 1,
+                 "children": [
+                  {
+                   "taxonId": 3241406,
+                   "name": "Mastadenovirus blackbeardi",
+                   "rank": "species",
+                   "inSeed": true,
+                   "group": "virus",
+                   "lists": 1,
+                   "count": 1,
+                   "children": []
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

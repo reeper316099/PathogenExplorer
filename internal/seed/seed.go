@@ -17,7 +17,7 @@ import (
 )
 
 // SchemaVersion is the only file version this code accepts.
-const SchemaVersion = 2
+const SchemaVersion = 3
 
 // List describes one curated source list.
 type List struct {
@@ -58,6 +58,9 @@ type Entry struct {
 	Synonyms       []string     `json:"synonyms"`
 	CommonNames    []string     `json:"commonNames"`
 	Lists          []Membership `json:"lists"`
+	// Lineage is NCBI's major-rank classification from the root down, stored so the browse tree
+	// can be drawn offline from verified data (no extra requests at runtime).
+	Lineage []model.LineageNode `json:"lineage"`
 }
 
 // File is the whole JSON document.
@@ -141,6 +144,14 @@ func Validate(f File) error {
 		}
 		if !validGroup[e.Group] {
 			errs = append(errs, fmt.Errorf("entry %d: unknown group %q", e.TaxID, e.Group))
+		}
+		if len(e.Lineage) == 0 {
+			errs = append(errs, fmt.Errorf("entry %d: lineage required", e.TaxID))
+		}
+		for _, n := range e.Lineage {
+			if _, err := model.NewTaxonID(int64(n.TaxonID)); err != nil || n.Name == "" || n.Rank == "" {
+				errs = append(errs, fmt.Errorf("entry %d: bad lineage node %+v", e.TaxID, n))
+			}
 		}
 		if len(e.Lists) == 0 {
 			errs = append(errs, fmt.Errorf("entry %d: must cite at least one list", e.TaxID))

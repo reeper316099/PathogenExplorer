@@ -4,6 +4,7 @@ package main
 
 import (
 	"embed"
+	"errors"
 	"log"
 	"os"
 	"runtime"
@@ -112,14 +113,23 @@ func main() {
 		Mac:         application.MacOptions{ApplicationShouldTerminateAfterLastWindowClosed: true},
 	})
 	var mainWindow *application.WebviewWindow
-	saveFile := func(defaultName string) (string, error) {
-		d := app.Dialog.SaveFile().SetFilename(defaultName).AddFilter("CSV file", "*.csv").CanCreateDirectories(true)
+	saveFile := func(defaultName, filterLabel, pattern string) (string, error) {
+		d := app.Dialog.SaveFile().SetFilename(defaultName).AddFilter(filterLabel, pattern).CanCreateDirectories(true)
 		if mainWindow != nil {
 			d = d.AttachToWindow(mainWindow)
 		}
 		return d.PromptForSingleSelection()
 	}
-	svc := newAppService(fetcher, respCache, store, lib, opener.New(app.Browser.OpenURL), builder, sd, saveFile)
+	printWindow := func() error {
+		if mainWindow == nil {
+			return errors.New("window not ready")
+		}
+		return mainWindow.Print()
+	}
+	svc, err := newAppService(fetcher, respCache, store, lib, opener.New(app.Browser.OpenURL), builder, sd, saveFile, printWindow)
+	if err != nil {
+		log.Fatal(err)
+	}
 	app.RegisterService(application.NewService(svc))
 
 	opts := windowOptions(store.Get().Window)
