@@ -1,0 +1,50 @@
+# Shared setup for CI and release jobs (a local composite action; it only calls official actions/*).
+# Installs Go, Node, the OS libraries Wails needs, the Wails CLI, frontend deps, then generates the
+# TypeScript bindings and builds the frontend into ui/dist (which the Go binary embeds).
+name: Setup PathogenExplorer toolchain
+description: Go, Node, Wails CLI, Linux system libraries, frontend build
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Go
+      uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      with:
+        go-version: "1.27.4"
+        cache-dependency-path: go.sum
+
+    - name: Set up Node
+      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      with:
+        node-version: "22"
+        cache: npm
+        cache-dependency-path: frontend/package-lock.json
+
+    # Wails v3.1 on Linux uses GTK4 + WebKitGTK 6.0 (pkg-config: gtk4, webkitgtk-6.0).
+    # Package names verified against wails v3.1.0 internal/doctor/packagemanager/apt.go.
+    - name: Install Linux system libraries
+      if: runner.os == 'Linux'
+      shell: bash
+      run: |
+        sudo apt-get update -q
+        sudo apt-get install -y -q --no-install-recommends \
+          build-essential pkg-config libgtk-4-dev libwebkitgtk-6.0-dev
+
+    - name: Install Wails CLI
+      shell: bash
+      run: go install github.com/wailsapp/wails/v3/cmd/wails3@v3.1.0
+
+    - name: Wails doctor
+      shell: bash
+      run: wails3 doctor
+
+    - name: Install frontend dependencies
+      shell: bash
+      working-directory: frontend
+      run: npm ci
+
+    - name: Generate bindings and build frontend
+      shell: bash
+      run: |
+        wails3 generate bindings -clean=true -ts -i
+        cd frontend && npm run build

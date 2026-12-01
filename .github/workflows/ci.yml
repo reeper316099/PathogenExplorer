@@ -1,0 +1,105 @@
+# CI: lint, typecheck, tests and a build on every PR and push to main.
+# Uses recorded fixtures only — no job here touches the live APIs.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Same deployment target the Wails macOS build uses (silences linker version warnings).
+  MACOSX_DEPLOYMENT_TARGET: "12.0"
+
+jobs:
+  lint:
+    name: Lint and typecheck
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - name: Install golangci-lint and govulncheck
+        run: |
+          go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0
+          go install golang.org/x/vuln/cmd/govulncheck@v1.10.0
+      - name: go vet
+        run: go vet ./...
+      - name: gofmt
+        run: test -z "$(gofmt -l $(git ls-files '*.go'))"
+      - name: golangci-lint
+        run: golangci-lint run ./...
+      - name: govulncheck
+        run: govulncheck ./...
+      - name: TypeScript (strict)
+        working-directory: frontend
+        run: npm run typecheck
+      - name: ESLint and Prettier
+        working-directory: frontend
+        run: npm run lint && npm run format:check
+
+  test:
+    name: Test (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - name: Go tests (race detector, fixtures only)
+        shell: bash
+        run: go test -race -count=1 -cover ./...
+      - name: Frontend unit tests (Vitest)
+        working-directory: frontend
+        run: npm test
+
+  e2e:
+    name: UI flows (Playwright)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - name: Install Chromium for Playwright
+        working-directory: frontend
+        run: npx playwright install --with-deps chromium
+      - name: Playwright flows (test double, no network)
+        working-directory: frontend
+        run: npm run e2e
+
+  build:
+    name: Build (${{ matrix.os }})
+    needs: [lint, test]
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - name: Production build
+        shell: bash
+        run: wails3 build
+      - name: List build output
+        shell: bash
+        run: ls -la bin

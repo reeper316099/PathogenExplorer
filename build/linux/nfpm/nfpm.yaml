@@ -9,10 +9,9 @@ platform: "linux"
 version: "0.1.0"
 section: "default"
 priority: "extra"
-maintainer: ${GIT_COMMITTER_NAME} <${GIT_COMMITTER_EMAIL}>
+maintainer: "PathogenExplorer contributors"
 description: "Educational desktop reference for infectious organisms, with the source of every fact shown"
 vendor: "PathogenExplorer contributors"
-homepage: "https://wails.io"
 license: "MIT"
 release: "1"
 
