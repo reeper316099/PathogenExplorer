@@ -16,7 +16,7 @@ concurrency:
 
 env:
   # Same deployment target the Wails macOS build uses (silences linker version warnings).
-  MACOSX_DEPLOYMENT_TARGET: "12.0"
+  MACOSX_DEPLOYMENT_TARGET: "13.0"
 
 jobs:
   lint:

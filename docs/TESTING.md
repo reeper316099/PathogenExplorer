@@ -19,7 +19,7 @@ recorded once (the "fixtures"). Live checks are separate, manual, and say so.
 | Fact spot-check vs independent sources (E-utilities, genome FASTA, Wikidata API) | `go run ./tools/spotcheck` | **live** |
 | Export UI test data from fixtures | `go run ./tools/uidata` | no |
 
-On macOS, the Taskfile sets `MACOSX_DEPLOYMENT_TARGET=12.0` for plain `go` commands so the linker
+On macOS, the Taskfile sets `MACOSX_DEPLOYMENT_TARGET=13.0` for plain `go` commands so the linker
 matches the Wails build.
 
 ## Continuous integration (GitHub Actions)

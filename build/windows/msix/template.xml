@@ -17,7 +17,7 @@
         PackageDisplayName="PathogenExplorer"
         PublisherName="CN=PathogenExplorer contributors"
         PublisherDisplayName="PathogenExplorer contributors"
-        Version="0.1.0.0"
+        Version="0.1.1.0"
         PackageDescription="A pathogenexplorer application">
         <Capabilities>
             <Capability Name="runFullTrust" />

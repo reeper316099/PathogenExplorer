@@ -78,8 +78,8 @@ tasks:
   lint:
     desc: golangci-lint, gofmt check, ESLint and Prettier check
     env: &macenv
-      CGO_LDFLAGS: '{{if eq OS "darwin"}}-mmacosx-version-min=12.0{{end}}'
-      MACOSX_DEPLOYMENT_TARGET: '{{if eq OS "darwin"}}12.0{{end}}'
+      CGO_LDFLAGS: '{{if eq OS "darwin"}}-mmacosx-version-min=13.0{{end}}'
+      MACOSX_DEPLOYMENT_TARGET: '{{if eq OS "darwin"}}13.0{{end}}'
     cmds:
       - golangci-lint run ./...
       - test -z "$(gofmt -l $(git ls-files -co --exclude-standard '*.go'))"

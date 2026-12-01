@@ -26,13 +26,13 @@ Get the latest version from **[Releases](https://github.com/reeper316099/Pathoge
 
 | System | File |
 |---|---|
-| macOS 12+ (Apple Silicon and Intel) | `PathogenExplorer-vX.Y.Z-macos-universal.zip` |
+| macOS 13 Ventura+ (Apple Silicon and Intel) | `PathogenExplorer-vX.Y.Z-macos-universal.dmg` (a `.zip` is also available) |
 | Windows 10/11 | `…-windows-amd64-setup.exe` (no admin needed) or `…-portable.exe` |
 | Linux | `…-linux-x86_64.AppImage`, `…-linux-amd64.deb` (Ubuntu 24.04+ / Debian 13+), `…-linux-x86_64.rpm` |
 
 **The apps are unsigned**, so macOS and Windows will warn you the first time:
-- **macOS:** open the app once and click **Done**. Then go to **System Settings → Privacy &
-  Security → Open Anyway**.
+- **macOS:** open the `.dmg` and drag the app to Applications. Open the app once and click
+  **Done**. Then go to **System Settings → Privacy & Security → Open Anyway**.
 - **Windows:** on "Windows protected your PC", click **More info → Run anyway**.
 
 Full steps, checksums and Linux notes: [docs/INSTALL.md](docs/INSTALL.md).
@@ -132,7 +132,7 @@ More detail:
 | First profile load, empty cache (live) | 3.2–5.6 s (set by polite rate limits) |
 | Same profile from cache | 20–91 ms |
 | Idle memory (macOS, app process) | 97 MB |
-| App size | macOS universal 11 MB zipped; Windows installer 7 MB; Linux .deb 5.3 MB |
+| App size | macOS universal 11 MB (.dmg or .zip); Windows installer 7 MB; Linux .deb 5.3 MB |
 
 Measured on 2026-11-30 on macOS 27, Apple M2. Details: [docs/PHASE7-REPORT.md](docs/PHASE7-REPORT.md)
 and [docs/verification](docs/verification).

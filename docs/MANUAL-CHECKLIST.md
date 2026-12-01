@@ -8,7 +8,7 @@ screenshot and the app version from the About page.
 
 - [ ] Download your OS's file and `SHA256SUMS`, then check the hash (see [INSTALL.md](INSTALL.md))
 - [ ] The unsigned-app warning matches what INSTALL.md describes, and the steps there get you in
-- [ ] The app opens to the search screen. The About page shows the release version (e.g. 0.1.0)
+- [ ] The app opens to the search screen. The About page shows the release version (e.g. 0.1.1, not "-dev")
 - [ ] The light/dark toggle works and the choice is still there after a restart
 
 ## 2. The whole test set (about 25 min)

@@ -5,7 +5,8 @@ Download the file for your system from the GitHub **Releases** page. Each releas
 
 | System | File | Notes |
 |---|---|---|
-| macOS 12+ (Apple Silicon and Intel) | `PathogenExplorer-vX.Y.Z-macos-universal.zip` | Unzip, then drag `pathogenexplorer.app` to Applications |
+| macOS 13 Ventura+ (Apple Silicon and Intel) | `PathogenExplorer-vX.Y.Z-macos-universal.dmg` | Open it and drag `pathogenexplorer.app` onto the Applications shortcut, then eject the disk image |
+| macOS (alternative) | `…-macos-universal.zip` | Same app, zipped. Unzip it and move the app to Applications |
 | Windows 10/11 (64-bit) | `…-windows-amd64-setup.exe` | Installs for your user only, so no admin prompt. Adds Start menu entries and an uninstaller |
 | Windows (no install) | `…-windows-amd64-portable.exe` | Run it directly |
 | Ubuntu 24.04+, Debian 13+ | `…-linux-amd64.deb` | `sudo apt install ./PathogenExplorer-…-linux-amd64.deb` |
@@ -31,7 +32,8 @@ README).
 The app is only *ad-hoc* signed (no Apple Developer ID, no notarization), so Gatekeeper blocks the
 first open.
 
-1. Double-click the app. When the warning appears, click **Done** (not "Move to Trash").
+1. After copying the app to Applications, double-click it there. When the warning appears, click
+   **Done** (not "Move to Trash").
 2. Open **System Settings → Privacy & Security** and scroll down to Security. You'll see
    "pathogenexplorer was blocked…". Click **Open Anyway** and confirm with your password or Touch ID.
 3. After that, it opens normally.

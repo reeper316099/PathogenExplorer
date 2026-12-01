@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  MACOSX_DEPLOYMENT_TARGET: "12.0"
+  MACOSX_DEPLOYMENT_TARGET: "13.0"
 
 jobs:
   build:
@@ -42,8 +42,9 @@ jobs:
           want="${TAG#v}"
           cfg=$(sed -nE 's/^  version: "([^"]+)".*/\1/p' build/config.yml)
           pkg=$(sed -nE 's/^  "version": "([^"]+)".*/\1/p' frontend/package.json)
-          echo "tag=$want config.yml=$cfg package.json=$pkg"
-          test "$want" = "$cfg" && test "$want" = "$pkg"
+          app=$(sed -nE 's/^[[:space:]]*Version = "([^"]+)"/\1/p' internal/version/version.go)
+          echo "tag=$want config.yml=$cfg package.json=$pkg version.go=$app"
+          test "$want" = "$cfg" && test "$want" = "$pkg" && test "$want" = "$app"
 
       - uses: ./.github/actions/setup
 
@@ -51,14 +52,33 @@ jobs:
         shell: bash
         run: go test -race -count=1 ./...
 
-      - name: Package macOS (universal .app, zipped)
+      - name: Package macOS (universal .app as .dmg and .zip)
         if: runner.os == 'macOS'
         env:
           TAG: ${{ github.ref_type == 'tag' && github.ref_name || 'dev' }}
         run: |
           wails3 task darwin:package:universal
+          # The DMG step packages whatever .app is in bin/, here the universal one.
+          wails3 task darwin:create:dmg
           mkdir -p dist
+          cp bin/pathogenexplorer.dmg "dist/PathogenExplorer-${TAG}-macos-universal.dmg"
           ditto -c -k --keepParent bin/pathogenexplorer.app "dist/PathogenExplorer-${TAG}-macos-universal.zip"
+
+      - name: Verify macOS DMG (image integrity, universal binary, signature, minimum macOS)
+        if: runner.os == 'macOS'
+        run: |
+          dmg=$(ls dist/*.dmg)
+          hdiutil verify "$dmg"
+          mnt=$(mktemp -d)
+          hdiutil attach "$dmg" -nobrowse -readonly -mountpoint "$mnt"
+          app="$mnt/pathogenexplorer.app"
+          ls -la "$mnt"
+          test -L "$mnt/Applications"
+          lipo "$app/Contents/MacOS/pathogenexplorer" -verify_arch x86_64 arm64
+          codesign --verify --deep --strict "$app"
+          /usr/libexec/PlistBuddy -c "Print :LSMinimumSystemVersion" "$app/Contents/Info.plist"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$app/Contents/Info.plist"
+          hdiutil detach "$mnt"
 
       - name: Package Windows (per-user NSIS installer + portable exe)
         if: runner.os == 'Windows'

@@ -2,6 +2,25 @@
 
 All notable changes to PathogenExplorer. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.1]
+
+### What's new
+
+- **macOS download is now a disk image (.dmg).** Open it and drag PathogenExplorer onto
+  Applications. It's the same universal app (Apple Silicon + Intel). The `.zip` is still available.
+- **PathogenExplorer has its own icon**, a magnifying glass over a rod-shaped bacterium in the
+  app's colours, on every platform. 0.1.0 still used the Wails framework's placeholder icon. The DMG
+  window has its own background with install and first-launch instructions.
+
+### Fixes
+
+- **The About page, exports and the User-Agent now show the real version.** In 0.1.0 they said
+  "0.1.0-dev". A test now keeps the app's version in step with the installer metadata.
+- **Correct minimum macOS: 13 Ventura.** 0.1.0 claimed macOS 12, but the Go toolchain it's built
+  with requires 13. The app's Info.plist now declares 13.0, so macOS 12 refuses it with its
+  standard "requires a newer version of macOS" notice instead of trying to start it. (Untested: no
+  macOS 12 machine was available.)
+
 ## [0.1.0] — first release
 
 PathogenExplorer is a desktop reference for infectious organisms (bacteria, viruses, fungi, protozoa

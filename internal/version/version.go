@@ -2,11 +2,12 @@
 // HTTP User-Agent. The User-Agent deliberately contains only the project name and version.
 package version
 
-// Name and Version identify the build. Version is overridden at release time with
-// -ldflags "-X github.com/reeper316099/pathogenexplorer/internal/version.Version=v0.1.0".
+// Name and Version identify the build. Version must equal info.version in build/config.yml
+// (which feeds the installers' metadata); TestVersionMatchesBuildConfig enforces this, and the
+// release workflow checks both against the pushed tag.
 var (
 	Name    = "PathogenExplorer"
-	Version = "0.1.0-dev"
+	Version = "0.1.1"
 )
 
 // UserAgent is sent on every API request: project name and version only, never personal data.

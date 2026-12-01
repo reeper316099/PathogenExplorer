@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <g fill="none" stroke="#ffffff" stroke-linecap="round">
+    <!-- lens ring and handle -->
+    <circle cx="452" cy="452" r="262" stroke-width="64"/>
+    <path d="M650 650 L812 812" stroke-width="104"/>
+    <!-- flagella -->
+    <g stroke-width="20">
+      <path d="M340 520 C 300 545, 300 585, 262 600"/>
+      <path d="M320 492 C 276 500, 262 540, 222 540"/>
+      <path d="M352 548 C 330 590, 346 622, 318 652"/>
+    </g>
+  </g>
+  <!-- rod-shaped bacterium (capsule) with two inclusions cut out -->
+  <g transform="rotate(-35 470 440)">
+    <path fill="#ffffff" fill-rule="evenodd" d="
+      M 375 380 h 190 a 60 60 0 0 1 0 120 h -190 a 60 60 0 0 1 0 -120 z
+      M 430 440 m -22 0 a 22 22 0 1 0 44 0 a 22 22 0 1 0 -44 0 z
+      M 520 430 m -16 0 a 16 16 0 1 0 32 0 a 16 16 0 1 0 -32 0 z"/>
+  </g>
+</svg>

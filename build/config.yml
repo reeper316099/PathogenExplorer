@@ -11,7 +11,7 @@ info:
   description: "Educational desktop reference for infectious organisms, with the source of every fact shown" # The application description
   copyright: "(c) 2026 PathogenExplorer contributors. Code MIT; data belongs to its providers." # Copyright text
   comments: "Educational reference only. Not medical advice." # Comments
-  version: "0.1.0" # The application version
+  version: "0.1.1" # The application version
   # cfBundleIconName: "appicon" # The macOS icon name in Assets.car icon bundles (optional)
   #                               # Should match the name of your .icon file without the extension
   #                               # If not set and Assets.car exists, defaults to "appicon"
