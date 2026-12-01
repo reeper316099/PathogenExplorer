@@ -47,8 +47,8 @@ For each organism: search it, open the profile, and check:
 
 ## 3. Features (about 10 min)
 
-- [ ] **Compare**: pick E. coli, S. aureus and M. tuberculosis. The table fills in, and exported CSV
-      opens in a spreadsheet
+- [ ] **Compare**: pick E. coli and SARS-CoV-2. The table fills in (fields that don't apply to one
+      group say so), and the exported CSV opens in a spreadsheet
 - [ ] **Browse**: filter by group, then open an organism from the list
 - [ ] **Lineage tree**: expand and collapse with the mouse and with arrow keys / Home / End
 - [ ] **Export JSON** of a profile; the save dialog appears and the file opens

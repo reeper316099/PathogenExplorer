@@ -66,6 +66,17 @@ Tests: `internal/merge/merge_test.go` (hand-built inputs) and `internal/profile/
 - No match means genome size is "not available".
 - **GC%** is derived as `gc_count ÷ atgc_count` (labeled "derived"), because NCBI's `gc_percent` is
   rounded to the nearest 0.5. Both are shown. A missing value stays empty, never 0.
+- **Organelles**: NCBI Datasets' total length leaves out organelle sequences (mitochondrion,
+  apicoplast). The app records `number_of_organelles` and says "excludes N organelle sequence(s)",
+  so the number isn't mistaken for the full DNA content. Verified on *T. gondii*: Datasets' total
+  differs from E-utilities' total by exactly the 34,996 bp apicoplast.
+
+### Wikidata labels
+
+An item without an English label is never shown as a bare Q-number. The app uses its taxon name
+(P225, a language-independent scientific name) when it has one. Otherwise it shows "Wikidata item
+Q… (no English label)". Found in the Phase 7 spot-check: *Homo sapiens* (Q15978631) had no English
+label.
 
 ## 3. Coverage meter (`internal/model/coverage.go`, `merge.Coverage`)
 

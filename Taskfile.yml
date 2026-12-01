@@ -105,7 +105,7 @@ tasks:
       - go run ./tools/recordfixtures
 
   smoke:
-    desc: LIVE smoke test, one request per allowlisted host
+    desc: LIVE smoke test — every host, then every test organism cold and warm, per-source PASS/FAIL
     env: *macenv
     cmds:
       - go run ./tools/livesmoke
