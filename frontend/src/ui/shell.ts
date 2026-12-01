@@ -5,6 +5,7 @@ import type { Backend } from "../api/backend";
 import type { MenuCommand } from "../api/schemas";
 import { navigate, parseRoute, type Route } from "../router";
 import { aboutView } from "./aboutView";
+import { CompareView } from "./compareView";
 import { el } from "./dom";
 import { ProfileView } from "./profileView";
 import { Rail } from "./rail";
@@ -29,6 +30,7 @@ export class Shell {
   private readonly rail: Rail;
   private readonly searchView: SearchView;
   private readonly profileView: ProfileView;
+  private readonly compareView: CompareView;
   private resolved: Resolved = "light";
   private lastCommand: { cmd: MenuCommand; at: number } | undefined;
   private debounce: number | undefined;
@@ -50,6 +52,9 @@ export class Shell {
       flash: (m) => {
         this.status.flash(m, 4000);
       },
+    });
+    this.compareView = new CompareView(backend, (m) => {
+      this.status.flash(m, 6000);
     });
     this.search = el("input", {
       type: "search",
@@ -93,6 +98,14 @@ export class Shell {
       "◐",
     );
     themeButton.addEventListener("click", () => void this.run("toggle-theme"));
+    const compareButton = el(
+      "button",
+      { type: "button", class: "icon-button wide", "aria-label": "Compare two organisms" },
+      "Compare",
+    );
+    compareButton.addEventListener("click", () => {
+      navigate({ name: "compare", a: null, b: null });
+    });
     const aboutButton = el(
       "button",
       { type: "button", class: "icon-button", "aria-label": "About, sources and limitations" },
@@ -173,6 +186,12 @@ export class Shell {
         this.searchView.cancel();
         this.profileView.show(r.id, r.tab, this.rail.favorites);
         this.workspace.replaceChildren(this.profileView.root);
+        return;
+      case "compare":
+        this.searchView.cancel();
+        this.profileView.cancel();
+        this.compareView.show(r.a, r.b, this.rail.known);
+        this.workspace.replaceChildren(this.compareView.root);
         return;
       case "about":
         this.workspace.replaceChildren(aboutView(this.backend));

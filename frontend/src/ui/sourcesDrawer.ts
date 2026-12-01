@@ -1,7 +1,7 @@
 // Sources drawer: every source behind the profile with kind, licence, fetch date and cache state,
 // plus any conflicts between sources. Opens as a modal side panel; Esc or Close returns focus.
 import type { Backend } from "../api/backend";
-import type { Profile } from "../api/schemas";
+import type { Profile, Provenance } from "../api/schemas";
 import { el } from "./dom";
 import { formatDate, relativeAge } from "./format";
 import { kindBadge, linkButton, provLine } from "./widgets";
@@ -26,35 +26,47 @@ export class SourcesDrawer {
     close.addEventListener("click", () => {
       this.root.close();
     });
-    const rows = p.sources.map((s) =>
-      el(
+    const rows = groupBySource(p.sources).map((g) => {
+      const first = g.records[0];
+      if (!first) return el("li");
+      const records = g.records.map((s) =>
+        el("li", {}, linkButton(this.backend, s.recordId || s.source, s.url)),
+      );
+      const recordList =
+        records.length <= 3
+          ? el("ul", { class: "record-list" }, ...records)
+          : el(
+              "details",
+              {},
+              el("summary", {}, `${String(records.length)} records`),
+              el("ul", { class: "record-list" }, ...records),
+            );
+      const fetched = g.records.map((s) => s.fetchedAt).sort();
+      const newest = fetched[fetched.length - 1] ?? first.fetchedAt;
+      const stale = g.records.some((s) => s.stale);
+      const cached = g.records.some((s) => s.fromCache);
+      const notes = [...new Set(g.records.map((s) => s.note).filter((n): n is string => !!n))];
+      return el(
         "li",
         { class: "source" },
-        el(
-          "div",
-          { class: "source-head" },
-          linkButton(this.backend, s.source, s.url),
-          " ",
-          kindBadge(s.kind),
-        ),
+        el("div", { class: "source-head" }, el("strong", {}, g.source), " ", kindBadge(first.kind)),
         el(
           "dl",
           { class: "facts" },
-          el("dt", {}, "Record"),
-          el("dd", {}, el("code", {}, s.recordId || "—")),
+          el("dt", {}, "Records"),
+          el("dd", {}, recordList),
           el("dt", {}, "Fetched"),
           el(
             "dd",
             {},
-            `${formatDate(s.fetchedAt)} (${relativeAge(s.fetchedAt)})${s.stale ? " — stale, shown offline" : s.fromCache ? " — from cache" : ""}`,
+            `${formatDate(newest)} (${relativeAge(newest)})${stale ? " — some stale, shown offline" : cached ? " — from cache" : ""}`,
           ),
           el("dt", {}, "Licence"),
-          el("dd", {}, s.license),
-          s.note ? el("dt", {}, "Note") : null,
-          s.note ? el("dd", {}, s.note) : null,
+          el("dd", {}, first.license),
+          ...notes.flatMap((n) => [el("dt", {}, "Note"), el("dd", {}, n)]),
         ),
-      ),
-    );
+      );
+    });
     const conflicts =
       p.conflicts.length === 0
         ? null
@@ -91,4 +103,19 @@ export class SourcesDrawer {
     else this.root.setAttribute("open", "");
     close.focus();
   }
+}
+
+/** groupBySource collapses many records from one source (e.g. dozens of Wikidata items) into one entry. */
+export function groupBySource(sources: Provenance[]): { source: string; records: Provenance[] }[] {
+  const order: string[] = [];
+  const map = new Map<string, Provenance[]>();
+  for (const s of sources) {
+    const list = map.get(s.source);
+    if (list) list.push(s);
+    else {
+      map.set(s.source, [s]);
+      order.push(s.source);
+    }
+  }
+  return order.map((source) => ({ source, records: map.get(source) ?? [] }));
 }

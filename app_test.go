@@ -3,6 +3,7 @@ package main
 import (
 	"context"
 	"errors"
+	"os"
 	"path/filepath"
 	"reflect"
 	"sort"
@@ -69,7 +70,8 @@ func newTestService(t *testing.T) (*AppService, *replayDoer) {
 	b := profile.NewBuilder(f, diag.New(""), sd)
 	var opened []string
 	o := opener.New(func(u string) error { opened = append(opened, u); return nil })
-	return newAppService(f, c, st, lib, o, b, sd), doer
+	save := func(name string) (string, error) { return filepath.Join(dir, name), nil }
+	return newAppService(f, c, st, lib, o, b, sd, save), doer
 }
 
 // apiKind extracts the APIError kind.
@@ -82,8 +84,8 @@ func apiKind(err error) string {
 }
 
 func TestBoundMethodsAreExactlyTheDocumentedOnes(t *testing.T) {
-	want := []string{"AppInfo", "ClearCache", "GetLibrary", "GetProfile", "GetSettings", "NetStatus",
-		"OpenExternal", "Search", "SetOfflineMode", "SetTheme", "ToggleFavorite"}
+	want := []string{"AppInfo", "ClearCache", "Compare", "ExportComparisonCSV", "GetLibrary", "GetProfile", "GetSettings",
+		"NetStatus", "OpenExternal", "Search", "SetOfflineMode", "SetTheme", "ToggleFavorite"}
 	typ := reflect.TypeFor[*AppService]()
 	var got []string
 	for i := range typ.NumMethod() {
@@ -173,5 +175,36 @@ func TestPreviouslyViewedProfileWorksOffline(t *testing.T) {
 	}
 	if !svc.NetStatus().ForcedOffline {
 		t.Fatal("status should report forced offline")
+	}
+}
+
+func TestCompareAndExportCSV(t *testing.T) {
+	svc, _ := newTestService(t)
+	ctx := context.Background()
+	c, err := svc.Compare(ctx, 562, 2697049)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if c.A.Name != "Escherichia coli" || len(c.Rows) == 0 || len(c.Warnings) < 2 {
+		t.Fatalf("comparison: %+v", c)
+	}
+	path, err := svc.ExportComparisonCSV(ctx, 562, 1280)
+	if err != nil || !strings.HasSuffix(path, ".csv") {
+		t.Fatalf("export: %q %v", path, err)
+	}
+	data, err := os.ReadFile(path)
+	if err != nil || !strings.HasPrefix(string(data), "PathogenExplorer ") {
+		t.Fatalf("csv content: %v %.80s", err, data)
+	}
+	if _, err := svc.Compare(ctx, 0, 562); apiKind(err) != "invalid_argument" {
+		t.Fatalf("bad ID: %v", err)
+	}
+	svc.saveFile = func(string) (string, error) { return "", nil }
+	if p, err := svc.ExportComparisonCSV(ctx, 562, 1280); p != "" || err != nil {
+		t.Fatalf("canceled dialog must write nothing: %q %v", p, err)
+	}
+	svc.saveFile = func(string) (string, error) { return filepath.Join(t.TempDir(), "noext"), nil }
+	if p, err := svc.ExportComparisonCSV(ctx, 562, 1280); err != nil || filepath.Ext(p) != ".csv" {
+		t.Fatalf("missing extension must become .csv: %q %v", p, err)
 	}
 }

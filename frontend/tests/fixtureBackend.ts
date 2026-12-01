@@ -4,7 +4,9 @@
 // offline mode, rate limiting and a failing genome section. Never part of the production build.
 import { fail, ok, type Backend, type Cancellable, type Result } from "../src/api/backend";
 import {
+  ComparisonSchema,
   ProfileSchema,
+  type Comparison,
   SearchResultSchema,
   type Library,
   type LibraryItem,
@@ -16,6 +18,7 @@ import {
   type Theme,
 } from "../src/api/schemas";
 import profilesJSON from "./data/profiles.json";
+import comparisonsJSON from "./data/comparisons.json";
 import searchesJSON from "./data/searches.json";
 
 /** Scenario switches behavior for UI tests. */
@@ -38,12 +41,22 @@ export function loadSearches(): Map<string, SearchResult> {
   return out;
 }
 
+/** loadComparisons validates every exported comparison (keys are "a-b"). */
+export function loadComparisons(): Map<string, Comparison> {
+  const out = new Map<string, Comparison>();
+  for (const [k, raw] of Object.entries(comparisonsJSON as Record<string, unknown>))
+    out.set(k, ComparisonSchema.parse(raw));
+  return out;
+}
+
 /** FixtureBackend implements Backend over the exported data. */
 export class FixtureBackend implements Backend {
   theme: Theme = "light";
   opened: string[] = [];
   private readonly profiles = loadProfiles();
   private readonly searches = loadSearches();
+  private readonly comparisons = loadComparisons();
+  exported: string[] = [];
   private readonly viewed = new Set<number>();
   private recents: LibraryItem[] = [];
   private favs: LibraryItem[] = [];
@@ -163,6 +176,19 @@ export class FixtureBackend implements Backend {
       viewedAt: new Date().toISOString(),
     };
     this.recents = [item, ...this.recents.filter((r) => r.taxonId !== p.taxonId)].slice(0, 20);
+  }
+
+  compare(a: number, b: number): Cancellable<Comparison> {
+    return this.delayed(() => {
+      const c = this.comparisons.get(`${String(a)}-${String(b)}`);
+      return c ? ok(c) : fail("not_found", "This pair is not in the test data.");
+    });
+  }
+
+  exportComparisonCSV(a: number, b: number): Promise<Result<string>> {
+    const path = `/tmp/comparison-${String(a)}-${String(b)}.csv`;
+    this.exported.push(path);
+    return Promise.resolve(ok(path));
   }
 
   getLibrary(): Promise<Result<Library>> {

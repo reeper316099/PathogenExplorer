@@ -13,6 +13,7 @@ import (
 	"os"
 	"path/filepath"
 
+	"github.com/reeper316099/pathogenexplorer/internal/compare"
 	"github.com/reeper316099/pathogenexplorer/internal/diag"
 	"github.com/reeper316099/pathogenexplorer/internal/model"
 	"github.com/reeper316099/pathogenexplorer/internal/profile"
@@ -71,6 +72,17 @@ func main() {
 			log.Fatal(err)
 		}
 	}
+	// Comparisons for the compare view's test double: same group, cross group, different ranks.
+	comparisons := map[string]compare.Comparison{}
+	for _, pair := range [][2]string{{"562", "1280"}, {"562", "2697049"}, {"5476", "746128"}, {"5833", "6252"}, {"2697049", "142786"}} {
+		a, okA := profiles[pair[0]]
+		b, okB := profiles[pair[1]]
+		if !okA || !okB {
+			log.Fatalf("missing profile for pair %v", pair)
+		}
+		comparisons[pair[0]+"-"+pair[1]] = compare.Compare(a, b)
+	}
+	write("comparisons.json", comparisons)
 	write("profiles.json", profiles)
 	write("searches.json", searches)
 	fmt.Printf("wrote %d profiles and %d searches to %s (built from recorded fixtures)\n", len(profiles), len(searches), out)

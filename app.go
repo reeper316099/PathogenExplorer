@@ -4,10 +4,15 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"os"
+	"path/filepath"
 	"runtime"
 	"sort"
+	"strings"
+	"time"
 
 	"github.com/reeper316099/pathogenexplorer/internal/cache"
+	"github.com/reeper316099/pathogenexplorer/internal/compare"
 	"github.com/reeper316099/pathogenexplorer/internal/fetch"
 	"github.com/reeper316099/pathogenexplorer/internal/library"
 	"github.com/reeper316099/pathogenexplorer/internal/model"
@@ -31,8 +36,10 @@ import (
 //   - NetStatus / SetOfflineMode / ClearCache: status bar, offline mode, Help > Clear cache.
 //   - OpenExternal: open an allowlisted https link in the system browser.
 //   - GetSettings / SetTheme: remember the theme.
+//   - Compare: field-by-field comparison of two organisms (compare view).
+//   - ExportComparisonCSV: save that comparison as CSV through the native save dialog.
 //
-// Planned for later milestones (not bound yet): Compare, Browse, GetTree, Export, SaveFile.
+// Planned for Milestone C (not bound yet): Browse, GetTree, profile exports.
 type AppService struct {
 	fetcher  *fetch.Fetcher
 	cache    *cache.Cache
@@ -43,7 +50,12 @@ type AppService struct {
 	resolver *resolve.Resolver
 	seed     *seed.Seed
 	apiHosts []string
+	// saveFile asks the user where to save (native dialog); returns "" if they cancel.
+	saveFile func(defaultName string) (string, error)
 }
+
+// maxExportBytes caps any file the app writes.
+const maxExportBytes = 5 << 20
 
 // AppInfo is shown on the About page.
 type AppInfo struct {
@@ -112,14 +124,14 @@ func invalid(msg string) *APIError { return &APIError{Kind: "invalid_argument", 
 
 // newAppService wires the service. The API host list comes from the netlayer allowlist so the
 // About page can never drift from what the code contacts.
-func newAppService(f *fetch.Fetcher, c *cache.Cache, s *settings.Store, lib *library.Store, o *opener.Opener, b *profile.Builder, sd *seed.Seed) *AppService {
+func newAppService(f *fetch.Fetcher, c *cache.Cache, s *settings.Store, lib *library.Store, o *opener.Opener, b *profile.Builder, sd *seed.Seed, saveFile func(string) (string, error)) *AppService {
 	hosts := make([]string, 0, len(netlayer.DefaultPolicies()))
 	for h := range netlayer.DefaultPolicies() {
 		hosts = append(hosts, h)
 	}
 	sort.Strings(hosts)
 	return &AppService{fetcher: f, cache: c, settings: s, library: lib, opener: o, builder: b,
-		resolver: resolve.New(b.Tax, sd), seed: sd, apiHosts: hosts}
+		resolver: resolve.New(b.Tax, sd), seed: sd, apiHosts: hosts, saveFile: saveFile}
 }
 
 // validGroup accepts "" (all groups) or one of the model groups.
@@ -235,4 +247,71 @@ func (a *AppService) SetTheme(theme string) error {
 	default:
 		return invalid("Unknown theme.")
 	}
+}
+
+// buildPair loads two profiles concurrently (each benefits from the cache).
+func (a *AppService) buildPair(ctx context.Context, idA, idB int64) (model.PathogenProfile, model.PathogenProfile, error) {
+	ta, errA := model.NewTaxonID(idA)
+	tb, errB := model.NewTaxonID(idB)
+	if errA != nil || errB != nil {
+		return model.PathogenProfile{}, model.PathogenProfile{}, invalid("Both sides need a valid NCBI taxon ID.")
+	}
+	type res struct {
+		p   model.PathogenProfile
+		err error
+	}
+	ch := make(chan res, 1)
+	go func() {
+		p, err := a.builder.Build(ctx, tb)
+		ch <- res{p, err}
+	}()
+	pa, err := a.builder.Build(ctx, ta)
+	rb := <-ch
+	if err != nil {
+		return model.PathogenProfile{}, model.PathogenProfile{}, apiError(err)
+	}
+	if rb.err != nil {
+		return model.PathogenProfile{}, model.PathogenProfile{}, apiError(rb.err)
+	}
+	return pa, rb.p, nil
+}
+
+// Compare lines up two organisms field by field.
+func (a *AppService) Compare(ctx context.Context, taxonA, taxonB int64) (compare.Comparison, error) {
+	pa, pb, err := a.buildPair(ctx, taxonA, taxonB)
+	if err != nil {
+		return compare.Comparison{}, err
+	}
+	return compare.Compare(pa, pb), nil
+}
+
+// ExportComparisonCSV saves the comparison as a CSV file chosen in the native save dialog.
+// It returns the saved path, or "" if the user canceled. Only .csv files are written, and the
+// size is capped.
+func (a *AppService) ExportComparisonCSV(ctx context.Context, taxonA, taxonB int64) (string, error) {
+	pa, pb, err := a.buildPair(ctx, taxonA, taxonB)
+	if err != nil {
+		return "", err
+	}
+	data, err := compare.CSV(compare.Compare(pa, pb), version.Version, time.Now())
+	if err != nil {
+		return "", apiError(err)
+	}
+	if len(data) > maxExportBytes {
+		return "", invalid("The export is unexpectedly large and was not written.")
+	}
+	path, err := a.saveFile(fmt.Sprintf("comparison-%d-%d.csv", pa.TaxonID, pb.TaxonID))
+	if err != nil {
+		return "", apiError(err)
+	}
+	if path == "" {
+		return "", nil // canceled
+	}
+	if !strings.EqualFold(filepath.Ext(path), ".csv") {
+		path += ".csv"
+	}
+	if err := os.WriteFile(path, data, 0o600); err != nil {
+		return "", &APIError{Kind: "internal", Message: "Could not write the file: " + err.Error()}
+	}
+	return path, nil
 }

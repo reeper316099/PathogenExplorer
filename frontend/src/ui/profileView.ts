@@ -7,15 +7,24 @@ import { navigate, TABS, type Tab } from "../router";
 import { coverageMeter } from "./coverageMeter";
 import { el } from "./dom";
 import { isItalicName, relativeAge } from "./format";
+import { biologyTab } from "./biologyTab";
+import { diseaseTab } from "./diseaseTab";
 import { genomeTab } from "./genomeTab";
 import { overviewTab } from "./overviewTab";
 import { SourcesDrawer } from "./sourcesDrawer";
+import { treatmentTab } from "./treatmentTab";
 import type { PanelState } from "./state";
 import { assertNever } from "./state";
 import { errorPanel, groupBadge, linkButton, rankBadge, skeleton } from "./widgets";
 
 /** Tab labels. */
-const TAB_LABEL: Record<Tab, string> = { overview: "Overview", genome: "Genome" };
+const TAB_LABEL: Record<Tab, string> = {
+  overview: "Overview",
+  genome: "Genome",
+  biology: "Biology",
+  disease: "Disease & Spread",
+  treatment: "Treatment & Prevention",
+};
 
 /** Hooks lets the shell react to profile events (status bar, recents rail). */
 export interface ProfileHooks {
@@ -179,6 +188,10 @@ export class ProfileView {
     sources.addEventListener("click", () => {
       this.drawer.open(p, sources);
     });
+    const compareBtn = el("button", { type: "button", class: "button secondary" }, "Compare with…");
+    compareBtn.addEventListener("click", () => {
+      navigate({ name: "compare", a: p.taxonId, b: null });
+    });
     const common = p.names.common.map((c) => c.value);
     return el(
       "header",
@@ -199,12 +212,29 @@ export class ProfileView {
         linkButton(this.backend, "NCBI Taxonomy", p.scientificName.prov.url),
         coverageMeter(p.coverage),
         sources,
+        compareBtn,
       ),
       fromCache
         ? el("p", { class: "muted cache-note" }, `Loaded from cache (fetched ${relativeAge(fetchedAt)}).`)
         : null,
       this.drawer.root,
     );
+  }
+
+  /** tabBody renders the active tab. */
+  private tabBody(p: Profile, retry: () => void): HTMLElement {
+    switch (this.tab) {
+      case "overview":
+        return overviewTab(this.backend, p, retry);
+      case "genome":
+        return genomeTab(this.backend, p, retry);
+      case "biology":
+        return biologyTab(this.backend, p, retry);
+      case "disease":
+        return diseaseTab(this.backend, p, retry);
+      case "treatment":
+        return treatmentTab(this.backend, p);
+    }
   }
 
   /** tabs builds the tab bar (arrow keys move between tabs) and the active panel. */
@@ -247,8 +277,7 @@ export class ProfileView {
         requestAnimationFrame(() => document.getElementById(`tab-${t}`)?.focus());
       }
     });
-    const body =
-      this.tab === "overview" ? overviewTab(this.backend, p, retry) : genomeTab(this.backend, p, retry);
+    const body = this.tabBody(p, retry);
     return el(
       "div",
       {},

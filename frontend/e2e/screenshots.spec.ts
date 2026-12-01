@@ -27,6 +27,11 @@ const shots: { name: string; hash: string; ready: string; action?: (p: Page) => 
     },
   },
   { name: "10-about", hash: "#/about", ready: ".about" },
+  { name: "11-ecoli-biology", hash: "#/taxon/562/biology", ready: ".field" },
+  { name: "12-tgondii-disease", hash: "#/taxon/5811/disease", ready: ".disease.card" },
+  { name: "13-saureus-treatment", hash: "#/taxon/1280/treatment", ready: ".treatment-banner" },
+  { name: "13b-mtb-treatment-none", hash: "#/taxon/1773/treatment", ready: ".treatment-banner" },
+  { name: "14-compare-ecoli-sarscov2", hash: "#/compare?a=562&b=2697049", ready: ".compare-table" },
 ];
 
 for (const theme of ["light", "dark"] as const) {

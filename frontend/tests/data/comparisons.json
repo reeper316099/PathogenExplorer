@@ -1,0 +1,2408 @@
+{
+ "2697049-142786": {
+  "a": {
+   "taxonId": 2697049,
+   "name": "Severe acute respiratory syndrome coronavirus 2",
+   "rank": "no rank",
+   "group": "virus"
+  },
+  "b": {
+   "taxonId": 142786,
+   "name": "Norovirus",
+   "rank": "genus",
+   "group": "virus"
+  },
+  "warnings": [
+   "Differences may reflect real biology, taxonomic rank, or gaps in the sources.",
+   "The records are at different ranks (no rank vs genus): a genus-level record covers more organisms, so its values are broader."
+  ],
+  "rows": [
+   {
+    "field": "rank",
+    "label": "NCBI rank",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "no rank"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "genus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "group",
+    "label": "Group",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "virus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "virus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "domain",
+    "label": "Domain / root",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "Viruses"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Viruses"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "family",
+    "label": "Family",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Coronaviridae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Caliciviridae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genus",
+    "label": "Genus",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Betacoronavirus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Norovirus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "commonNames",
+    "label": "Common names",
+    "tab": "overview",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "SARS-CoV-2"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "lists",
+    "label": "Curated pathogen lists (direct)",
+    "tab": "overview",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genomeSize",
+    "label": "Genome size",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "29903 bp (GCF_009858895.2)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "7654 bp (GCF_000864005.1)",
+      "7637 bp (GCF_007609015.1)",
+      "7551 bp (GCF_007608995.1)",
+      "7567 bp (GCF_003638685.1)",
+      "7525 bp (GCF_008711635.1)",
+      "7521 bp (GCF_004193815.1)",
+      "7839 bp (GCF_010478905.1)",
+      "7753 bp (GCF_001755385.1)",
+      "7745 bp (GCF_003813225.1)",
+      "7734 bp (GCF_008704025.1)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "gc",
+    "label": "GC content (derived)",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "37.97% (GCF_009858895.2)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "48.01% (GCF_000864005.1)",
+      "56.42% (GCF_007609015.1)",
+      "49.24% (GCF_007608995.1)",
+      "48.59% (GCF_003638685.1)",
+      "47.69% (GCF_008711635.1)",
+      "50.30% (GCF_004193815.1)",
+      "58.53% (GCF_010478905.1)",
+      "48.54% (GCF_001755385.1)",
+      "48.57% (GCF_003813225.1)",
+      "48.44% (GCF_008704025.1)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "molType",
+    "label": "Genome type",
+    "tab": "genome",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "ssRNA(+)"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "ssRNA(+)"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "size",
+    "label": "Physical size",
+    "tab": "biology",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "diseases",
+    "label": "Diseases caused",
+    "tab": "disease",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "2020 COVID-19 pandemic in Arizona",
+      "2020 COVID-19 pandemic in Baltimore County, Maryland",
+      "2020 COVID-19 pandemic in Caroline County, Maryland",
+      "2020 COVID-19 pandemic in Howard County, Maryland",
+      "2020 COVID-19 pandemic in North Carolina",
+      "coronavirus disease",
+      "COVID-19",
+      "COVID-19 pandemic",
+      "COVID-19 pandemic in Basque Country",
+      "COVID-19 pandemic in Galicia",
+      "COVID-19 pandemic in Georgia",
+      "COVID-19 pandemic in Guayana Esequiba",
+      "COVID-19 pandemic in Israel",
+      "COVID-19 pandemic in Norway",
+      "COVID-19 pandemic in Peru",
+      "COVID-19 pandemic in the Americas",
+      "COVID-19 pandemic in the United States",
+      "COVID-19 pandemic in Venezuela",
+      "Flurona",
+      "pediatric multisystem inflammatory syndrome",
+      "SARS-CoV-2 Infection"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "gastroenteritis"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "hosts",
+    "label": "Hosts",
+    "tab": "disease",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Caco-2",
+      "Q15978631",
+      "Canis familiaris",
+      "Felis catus",
+      "HEK293T",
+      "Huh-7",
+      "Calu-3",
+      "Vero C1008",
+      "VeroE6/TMPRSS2"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "human",
+      "mammal"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "transmission",
+    "label": "Transmission routes",
+    "tab": "disease",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "airborne transmission",
+      "droplet infection",
+      "direct transmission",
+      "contact transmission",
+      "eye infection",
+      "fomite transmission"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "tissues",
+    "label": "Body sites affected",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "regions",
+    "label": "Geographic regions",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "vaccines",
+    "label": "Vaccines (crowd-sourced)",
+    "tab": "treatment",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "COVID-19 vaccine",
+      "mRNA-1273 vaccine",
+      "AZD1222",
+      "Ad5-nCoV",
+      "INO-4800",
+      "ZyCoV-D",
+      "GX-19",
+      "BBIBP-CorV",
+      "Institute of Medical Biology COVID-19 vaccine candidate",
+      "CoronaVac",
+      "NVX-CoV2373",
+      "Anhui Zhifei Longcom Biopharmaceutical COVID-19 vaccine candidate",
+      "COVAX-19",
+      "SCB-2019",
+      "zorecimeran",
+      "Pfizer–BioNTech COVID-19 vaccine",
+      "LNP-nCoVsaRNA",
+      "Arcov",
+      "Medicago Inc. COVID-19 vaccine candidate",
+      "Gam-COVID-Vac",
+      "AG0301-COVID19",
+      "Ad26.COV2.S",
+      "Covaxin / BBV152",
+      "Finlay-FR-1",
+      "University of Queensland COVID-19 vaccine candidate",
+      "Lunar-COV19",
+      "GRAd-COV2",
+      "EpiVacCorona",
+      "AdimrSC-2f",
+      "QazCovid-in",
+      "V591",
+      "Sanofi/GSK SARS-CoV-2 subunit vaccine",
+      "UB-612",
+      "RBD SARS-CoV-2 HBsAg VLP",
+      "Q100532641",
+      "BriLife",
+      "bacTRL-Spike",
+      "hAd5-S-Fusion+N-ETSD",
+      "VXA-CoV2-1",
+      "MVC COVID-19 Vaccine",
+      "Q104005526",
+      "SOBERANA 02",
+      "COVIran Barekat",
+      "CoviVac",
+      "Versamune-CoV-2FC",
+      "BBV154",
+      "Corbevax",
+      "Abdala",
+      "VBI-2902",
+      "Walvax COVID-19 vaccine",
+      "Chinese Academy of Medical Sciences COVID-19 vaccine",
+      "AG0302-COVID‑19",
+      "DelNS1-2019-nCoV-RBD-OPT",
+      "Mambisa",
+      "V-01",
+      "Razi Cov Pars",
+      "Sputnik Light",
+      "FAKHRAVAC",
+      "ARCT-154",
+      "SKYCovione",
+      "IVX-411",
+      "ABNCoV2",
+      "202-CoV",
+      "Noora",
+      "Soberana Plus",
+      "mRNA-1283",
+      "Sinopharm CNBG COVID-19 vaccine",
+      "mRNA-1273.214 vaccine",
+      "ArVac Cecilia Grierson",
+      "mRNA-1083",
+      "Kostaive"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "treatmentSummary",
+    "label": "Treatment summary available",
+    "tab": "treatment",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   }
+  ]
+ },
+ "5476-746128": {
+  "a": {
+   "taxonId": 5476,
+   "name": "Candida albicans",
+   "rank": "species",
+   "group": "fungus"
+  },
+  "b": {
+   "taxonId": 746128,
+   "name": "Aspergillus fumigatus",
+   "rank": "species",
+   "group": "fungus"
+  },
+  "warnings": [
+   "Differences may reflect real biology, taxonomic rank, or gaps in the sources."
+  ],
+  "rows": [
+   {
+    "field": "rank",
+    "label": "NCBI rank",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "species"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "species"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "group",
+    "label": "Group",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "fungus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "fungus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "domain",
+    "label": "Domain / root",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "Eukaryota"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Eukaryota"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "family",
+    "label": "Family",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Debaryomycetaceae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Aspergillaceae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genus",
+    "label": "Genus",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Candida"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Aspergillus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "commonNames",
+    "label": "Common names",
+    "tab": "overview",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "lists",
+    "label": "Curated pathogen lists (direct)",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "WHO Fungal Priority Pathogens List, 2022"
+     ],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "CDC Antimicrobial Resistance Threats Report, 2026 update",
+      "WHO Fungal Priority Pathogens List, 2022"
+     ],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genomeSize",
+    "label": "Genome size",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "14282666 bp (GCF_000182965.3)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "29384958 bp (GCF_000002655.1)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "gc",
+    "label": "GC content (derived)",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "33.46% (GCF_000182965.3)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "49.80% (GCF_000002655.1)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "size",
+    "label": "Physical size",
+    "tab": "biology",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "diseases",
+    "label": "Diseases caused",
+    "tab": "disease",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Bronchomoniliasis",
+      "candidiasis",
+      "candidiasis in birds",
+      "median rhomboid glossitis",
+      "Q10913009"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "aspergilloma"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "hosts",
+    "label": "Hosts",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "transmission",
+    "label": "Transmission routes",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "tissues",
+    "label": "Body sites affected",
+    "tab": "disease",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "mouth"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "regions",
+    "label": "Geographic regions",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "vaccines",
+    "label": "Vaccines (crowd-sourced)",
+    "tab": "treatment",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "treatmentSummary",
+    "label": "Treatment summary available",
+    "tab": "treatment",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   }
+  ]
+ },
+ "562-1280": {
+  "a": {
+   "taxonId": 562,
+   "name": "Escherichia coli",
+   "rank": "species",
+   "group": "bacteria"
+  },
+  "b": {
+   "taxonId": 1280,
+   "name": "Staphylococcus aureus",
+   "rank": "species",
+   "group": "bacteria"
+  },
+  "warnings": [
+   "Differences may reflect real biology, taxonomic rank, or gaps in the sources."
+  ],
+  "rows": [
+   {
+    "field": "rank",
+    "label": "NCBI rank",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "species"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "species"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "group",
+    "label": "Group",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "bacteria"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "bacteria"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "domain",
+    "label": "Domain / root",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "Bacteria"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Bacteria"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "family",
+    "label": "Family",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Enterobacteriaceae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Staphylococcaceae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genus",
+    "label": "Genus",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Escherichia"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Staphylococcus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "commonNames",
+    "label": "Common names",
+    "tab": "overview",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "E. coli"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "lists",
+    "label": "Curated pathogen lists (direct)",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "CDC National Notifiable Conditions (infectious), 2026"
+     ],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "CDC Antimicrobial Resistance Threats Report, 2026 update",
+      "CDC National Notifiable Conditions (infectious), 2026",
+      "WHO Bacterial Priority Pathogens List, 2024"
+     ],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genomeSize",
+    "label": "Genome size",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "4641652 bp (GCF_000005845.2)",
+      "5594605 bp (GCF_000008865.2)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "2821361 bp (GCF_000013425.1)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "gc",
+    "label": "GC content (derived)",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "50.79% (GCF_000005845.2)",
+      "50.48% (GCF_000008865.2)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "32.87% (GCF_000013425.1)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "gramStain",
+    "label": "Gram stain",
+    "tab": "biology",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "gram-negative bacteria",
+      "Gram-negative"
+     ],
+     "sources": [
+      "BacDive (DSMZ)",
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "gram-positive bacteria",
+      "Gram-positive"
+     ],
+     "sources": [
+      "BacDive (DSMZ)",
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "cellShape",
+    "label": "Cell shape",
+    "tab": "biology",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "rod-shaped"
+     ],
+     "sources": [
+      "BacDive (DSMZ)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "coccus-shaped"
+     ],
+     "sources": [
+      "BacDive (DSMZ)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "motility",
+    "label": "Motility",
+    "tab": "biology",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "motile"
+     ],
+     "sources": [
+      "BacDive (DSMZ)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "non-motile"
+     ],
+     "sources": [
+      "BacDive (DSMZ)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "size",
+    "label": "Physical size",
+    "tab": "biology",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "diseases",
+    "label": "Diseases caused",
+    "tab": "disease",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "avian colibacillosis",
+      "colibacillosis",
+      "purulent meningitis",
+      "Q16664738"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "antibiotic-associated diarrhea",
+      "Fournier gangrene",
+      "furuncle of face",
+      "hordeolum",
+      "impetigo",
+      "Staphylococcus aureus ecthyma",
+      "toxic shock syndrome"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "hosts",
+    "label": "Hosts",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "transmission",
+    "label": "Transmission routes",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "tissues",
+    "label": "Body sites affected",
+    "tab": "disease",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "meninges"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "regions",
+    "label": "Geographic regions",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "vaccines",
+    "label": "Vaccines (crowd-sourced)",
+    "tab": "treatment",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "treatmentSummary",
+    "label": "Treatment summary available",
+    "tab": "treatment",
+    "status": "missingA",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Treatment depends on the cause of the disorder.",
+      "It is very important to get treatment right away."
+     ],
+     "sources": [
+      "MedlinePlus (U.S. National Library of Medicine)"
+     ],
+     "atOtherRank": false
+    }
+   }
+  ]
+ },
+ "562-2697049": {
+  "a": {
+   "taxonId": 562,
+   "name": "Escherichia coli",
+   "rank": "species",
+   "group": "bacteria"
+  },
+  "b": {
+   "taxonId": 2697049,
+   "name": "Severe acute respiratory syndrome coronavirus 2",
+   "rank": "no rank",
+   "group": "virus"
+  },
+  "warnings": [
+   "Differences may reflect real biology, taxonomic rank, or gaps in the sources.",
+   "The records are at different ranks (species vs no rank): a species-level record covers more organisms, so its values are broader.",
+   "Different groups (bacteria vs virus): fields that apply to only one group are marked not comparable."
+  ],
+  "rows": [
+   {
+    "field": "rank",
+    "label": "NCBI rank",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "species"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "no rank"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "group",
+    "label": "Group",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "bacteria"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "virus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "domain",
+    "label": "Domain / root",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Bacteria"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Viruses"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "family",
+    "label": "Family",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Enterobacteriaceae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Coronaviridae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genus",
+    "label": "Genus",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Escherichia"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Betacoronavirus"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "commonNames",
+    "label": "Common names",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "E. coli"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "SARS-CoV-2"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "lists",
+    "label": "Curated pathogen lists (direct)",
+    "tab": "overview",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "CDC National Notifiable Conditions (infectious), 2026"
+     ],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genomeSize",
+    "label": "Genome size",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "4641652 bp (GCF_000005845.2)",
+      "5594605 bp (GCF_000008865.2)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "29903 bp (GCF_009858895.2)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "gc",
+    "label": "GC content (derived)",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "50.79% (GCF_000005845.2)",
+      "50.48% (GCF_000008865.2)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "37.97% (GCF_009858895.2)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "molType",
+    "label": "Genome type",
+    "tab": "genome",
+    "status": "notComparable",
+    "note": "Applies only to virus",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "ssRNA(+)"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "gramStain",
+    "label": "Gram stain",
+    "tab": "biology",
+    "status": "notComparable",
+    "note": "Applies only to bacteria",
+    "a": {
+     "values": [
+      "gram-negative bacteria",
+      "Gram-negative"
+     ],
+     "sources": [
+      "BacDive (DSMZ)",
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "cellShape",
+    "label": "Cell shape",
+    "tab": "biology",
+    "status": "notComparable",
+    "note": "Applies only to bacteria",
+    "a": {
+     "values": [
+      "rod-shaped"
+     ],
+     "sources": [
+      "BacDive (DSMZ)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "motility",
+    "label": "Motility",
+    "tab": "biology",
+    "status": "notComparable",
+    "note": "Applies only to bacteria",
+    "a": {
+     "values": [
+      "motile"
+     ],
+     "sources": [
+      "BacDive (DSMZ)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "size",
+    "label": "Physical size",
+    "tab": "biology",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "diseases",
+    "label": "Diseases caused",
+    "tab": "disease",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "avian colibacillosis",
+      "colibacillosis",
+      "purulent meningitis",
+      "Q16664738"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "2020 COVID-19 pandemic in Arizona",
+      "2020 COVID-19 pandemic in Baltimore County, Maryland",
+      "2020 COVID-19 pandemic in Caroline County, Maryland",
+      "2020 COVID-19 pandemic in Howard County, Maryland",
+      "2020 COVID-19 pandemic in North Carolina",
+      "coronavirus disease",
+      "COVID-19",
+      "COVID-19 pandemic",
+      "COVID-19 pandemic in Basque Country",
+      "COVID-19 pandemic in Galicia",
+      "COVID-19 pandemic in Georgia",
+      "COVID-19 pandemic in Guayana Esequiba",
+      "COVID-19 pandemic in Israel",
+      "COVID-19 pandemic in Norway",
+      "COVID-19 pandemic in Peru",
+      "COVID-19 pandemic in the Americas",
+      "COVID-19 pandemic in the United States",
+      "COVID-19 pandemic in Venezuela",
+      "Flurona",
+      "pediatric multisystem inflammatory syndrome",
+      "SARS-CoV-2 Infection"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "hosts",
+    "label": "Hosts",
+    "tab": "disease",
+    "status": "missingA",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Caco-2",
+      "Q15978631",
+      "Canis familiaris",
+      "Felis catus",
+      "HEK293T",
+      "Huh-7",
+      "Calu-3",
+      "Vero C1008",
+      "VeroE6/TMPRSS2"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "transmission",
+    "label": "Transmission routes",
+    "tab": "disease",
+    "status": "missingA",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "airborne transmission",
+      "droplet infection",
+      "direct transmission",
+      "contact transmission",
+      "eye infection",
+      "fomite transmission"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "tissues",
+    "label": "Body sites affected",
+    "tab": "disease",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "meninges"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "regions",
+    "label": "Geographic regions",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "vaccines",
+    "label": "Vaccines (crowd-sourced)",
+    "tab": "treatment",
+    "status": "missingA",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "COVID-19 vaccine",
+      "mRNA-1273 vaccine",
+      "AZD1222",
+      "Ad5-nCoV",
+      "INO-4800",
+      "ZyCoV-D",
+      "GX-19",
+      "BBIBP-CorV",
+      "Institute of Medical Biology COVID-19 vaccine candidate",
+      "CoronaVac",
+      "NVX-CoV2373",
+      "Anhui Zhifei Longcom Biopharmaceutical COVID-19 vaccine candidate",
+      "COVAX-19",
+      "SCB-2019",
+      "zorecimeran",
+      "Pfizer–BioNTech COVID-19 vaccine",
+      "LNP-nCoVsaRNA",
+      "Arcov",
+      "Medicago Inc. COVID-19 vaccine candidate",
+      "Gam-COVID-Vac",
+      "AG0301-COVID19",
+      "Ad26.COV2.S",
+      "Covaxin / BBV152",
+      "Finlay-FR-1",
+      "University of Queensland COVID-19 vaccine candidate",
+      "Lunar-COV19",
+      "GRAd-COV2",
+      "EpiVacCorona",
+      "AdimrSC-2f",
+      "QazCovid-in",
+      "V591",
+      "Sanofi/GSK SARS-CoV-2 subunit vaccine",
+      "UB-612",
+      "RBD SARS-CoV-2 HBsAg VLP",
+      "Q100532641",
+      "BriLife",
+      "bacTRL-Spike",
+      "hAd5-S-Fusion+N-ETSD",
+      "VXA-CoV2-1",
+      "MVC COVID-19 Vaccine",
+      "Q104005526",
+      "SOBERANA 02",
+      "COVIran Barekat",
+      "CoviVac",
+      "Versamune-CoV-2FC",
+      "BBV154",
+      "Corbevax",
+      "Abdala",
+      "VBI-2902",
+      "Walvax COVID-19 vaccine",
+      "Chinese Academy of Medical Sciences COVID-19 vaccine",
+      "AG0302-COVID‑19",
+      "DelNS1-2019-nCoV-RBD-OPT",
+      "Mambisa",
+      "V-01",
+      "Razi Cov Pars",
+      "Sputnik Light",
+      "FAKHRAVAC",
+      "ARCT-154",
+      "SKYCovione",
+      "IVX-411",
+      "ABNCoV2",
+      "202-CoV",
+      "Noora",
+      "Soberana Plus",
+      "mRNA-1283",
+      "Sinopharm CNBG COVID-19 vaccine",
+      "mRNA-1273.214 vaccine",
+      "ArVac Cecilia Grierson",
+      "mRNA-1083",
+      "Kostaive"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "treatmentSummary",
+    "label": "Treatment summary available",
+    "tab": "treatment",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   }
+  ]
+ },
+ "5833-6252": {
+  "a": {
+   "taxonId": 5833,
+   "name": "Plasmodium falciparum",
+   "rank": "species",
+   "group": "protozoan"
+  },
+  "b": {
+   "taxonId": 6252,
+   "name": "Ascaris lumbricoides",
+   "rank": "species",
+   "group": "helminth"
+  },
+  "warnings": [
+   "Differences may reflect real biology, taxonomic rank, or gaps in the sources.",
+   "Different groups (protozoan vs helminth): fields that apply to only one group are marked not comparable."
+  ],
+  "rows": [
+   {
+    "field": "rank",
+    "label": "NCBI rank",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "species"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "species"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "group",
+    "label": "Group",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "protozoan"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "helminth"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "domain",
+    "label": "Domain / root",
+    "tab": "overview",
+    "status": "same",
+    "note": "",
+    "a": {
+     "values": [
+      "Eukaryota"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Eukaryota"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "family",
+    "label": "Family",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Plasmodiidae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Ascarididae"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genus",
+    "label": "Genus",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "Plasmodium"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "Ascaris"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "commonNames",
+    "label": "Common names",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "malaria parasite P. falciparum"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "common roundworm"
+     ],
+     "sources": [
+      "NCBI Taxonomy (via NCBI Datasets)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "lists",
+    "label": "Curated pathogen lists (direct)",
+    "tab": "overview",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "CDC National Notifiable Conditions (infectious), 2026"
+     ],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "WHO list of neglected tropical diseases"
+     ],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "genomeSize",
+    "label": "Genome size",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "23292622 bp (GCF_000002765.6)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "295967828 bp (GCA_015227635.1)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "gc",
+    "label": "GC content (derived)",
+    "tab": "genome",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "19.34% (GCF_000002765.6)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "37.78% (GCA_015227635.1)"
+     ],
+     "sources": [
+      "NCBI Datasets (genome assemblies)"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "size",
+    "label": "Physical size",
+    "tab": "biology",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "diseases",
+    "label": "Diseases caused",
+    "tab": "disease",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "malaria"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "ascariasis"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "hosts",
+    "label": "Hosts",
+    "tab": "disease",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "Anopheles",
+      "Q15978631"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "transmission",
+    "label": "Transmission routes",
+    "tab": "disease",
+    "status": "different",
+    "note": "",
+    "a": {
+     "values": [
+      "blood transfusion",
+      "mosquito borne transmission"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [
+      "fecal–oral route"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "tissues",
+    "label": "Body sites affected",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "regions",
+    "label": "Geographic regions",
+    "tab": "disease",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "vaccines",
+    "label": "Vaccines (crowd-sourced)",
+    "tab": "treatment",
+    "status": "missingB",
+    "note": "",
+    "a": {
+     "values": [
+      "SPf66",
+      "malaria vaccine",
+      "RTS,S",
+      "R21/Matrix-M"
+     ],
+     "sources": [
+      "Wikidata"
+     ],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   },
+   {
+    "field": "treatmentSummary",
+    "label": "Treatment summary available",
+    "tab": "treatment",
+    "status": "missingBoth",
+    "note": "",
+    "a": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    },
+    "b": {
+     "values": [],
+     "sources": [],
+     "atOtherRank": false
+    }
+   }
+  ]
+ }
+}

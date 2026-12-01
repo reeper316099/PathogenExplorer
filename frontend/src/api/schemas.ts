@@ -193,6 +193,45 @@ export const SearchResultSchema = z.object({
 });
 export type SearchResult = z.infer<typeof SearchResultSchema>;
 
+/** Field-by-field comparison (mirrors compare.Comparison). */
+export const CompareStatusSchema = z.enum([
+  "same",
+  "different",
+  "missingA",
+  "missingB",
+  "missingBoth",
+  "notComparable",
+]);
+export type CompareStatus = z.infer<typeof CompareStatusSchema>;
+const CompareSideSchema = z.object({
+  values: list(z.string()),
+  sources: list(z.string()),
+  atOtherRank: z.boolean(),
+});
+const CompareOrganismSchema = z.object({
+  taxonId: TaxonIdSchema,
+  name: z.string(),
+  rank: z.string(),
+  group: GroupSchema,
+});
+export const ComparisonSchema = z.object({
+  a: CompareOrganismSchema,
+  b: CompareOrganismSchema,
+  warnings: list(z.string()),
+  rows: list(
+    z.object({
+      field: z.string(),
+      label: z.string(),
+      tab: z.string(),
+      status: CompareStatusSchema,
+      note: z.string(),
+      a: CompareSideSchema,
+      b: CompareSideSchema,
+    }),
+  ),
+});
+export type Comparison = z.infer<typeof ComparisonSchema>;
+
 /** Recents and favorites. */
 export const LibraryItemSchema = z.object({
   taxonId: TaxonIdSchema,

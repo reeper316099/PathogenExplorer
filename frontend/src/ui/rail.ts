@@ -9,6 +9,8 @@ import { isItalicName } from "./format";
 export class Rail {
   readonly root: HTMLElement;
   favorites = new Set<number>();
+  /** Favorites first, then recents (no duplicates), for quick picks in the compare view. */
+  known: LibraryItem[] = [];
 
   /** constructor creates the empty rail. */
   constructor(private readonly backend: Backend) {
@@ -28,6 +30,7 @@ export class Rail {
   /** draw renders both lists. */
   private draw(lib: Library): void {
     this.favorites = new Set(lib.favorites.map((f) => f.taxonId));
+    this.known = [...lib.favorites, ...lib.recents.filter((r) => !this.favorites.has(r.taxonId))];
     this.root.replaceChildren(
       el("h2", {}, "Favorites"),
       lib.favorites.length

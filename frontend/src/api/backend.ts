@@ -3,6 +3,7 @@
 // implements the same interface, which is how UI flows are tested without a native window.
 import type {
   AppInfo,
+  Comparison,
   Group,
   Library,
   MenuCommand,
@@ -41,6 +42,9 @@ export type Unsubscribe = () => void;
 export interface Backend {
   search(query: string, group: Group | ""): Cancellable<SearchResult>;
   getProfile(taxonId: number): Cancellable<Profile>;
+  compare(a: number, b: number): Cancellable<Comparison>;
+  /** Saves the comparison as CSV via the native dialog; resolves to the path, or "" if canceled. */
+  exportComparisonCSV(a: number, b: number): Promise<Result<string>>;
   getLibrary(): Promise<Result<Library>>;
   toggleFavorite(taxonId: number): Promise<Result<boolean>>;
   appInfo(): Promise<Result<AppInfo>>;

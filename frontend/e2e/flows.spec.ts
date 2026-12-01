@@ -98,3 +98,44 @@ test("link-outs go through the opener, never navigate the app", async ({ page })
   expect(opened[0]).toContain("ncbi.nlm.nih.gov");
   await expect(page).toHaveURL(/test\.html#\/taxon\/562/);
 });
+
+test("treatment tab: standing banner first, attributed quote or honest fallback", async ({ page }) => {
+  await page.goto("/test.html#/taxon/1280/treatment");
+  const banner = page.getByTestId("treatment-banner");
+  await expect(banner).toContainText("Educational reference only. Not medical advice.");
+  await expect(page.locator(".treatment-summary").first()).toContainText("MedlinePlus");
+  await page.goto("/test.html#/taxon/43352/treatment");
+  await expect(page.getByTestId("treatment-banner")).toBeVisible();
+  await expect(page.getByText("No verified summary in our sources.")).toBeVisible();
+});
+
+test("biology and disease tabs show group-specific fields and sources", async ({ page }) => {
+  await page.goto("/test.html#/taxon/562/biology");
+  await expect(page.getByRole("heading", { name: "Gram stain" })).toBeVisible();
+  await page.goto("/test.html#/taxon/2697049/biology");
+  await expect(page.getByRole("heading", { name: "Virion size" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Gram stain" })).toHaveCount(0);
+  await page.goto("/test.html#/taxon/5811/disease");
+  await expect(page.locator(".disease.card").first()).toBeVisible();
+  await expect(page.getByText("no verified geographic distribution")).toBeVisible();
+});
+
+test("compare: pick from recents, cross-group table with status words, export CSV", async ({ page }) => {
+  await page.goto("/test.html#/taxon/562/overview");
+  await expect(page.locator(".profile-header h1")).toContainText("Escherichia coli");
+  await page.goto("/test.html#/taxon/2697049/overview");
+  await expect(page.locator(".profile-header h1")).toContainText("coronavirus 2");
+  await page.goto("/test.html#/compare?a=562");
+  await page
+    .locator(".picker")
+    .nth(1)
+    .getByRole("button", { name: /coronavirus 2/ })
+    .click();
+  await expect(page).toHaveURL(/compare\?a=562&b=2697049/);
+  await expect(page.locator(".compare-warnings")).toContainText("Differences may reflect real biology");
+  await expect(page.locator(".compare-table")).toContainText("Not comparable");
+  await page.getByRole("button", { name: "Export CSV…" }).click();
+  await expect(page.locator(".status-message")).toContainText("Saved /tmp/comparison-562-2697049.csv");
+  await page.getByRole("button", { name: "Swap A and B" }).click();
+  await expect(page).toHaveURL(/compare\?a=2697049&b=562/);
+});

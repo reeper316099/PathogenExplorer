@@ -111,11 +111,20 @@ func main() {
 		Assets:      application.AssetOptions{Handler: application.AssetFileServerFS(assets)},
 		Mac:         application.MacOptions{ApplicationShouldTerminateAfterLastWindowClosed: true},
 	})
-	svc := newAppService(fetcher, respCache, store, lib, opener.New(app.Browser.OpenURL), builder, sd)
+	var mainWindow *application.WebviewWindow
+	saveFile := func(defaultName string) (string, error) {
+		d := app.Dialog.SaveFile().SetFilename(defaultName).AddFilter("CSV file", "*.csv").CanCreateDirectories(true)
+		if mainWindow != nil {
+			d = d.AttachToWindow(mainWindow)
+		}
+		return d.PromptForSingleSelection()
+	}
+	svc := newAppService(fetcher, respCache, store, lib, opener.New(app.Browser.OpenURL), builder, sd, saveFile)
 	app.RegisterService(application.NewService(svc))
 
 	opts := windowOptions(store.Get().Window)
 	win := app.Window.NewWithOptions(opts)
+	mainWindow = win
 	// Size() reports the outer frame (including the title bar) while the options set the content
 	// size. Measure the difference once, when the frontend runtime reports ready, and subtract it
 	// when saving; otherwise the window would grow by the title-bar height on every launch.
