@@ -78,7 +78,7 @@ func main() {
 	out := flag.String("out", filepath.Join("testdata", "fixtures", "api"), "output directory")
 	flag.Parse()
 
-	if err := os.MkdirAll(*out, 0o755); err != nil {
+	if err := os.MkdirAll(*out, 0o750); err != nil {
 		log.Fatalf("create output dir: %v", err)
 	}
 	client := &http.Client{Timeout: 90 * time.Second}
@@ -172,7 +172,7 @@ func write(dir string, f Fixture) error {
 	if err := enc.Encode(f); err != nil {
 		return fmt.Errorf("encode: %w", err)
 	}
-	return os.WriteFile(filepath.Join(dir, f.Name+".json"), buf.Bytes(), 0o644)
+	return os.WriteFile(filepath.Join(dir, f.Name+".json"), buf.Bytes(), 0o600)
 }
 
 // testTaxa is the Phase 1 test set: label -> NCBI Taxonomy ID (all verified by live lookup).

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=PathogenExplorer
+Comment=Educational desktop reference for infectious organisms, with the source of every fact shown
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/pathogenexplorer %u
+Terminal=false
+Type=Application
+Icon=pathogenexplorer
+Categories=Utility;
+StartupWMClass=pathogenexplorer
+
+ 

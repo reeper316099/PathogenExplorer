@@ -1,0 +1,170 @@
+/* Components for the Phase 2 shell. */
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  background: linear-gradient(90deg, #0b4f6c, #22a06b);
+  color: #ffffff;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+
+.brand-mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.35);
+}
+
+.search-wrap {
+  flex: 1;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 640px;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.95);
+  color: #102a35;
+  font: inherit;
+}
+
+.search-input:disabled {
+  opacity: 0.85;
+  cursor: not-allowed;
+}
+
+.icon-button {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: transparent;
+  color: #ffffff;
+  border-radius: 10px;
+  width: 2.4rem;
+  height: 2.4rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 0;
+}
+
+.left-rail {
+  border-right: 1px solid var(--border);
+  background: var(--surface);
+  padding: 1.25rem;
+  overflow: auto;
+}
+
+.left-rail h2 + p {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.workspace {
+  padding: 1.5rem;
+  overflow: auto;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  max-width: 880px;
+  transition:
+    transform var(--speed) ease,
+    box-shadow var(--speed) ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.safety-note {
+  border-left: 4px solid var(--accent);
+  background: var(--surface-2);
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+}
+
+.button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+  cursor: pointer;
+}
+
+.status-bar {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 0.35rem 1.25rem;
+  border-top: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.status-network[data-tone="warn"]::before {
+  content: "⚠ ";
+}
+
+.status-message {
+  flex: 1;
+  color: var(--text);
+}
+
+.dialog {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  max-width: 560px;
+  box-shadow: var(--shadow);
+}
+
+.dialog::backdrop {
+  background: rgba(4, 20, 27, 0.5);
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+}
+
+.facts dt {
+  color: var(--text-muted);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+.host-list code {
+  font-size: 0.9rem;
+}

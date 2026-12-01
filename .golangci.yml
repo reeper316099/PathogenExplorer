@@ -1,0 +1,32 @@
+# golangci-lint v2 config. Standard linters plus checks that matter for this project:
+# unchecked errors, HTTP bodies left open, error wrapping, security smells, spelling.
+version: "2"
+run:
+  timeout: 5m
+linters:
+  default: standard
+  enable:
+    - bodyclose
+    - errorlint
+    - gosec
+    - misspell
+    - unconvert
+    - revive
+  settings:
+    errcheck:
+      check-type-assertions: true
+    misspell:
+      locale: US
+      ignore-rules: [licence, licences, maximised, colour, behaviour]
+    gosec:
+      excludes:
+        - G304 # file paths come from our own cache/settings dirs, validated keys only
+  exclusions:
+    paths:
+      - scratch
+      - frontend
+    rules:
+      - path: _test\.go
+        linters: [gosec]
+formatters:
+  enable: [gofmt]

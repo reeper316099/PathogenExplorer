@@ -2,7 +2,9 @@
 scratch/
 # Build output
 build/bin/
-frontend/dist/
+bin
+ui/dist/
+frontend/bindings/
 frontend/node_modules/
 # OS / editor
 .DS_Store

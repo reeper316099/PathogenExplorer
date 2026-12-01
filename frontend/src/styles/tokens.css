@@ -1,0 +1,52 @@
+/* Design tokens. Light is the default; [data-theme="dark"] overrides. Group colors follow the
+   Okabe–Ito colorblind-safe palette; Phase 4 adds a scripted check of contrast and of
+   distinguishability under simulated color-vision deficiencies. Color is never the only signal:
+   every group badge also carries its name. */
+:root {
+  --bg: #f4f7f9;
+  --surface: #ffffff;
+  --surface-2: #eaf1f4;
+  --text: #102a35;
+  --text-muted: #4a6470;
+  --border: #c9d8df;
+  --primary: #0e7490;
+  --primary-strong: #0b4f6c;
+  --secondary: #22a06b;
+  --accent: #f59e0b;
+  --on-primary: #ffffff;
+  --shadow: 0 2px 10px rgba(11, 79, 108, 0.12);
+  --radius: 14px;
+  --focus: #f59e0b;
+
+  --group-bacteria: #0072b2;
+  --group-virus: #d55e00;
+  --group-fungus: #009e73;
+  --group-protozoan: #cc79a7;
+  --group-helminth: #e69f00;
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --speed: 200ms;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0c1a20;
+  --surface: #132730;
+  --surface-2: #1a333e;
+  --text: #e5f0f4;
+  --text-muted: #a5bcc6;
+  --border: #2b4a57;
+  --primary: #38bdf8;
+  --primary-strong: #0b4f6c;
+  --secondary: #34d399;
+  --on-primary: #04141b;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --speed: 0ms;
+  }
+}
