@@ -12,3 +12,5 @@ frontend/node_modules/
 .vscode/
 # Task runner checksum cache
 .task/
+# macOS duplicate copies ("file 2.ext")
+* 2.*
