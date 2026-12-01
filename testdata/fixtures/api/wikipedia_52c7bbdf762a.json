@@ -2,7 +2,7 @@
  "source": "wikipedia",
  "method": "GET",
  "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Plasmodium_falciparum",
- "recordedAt": "2026-12-01T01:49:41.814468Z",
+ "recordedAt": "2026-12-01T03:14:39.464371Z",
  "status": 200,
  "latencyMs": 40,
  "live": true,

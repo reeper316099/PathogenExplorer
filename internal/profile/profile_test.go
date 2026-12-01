@@ -166,11 +166,15 @@ func TestSpecificFacts(t *testing.T) {
 	if merged.TaxonID != 562 || len(merged.Notes) == 0 || merged.Notes[0].Kind != "merged" {
 		t.Errorf("469598 should resolve to 562 with a merged note: %d %+v", merged.TaxonID, merged.Notes)
 	}
-	tox := build(t, b, "5811")
-	for _, l := range tox.PathogenLists {
+	toxLists := build(t, b, "5811")
+	for _, l := range toxLists.PathogenLists {
 		if l.Via == nil {
 			t.Errorf("T. gondii is on no list directly, got %+v", l)
 		}
+	}
+	tox := build(t, b, "5811")
+	if len(tox.Genome.Assemblies) == 0 || tox.Genome.Assemblies[0].Value.Organelles != 1 {
+		t.Errorf("T. gondii assembly should report 1 organelle (apicoplast) so the UI can label the size")
 	}
 	hiv := build(t, b, "11676")
 	if len(hiv.Diseases) != 0 {

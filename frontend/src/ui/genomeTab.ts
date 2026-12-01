@@ -87,7 +87,18 @@ export function genomeTab(backend: Backend, p: Profile, onRetry: () => void): HT
               el("td", {}, a.value.organismName),
               el("td", {}, linkButton(backend, a.value.accession, a.prov.url)),
               el("td", {}, a.value.level),
-              el("td", { class: "num" }, formatBp(a.value.sizeBp)),
+              el(
+                "td",
+                { class: "num" },
+                formatBp(a.value.sizeBp),
+                a.value.organelles > 0
+                  ? el(
+                      "div",
+                      { class: "muted size-note" },
+                      `excludes ${String(a.value.organelles)} organelle sequence${a.value.organelles === 1 ? "" : "s"} (e.g. mitochondrion, apicoplast)`,
+                    )
+                  : null,
+              ),
               gcCell(a.value.gcPercent, a.value.gcReported),
               el("td", { class: "num" }, a.value.sequences > 0 ? String(a.value.sequences) : "—"),
             ),

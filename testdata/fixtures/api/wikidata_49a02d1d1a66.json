@@ -3,9 +3,9 @@
  "method": "POST",
  "url": "https://query.wikidata.org/sparql",
  "requestBody": "query=SELECT+%3Ftid+%3Fdisease+%3FdiseaseLabel+%3Fkind+%3Fval+%3FvalLabel+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%221279%22+%221280%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%3Fdisease+wdt%3AP828+%3Fitem+.%0A++%7B+BIND%28%22disease%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP4229+%3Fval+.+BIND%28%22icd10cm%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP927+%3Fval+.+BIND%28%22site%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fval+wdt%3AP1924+%3Fdisease+.+BIND%28%22vaccine%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+2000",
- "recordedAt": "2026-12-01T01:48:55.158568Z",
+ "recordedAt": "2026-12-01T03:13:51.457438Z",
  "status": 200,
- "latencyMs": 1698,
+ "latencyMs": 1249,
  "live": true,
  "body": {
   "head": {

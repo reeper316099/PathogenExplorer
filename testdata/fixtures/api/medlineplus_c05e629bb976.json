@@ -2,9 +2,9 @@
  "source": "medlineplus",
  "method": "GET",
  "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=U07.1\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
- "recordedAt": "2026-12-01T01:49:10.77803Z",
+ "recordedAt": "2026-12-01T03:14:05.407841Z",
  "status": 200,
- "latencyMs": 43,
+ "latencyMs": 98,
  "live": true,
  "body": {
   "feed": {
@@ -16,7 +16,7 @@
     "_value": "MedlinePlus Connect"
    },
    "updated": {
-    "_value": "2026-12-01T01:49:10Z"
+    "_value": "2026-12-01T03:14:05Z"
    },
    "id": {
     "_value": ""
@@ -71,7 +71,7 @@
       "_value": "\u003cp\u003eCOVID-19 (coronavirus disease 2019) is an illness caused by a virus. This virus is a coronavirus called SARS-CoV-2. It spreads when a person who has the infection breathes out droplets and very small particles that contain the virus. On this page, you'll find links to resources on important issues such as symptoms, risks, and how you can protect yourself and your family.\u003c/p\u003e\n\n\u003cp\u003eWe also have pages on:\u003c/p\u003e\n\u003cul\u003e \n\u003cli\u003e\u003ca href=\"https://medlineplus.gov/covid19testing.html?utm_source=mplusconnect\"\u003eCOVID-19 testing\u003c/a\u003e\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://medlineplus.gov/covid19vaccines.html?utm_source=mplusconnect\"\u003eCOVID-19 vaccines\u003c/a\u003e\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://medlineplus.gov/longcovid.html?utm_source=mplusconnect\"\u003eLong COVID\u003c/a\u003e\u003c/li\u003e\n\u003c/ul\u003e"
      },
      "updated": {
-      "_value": "2026-12-01T01:49:10Z"
+      "_value": "2026-12-01T03:14:05Z"
      }
     }
    ]

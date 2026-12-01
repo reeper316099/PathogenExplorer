@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/1496/name_report",
- "recordedAt": "2026-12-01T01:49:04.689911Z",
+ "recordedAt": "2026-12-01T03:13:59.879525Z",
  "status": 200,
- "latencyMs": 257,
+ "latencyMs": 224,
  "live": true,
  "body": {
   "reports": [

@@ -2,9 +2,9 @@
  "source": "medlineplus",
  "method": "GET",
  "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=K14.2\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
- "recordedAt": "2026-12-01T01:49:29.671364Z",
+ "recordedAt": "2026-12-01T03:14:25.780212Z",
  "status": 200,
- "latencyMs": 32,
+ "latencyMs": 139,
  "live": true,
  "body": {
   "feed": {
@@ -16,7 +16,7 @@
     "_value": "MedlinePlus Connect"
    },
    "updated": {
-    "_value": "2026-12-01T01:49:29Z"
+    "_value": "2026-12-01T03:14:25Z"
    },
    "id": {
     "_value": ""
@@ -71,7 +71,7 @@
       "_value": "\u003cp\u003eYour tongue helps you taste, swallow, and chew. You also use it to speak.  Your tongue is made up of many muscles. The upper surface contains your taste buds. \u003c/p\u003e\n\n\u003cp\u003eProblems with the tongue include:\u003c/p\u003e\u003cul\u003e\n\u003cli\u003e\tPain \u003c/li\u003e\n\u003cli\u003e\tSwelling\u003c/li\u003e\n\u003cli\u003e\tChanges in color or texture\u003c/li\u003e\n\u003cli\u003e Abnormal movement or difficulty moving the tongue\u003c/li\u003e\n\u003cli\u003e\t\u003ca href=\"https://medlineplus.gov/tasteandsmelldisorders.html?utm_source=mplusconnect\"\u003eTaste\u003c/a\u003e problems\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eThese problems can have many different causes. Treatment depends on the underlying problem.\u003c/p\u003e"
      },
      "updated": {
-      "_value": "2026-12-01T01:49:29Z"
+      "_value": "2026-12-01T03:14:25Z"
      }
     }
    ]

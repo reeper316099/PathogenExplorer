@@ -92,6 +92,7 @@ type wireAssembly struct {
 		ATGCCount   string   `json:"atgc_count"`
 		GCPercent   *float64 `json:"gc_percent"`
 		Chromosomes int      `json:"total_number_of_chromosomes"`
+		Organelles  int      `json:"number_of_organelles"`
 	} `json:"assembly_stats"`
 }
 
@@ -173,7 +174,8 @@ func convert(a wireAssembly) (model.Assembly, error) {
 		return model.Assembly{}, fmt.Errorf("assembly %s: total_sequence_length %q", a.Accession, a.Stats.TotalLength)
 	}
 	out := model.Assembly{Accession: a.Accession, OrganismName: a.Organism.Name, Level: a.Info.Level,
-		Category: a.Info.Category, SizeBp: size, GCReported: a.Stats.GCPercent, Sequences: a.Stats.Chromosomes}
+		Category: a.Info.Category, SizeBp: size, GCReported: a.Stats.GCPercent, Sequences: a.Stats.Chromosomes,
+		Organelles: a.Stats.Organelles}
 	gc, gerr := strconv.ParseInt(a.Stats.GCCount, 10, 64)
 	atgc, aerr := strconv.ParseInt(a.Stats.ATGCCount, 10, 64)
 	if gerr == nil && aerr == nil && atgc > 0 && gc >= 0 && gc <= atgc {

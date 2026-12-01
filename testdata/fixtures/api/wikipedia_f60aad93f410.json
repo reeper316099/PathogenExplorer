@@ -2,9 +2,9 @@
  "source": "wikipedia",
  "method": "GET",
  "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Candida_auris",
- "recordedAt": "2026-12-01T01:49:39.549315Z",
+ "recordedAt": "2026-12-01T03:14:35.327476Z",
  "status": 200,
- "latencyMs": 82,
+ "latencyMs": 40,
  "live": true,
  "body": {
   "type": "standard",

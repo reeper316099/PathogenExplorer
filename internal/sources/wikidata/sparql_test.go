@@ -89,3 +89,28 @@ func mustID(t *testing.T, s string) model.TaxonID {
 	}
 	return id
 }
+
+func TestUnlabeledItemsAreNotShownAsBareIDs(t *testing.T) {
+	v := labeled(Value{QID: "Q15978631", Label: "Q15978631"})
+	if v.Label != "Wikidata item Q15978631 (no English label)" {
+		t.Fatalf("got %q", v.Label)
+	}
+	if got := labeled(Value{QID: "Q5", Label: "human"}); got.Label != "human" {
+		t.Fatalf("labeled item changed: %q", got.Label)
+	}
+	if got := labeled(Value{Label: "A15.0"}); got.Label != "A15.0" {
+		t.Fatalf("literal changed: %q", got.Label)
+	}
+}
+
+func TestTaxonNameFallback(t *testing.T) {
+	if got := labeledOrTaxon(Value{QID: "Q15978631", Label: "Q15978631"}, "Homo sapiens"); got.Label != "Homo sapiens" {
+		t.Fatalf("got %q", got.Label)
+	}
+	if got := labeledOrTaxon(Value{QID: "Q5", Label: "human"}, "Homo sapiens"); got.Label != "human" {
+		t.Fatalf("an English label must win: %q", got.Label)
+	}
+	if got := labeledOrTaxon(Value{QID: "Q1", Label: "Q1"}, ""); got.Label != "Wikidata item Q1 (no English label)" {
+		t.Fatalf("got %q", got.Label)
+	}
+}

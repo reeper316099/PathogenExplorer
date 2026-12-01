@@ -1,0 +1,36 @@
+PathogenExplorer live smoke test — 2026-11-30T20:20:04-07:00 (LIVE network)
+PASS NCBI Datasets taxonomy 562        539 ms  status 200, 29716 bytes
+PASS Wikidata SPARQL P685=562          384 ms  status 200, 201 bytes
+PASS Wikipedia summary E. coli         256 ms  status 200, 3743 bytes
+PASS MedlinePlus Connect A15.0         345 ms  status 200, 10636 bytes
+PASS BacDive DSM 30083                 582 ms  status 200, 56 bytes
+PASS refuse non-allowlisted host         0 ms  refused as expected (blocked_host)
+PASS refuse plain http                   0 ms  refused as expected (blocked_host)
+
+Per-organism LIVE check (cold = empty cache, warm = second load from cache)
+     organism         taxon      cold ms  warm ms  per-source                                     treatment audit
+PASS E. coli          562           5559       31  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS S. aureus        1280          5533       65  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS M. tuberculosis  1773          3370       26  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS C. difficile     1496          3178       25  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS SARS-CoV-2       2697049       4093       32  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS Influenza A      11320         3929       22  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS HIV-1            11676         3854       20  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS HSV-1            10298         4054       81  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS Norovirus        142786        3980       70  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS C. albicans      5476          3911       69  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS A. fumigatus     746128        3943       77  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS C. auris         498019        3860       78  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS P. falciparum    5833          3954       78  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS T. gondii        5811          3920       45  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS A. lumbricoides  6252          3914       89  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS T. solium        6204          3840       71  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS B. subtilis      1423          4057       91  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS D. fragilis      43352         3825       76  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS merged 469598    469598         471       27  NCBI:ok Wikidata:ok Wikipedia:ok MedlinePlus:ok BacDive:ok ok
+PASS deleted 3        3              399        -  no record, as expected                         -
+PASS search "Clostridium difficile"  cold 671 ms, warm 20 ms
+PASS search "yeast"                  cold 709 ms, warm 15 ms
+schema drift: 0 diagnostics entries
+cache after run: 206 responses, 2686923 bytes
+all live checks passed

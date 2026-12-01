@@ -2,9 +2,9 @@
  "source": "wikipedia",
  "method": "GET",
  "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Candida_albicans",
- "recordedAt": "2026-12-01T01:49:31.679359Z",
+ "recordedAt": "2026-12-01T03:14:27.449014Z",
  "status": 200,
- "latencyMs": 49,
+ "latencyMs": 39,
  "live": true,
  "body": {
   "type": "standard",

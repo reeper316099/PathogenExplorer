@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1423/dataset_report?filters.assembly_level=complete_genome\u0026page_size=1\u0026returned_content=ASSM_ACC",
- "recordedAt": "2026-12-01T01:49:56.321638Z",
+ "recordedAt": "2026-12-01T03:14:52.294795Z",
  "status": 200,
- "latencyMs": 378,
+ "latencyMs": 315,
  "live": true,
  "body": {
   "reports": [

@@ -2,9 +2,9 @@
  "source": "wikipedia",
  "method": "GET",
  "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Aspergillus_fumigatus",
- "recordedAt": "2026-12-01T01:49:35.618445Z",
+ "recordedAt": "2026-12-01T03:14:32.012586Z",
  "status": 200,
- "latencyMs": 50,
+ "latencyMs": 41,
  "live": true,
  "body": {
   "type": "standard",

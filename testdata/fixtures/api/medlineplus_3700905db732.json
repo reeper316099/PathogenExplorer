@@ -2,9 +2,9 @@
  "source": "medlineplus",
  "method": "GET",
  "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=L01.00\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
- "recordedAt": "2026-12-01T01:48:58.891729Z",
+ "recordedAt": "2026-12-01T03:13:54.833693Z",
  "status": 200,
- "latencyMs": 1002,
+ "latencyMs": 1046,
  "live": true,
  "body": {
   "feed": {
@@ -16,7 +16,7 @@
     "_value": "MedlinePlus Connect"
    },
    "updated": {
-    "_value": "2026-12-01T01:48:59Z"
+    "_value": "2026-12-01T03:13:55Z"
    },
    "id": {
     "_value": ""
@@ -71,7 +71,7 @@
       "_value": "\u003cp\u003eImpetigo is a skin infection caused by bacteria. It is usually caused by \u003ca href=\"https://medlineplus.gov/staphylococcalinfections.html?utm_source=mplusconnect\"\u003estaphylococcal\u003c/a\u003e (staph) bacteria, but it can also be caused by \u003ca href=\"https://medlineplus.gov/streptococcalinfections.html?utm_source=mplusconnect\"\u003estreptococcal\u003c/a\u003e (strep) bacteria. It is most common in children between the ages of two and six. It usually starts when bacteria get into a break in the skin, such as a cut, scratch, or insect bite. \u003c/p\u003e\n\n\u003cp\u003eSymptoms start with red or pimple-like sores surrounded by red skin. These sores can be anywhere, but usually they occur on your face, arms and legs. The sores fill with pus, then break open after a few days and form a thick crust. They are often itchy, but scratching them can spread the sores. \u003c/p\u003e\n\n\u003cp\u003eImpetigo can spread by contact with sores or nasal discharge from an infected person. You can treat impetigo with antibiotics. \u003c/p\u003e"
      },
      "updated": {
-      "_value": "2026-12-01T01:48:59Z"
+      "_value": "2026-12-01T03:13:55Z"
      }
     }
    ]

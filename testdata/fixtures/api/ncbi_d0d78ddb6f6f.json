@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/toxoplasma/dataset_report",
- "recordedAt": "2026-12-01T01:50:11.736277Z",
+ "recordedAt": "2026-12-01T03:15:07.910182Z",
  "status": 200,
- "latencyMs": 456,
+ "latencyMs": 402,
  "live": true,
  "body": {
   "reports": [

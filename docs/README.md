@@ -13,6 +13,8 @@
 | [PHASE4-REPORT.md](PHASE4-REPORT.md) | Milestone A UI |
 | [PHASE5-REPORT.md](PHASE5-REPORT.md) | Milestone B UI |
 | [PHASE6-REPORT.md](PHASE6-REPORT.md) | Milestone C: browse, tree, exports |
+| [PHASE7-REPORT.md](PHASE7-REPORT.md) | Full testing pass: PASS/FAIL checklist, spot-check vs independent sources, performance |
+| [verification/](verification/) | Raw LIVE spot-check table and live smoke log |
 | [screenshots/](screenshots/) | Light and dark screenshots of every main view (headless, from recorded data) |
 | [print-sample-plasmodium-falciparum.pdf](print-sample-plasmodium-falciparum.pdf) | Print layout rendered by Chromium (stands in for the OS "Save as PDF") |
 

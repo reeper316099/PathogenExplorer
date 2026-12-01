@@ -71,12 +71,12 @@ func valuesClause(ids []model.TaxonID) (string, error) {
 }
 
 // organismTemplate: one UNION branch per fact, so rows add up rather than multiply.
-const organismTemplate = `SELECT ?tid ?item ?itemLabel ?kind ?val ?valLabel ?amount ?unit ?unitLabel ?enwiki WHERE {
+const organismTemplate = `SELECT ?tid ?item ?itemLabel ?kind ?val ?valLabel ?valTaxon ?amount ?unit ?unitLabel ?enwiki WHERE {
   VALUES ?tid { %s }
   ?item wdt:P685 ?tid .
   { BIND("item" AS ?kind) }
   UNION { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . BIND("enwiki" AS ?kind) }
-  UNION { ?item wdt:P2975 ?val . BIND("host" AS ?kind) }
+  UNION { ?item wdt:P2975 ?val . OPTIONAL { ?val wdt:P225 ?valTaxon } BIND("host" AS ?kind) }
   UNION { ?item wdt:P1060 ?val . BIND("route" AS ?kind) }
   UNION { ?item wdt:P2597 ?val . BIND("gram" AS ?kind) }
   UNION { ?item p:P2386/psv:P2386 [ wikibase:quantityAmount ?amount ; wikibase:quantityUnit ?unit ] . BIND("diameter" AS ?kind) }
@@ -281,7 +281,7 @@ func ParseOrganisms(log *diag.Logger, u string, body []byte) (OrganismResult, er
 			o = &Organism{TaxonID: tid, QID: qid, Label: b["itemLabel"].Value}
 			out.ByTaxon[tid] = o
 		}
-		val := Value{QID: qidOf(b["val"].Value), Label: b["valLabel"].Value}
+		val := labeledOrTaxon(Value{QID: qidOf(b["val"].Value), Label: b["valLabel"].Value}, b["valTaxon"].Value)
 		switch b["kind"].Value {
 		case "item":
 		case "enwiki":
@@ -327,12 +327,12 @@ func ParseDiseases(log *diag.Logger, u string, body []byte) (DiseaseResult, erro
 		key := tid.String() + "/" + qid
 		i, ok := index[key]
 		if !ok {
-			out.Diseases = append(out.Diseases, Disease{CausedBy: tid, QID: qid, Label: b["diseaseLabel"].Value})
+			out.Diseases = append(out.Diseases, Disease{CausedBy: tid, QID: qid, Label: labeled(Value{QID: qid, Label: b["diseaseLabel"].Value}).Label})
 			i = len(out.Diseases) - 1
 			index[key] = i
 		}
 		d := &out.Diseases[i]
-		val := Value{QID: qidOf(b["val"].Value), Label: b["valLabel"].Value}
+		val := labeled(Value{QID: qidOf(b["val"].Value), Label: b["valLabel"].Value})
 		switch b["kind"].Value {
 		case "disease":
 		case "icd10cm":
@@ -393,4 +393,24 @@ func contains(list []string, s string) bool {
 		}
 	}
 	return false
+}
+
+// labeledOrTaxon is labeled, but first falls back to the item's taxon name (P225, a
+// language-independent scientific name) when the item has no English label: host items are
+// usually taxa, e.g. Q15978631 is "Homo sapiens".
+func labeledOrTaxon(v Value, taxonName string) Value {
+	if v.QID != "" && (v.Label == "" || v.Label == v.QID) && taxonName != "" {
+		v.Label = taxonName
+		return v
+	}
+	return labeled(v)
+}
+
+// labeled handles items without an English label. Wikidata's label service then returns the
+// bare ID (e.g. "Q15978631"), which must not be shown as if it were a name.
+func labeled(v Value) Value {
+	if v.QID != "" && (v.Label == "" || v.Label == v.QID) {
+		v.Label = "Wikidata item " + v.QID + " (no English label)"
+	}
+	return v
 }

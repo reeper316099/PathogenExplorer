@@ -64,10 +64,12 @@ func main() {
 		}
 		fmt.Printf("%-4s %-30s %6d ms  %s\n", status, c.name, ms, detail)
 	}
+	failed += runProfiles(client)
 	if failed > 0 {
 		fmt.Printf("%d check(s) failed\n", failed)
 		os.Exit(1)
 	}
+	fmt.Println("all live checks passed")
 }
 
 // judge decides whether one check met its expectation and returns a short explanation.

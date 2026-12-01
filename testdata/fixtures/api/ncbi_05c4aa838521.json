@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/Escherichia%20coli/dataset_report",
- "recordedAt": "2026-12-01T01:50:10.851083Z",
+ "recordedAt": "2026-12-01T03:15:07.096405Z",
  "status": 200,
- "latencyMs": 396,
+ "latencyMs": 320,
  "live": true,
  "body": {
   "reports": [

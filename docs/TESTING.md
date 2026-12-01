@@ -14,8 +14,9 @@ recorded once (the "fixtures"). Live checks are separate, manual, and say so.
 | UI flows (Playwright, headless) | `cd frontend && npm run e2e` | no (test double) |
 | Screenshots (light and dark) | `cd frontend && npm run screenshots` | no |
 | Re-record fixtures | `wails3 task fixtures` | **live** |
-| Live smoke test, one request per host | `wails3 task smoke` | **live** |
+| Live smoke test: one request per host, then every test organism cold and warm, per-source PASS/FAIL, schema drift, treatment audit | `wails3 task smoke` | **live** |
 | Rebuild the curated seed list | `go run ./tools/buildseed` | **live** |
+| Fact spot-check vs independent sources (E-utilities, genome FASTA, Wikidata API) | `go run ./tools/spotcheck` | **live** |
 | Export UI test data from fixtures | `go run ./tools/uidata` | no |
 
 On macOS, the Taskfile sets `MACOSX_DEPLOYMENT_TARGET=12.0` for plain `go` commands so the linker

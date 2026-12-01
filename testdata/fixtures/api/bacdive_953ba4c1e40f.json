@@ -2,9 +2,9 @@
  "source": "bacdive",
  "method": "GET",
  "url": "https://api.bacdive.dsmz.de/v2/culturecollectionno/DSM%2020231",
- "recordedAt": "2026-12-01T01:48:55.290773Z",
+ "recordedAt": "2026-12-01T03:13:51.826024Z",
  "status": 200,
- "latencyMs": 230,
+ "latencyMs": 405,
  "live": true,
  "body": {
   "count": 1,

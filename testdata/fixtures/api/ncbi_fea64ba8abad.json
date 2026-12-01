@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/plasmodium%20falciparum",
- "recordedAt": "2026-12-01T01:50:13.82848Z",
+ "recordedAt": "2026-12-01T03:15:09.617573Z",
  "status": 200,
- "latencyMs": 155,
+ "latencyMs": 263,
  "live": true,
  "body": {
   "sci_name_and_ids": [

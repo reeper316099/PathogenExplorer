@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/strep",
- "recordedAt": "2026-12-01T01:50:09.819899Z",
+ "recordedAt": "2026-12-01T03:15:06.099144Z",
  "status": 200,
- "latencyMs": 255,
+ "latencyMs": 304,
  "live": true,
  "body": {
   "sci_name_and_ids": [

@@ -23,3 +23,5 @@ Newest last.
 | 16 | 2026-12-01 | **Skip SNOMED CT** lookup for MedlinePlus | Measured: +1 of 48 diseases, +0 organisms; TB has neither code | Treatment summaries stay rare |
 | 17 | 2026-12-01 | **PDF = OS print dialog** over a print stylesheet | Wails v3 exposes `Window.Print()` on all three OSes; no PDF library needed | Native dialog not automatable; layout verified with Chromium's PDF engine |
 | 18 | 2026-12-01 | Seed list stores **NCBI lineages** (schema v3) | The browse tree is drawn offline from verified data | Seed must be rebuilt when lineages change |
+| 19 | 2026-12-01 | Unlabeled Wikidata items fall back to **taxon name (P225)**, else "Wikidata item Q… (no English label)" | Spot-check found *Homo sapiens* (Q15978631) shown as a bare ID; P225 is language-independent and still sourced | One more optional line in the fixed query |
+| 20 | 2026-12-01 | Genome sizes record and display **organelle exclusion** | NCBI Datasets' total leaves out organelle sequences (T. gondii differs from E-utilities by exactly its apicoplast) | — |

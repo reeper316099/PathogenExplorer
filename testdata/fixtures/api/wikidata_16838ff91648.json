@@ -2,10 +2,10 @@
  "source": "wikidata",
  "method": "POST",
  "url": "https://query.wikidata.org/sparql",
- "requestBody": "query=SELECT+%3Ftid+%3Fitem+%3FitemLabel+%3Fkind+%3Fval+%3FvalLabel+%3Famount+%3Funit+%3FunitLabel+%3Fenwiki+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%221763%22+%221773%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%7B+BIND%28%22item%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fenwiki+schema%3Aabout+%3Fitem+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+.+BIND%28%22enwiki%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP2975+%3Fval+.+BIND%28%22host%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP2597+%3Fval+.+BIND%28%22gram%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+p%3AP2386%2Fpsv%3AP2386+%5B+wikibase%3AquantityAmount+%3Famount+%3B+wikibase%3AquantityUnit+%3Funit+%5D+.+BIND%28%22diameter%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+p%3AP2043%2Fpsv%3AP2043+%5B+wikibase%3AquantityAmount+%3Famount+%3B+wikibase%3AquantityUnit+%3Funit+%5D+.+BIND%28%22length%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+1000",
- "recordedAt": "2026-12-01T01:49:01.408023Z",
+ "requestBody": "query=SELECT+%3Ftid+%3Fitem+%3FitemLabel+%3Fkind+%3Fval+%3FvalLabel+%3FvalTaxon+%3Famount+%3Funit+%3FunitLabel+%3Fenwiki+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%221279%22+%221280%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%7B+BIND%28%22item%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fenwiki+schema%3Aabout+%3Fitem+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+.+BIND%28%22enwiki%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP2975+%3Fval+.+OPTIONAL+%7B+%3Fval+wdt%3AP225+%3FvalTaxon+%7D+BIND%28%22host%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP2597+%3Fval+.+BIND%28%22gram%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+p%3AP2386%2Fpsv%3AP2386+%5B+wikibase%3AquantityAmount+%3Famount+%3B+wikibase%3AquantityUnit+%3Funit+%5D+.+BIND%28%22diameter%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+p%3AP2043%2Fpsv%3AP2043+%5B+wikibase%3AquantityAmount+%3Famount+%3B+wikibase%3AquantityUnit+%3Funit+%5D+.+BIND%28%22length%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+1000",
+ "recordedAt": "2026-12-01T03:13:51.457463Z",
  "status": 200,
- "latencyMs": 2078,
+ "latencyMs": 3279,
  "live": true,
  "body": {
   "head": {
@@ -16,6 +16,7 @@
     "kind",
     "val",
     "valLabel",
+    "valTaxon",
     "amount",
     "unit",
     "unitLabel",
@@ -27,11 +28,11 @@
     {
      "tid": {
       "type": "literal",
-      "value": "1773"
+      "value": "1280"
      },
      "item": {
       "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q130971"
+      "value": "http://www.wikidata.org/entity/Q188121"
      },
      "kind": {
       "type": "literal",
@@ -40,17 +41,17 @@
      "itemLabel": {
       "xml:lang": "en",
       "type": "literal",
-      "value": "Mycobacterium tuberculosis"
+      "value": "Staphylococcus aureus"
      }
     },
     {
      "tid": {
       "type": "literal",
-      "value": "1763"
+      "value": "1279"
      },
      "item": {
       "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q194309"
+      "value": "http://www.wikidata.org/entity/Q199695"
      },
      "kind": {
       "type": "literal",
@@ -59,17 +60,17 @@
      "itemLabel": {
       "xml:lang": "en",
       "type": "literal",
-      "value": "Mycobacterium"
+      "value": "Staphylococcus"
      }
     },
     {
      "tid": {
       "type": "literal",
-      "value": "1773"
+      "value": "1280"
      },
      "item": {
       "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q130971"
+      "value": "http://www.wikidata.org/entity/Q188121"
      },
      "kind": {
       "type": "literal",
@@ -78,7 +79,7 @@
      "itemLabel": {
       "xml:lang": "en",
       "type": "literal",
-      "value": "Mycobacterium tuberculosis"
+      "value": "Staphylococcus aureus"
      },
      "val": {
       "type": "uri",
@@ -93,11 +94,11 @@
     {
      "tid": {
       "type": "literal",
-      "value": "1763"
+      "value": "1279"
      },
      "item": {
       "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q194309"
+      "value": "http://www.wikidata.org/entity/Q199695"
      },
      "kind": {
       "type": "literal",
@@ -106,7 +107,7 @@
      "itemLabel": {
       "xml:lang": "en",
       "type": "literal",
-      "value": "Mycobacterium"
+      "value": "Staphylococcus"
      },
      "val": {
       "type": "uri",
@@ -121,11 +122,11 @@
     {
      "tid": {
       "type": "literal",
-      "value": "1773"
+      "value": "1280"
      },
      "item": {
       "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q130971"
+      "value": "http://www.wikidata.org/entity/Q188121"
      },
      "kind": {
       "type": "literal",
@@ -134,21 +135,21 @@
      "itemLabel": {
       "xml:lang": "en",
       "type": "literal",
-      "value": "Mycobacterium tuberculosis"
+      "value": "Staphylococcus aureus"
      },
      "enwiki": {
       "type": "uri",
-      "value": "https://en.wikipedia.org/wiki/Mycobacterium_tuberculosis"
+      "value": "https://en.wikipedia.org/wiki/Staphylococcus_aureus"
      }
     },
     {
      "tid": {
       "type": "literal",
-      "value": "1763"
+      "value": "1279"
      },
      "item": {
       "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q194309"
+      "value": "http://www.wikidata.org/entity/Q199695"
      },
      "kind": {
       "type": "literal",
@@ -157,11 +158,11 @@
      "itemLabel": {
       "xml:lang": "en",
       "type": "literal",
-      "value": "Mycobacterium"
+      "value": "Staphylococcus"
      },
      "enwiki": {
       "type": "uri",
-      "value": "https://en.wikipedia.org/wiki/Mycobacterium"
+      "value": "https://en.wikipedia.org/wiki/Staphylococcus"
      }
     }
    ]

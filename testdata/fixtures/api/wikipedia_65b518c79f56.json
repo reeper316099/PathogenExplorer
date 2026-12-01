@@ -2,9 +2,9 @@
  "source": "wikipedia",
  "method": "GET",
  "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Influenza_A_virus",
- "recordedAt": "2026-12-01T01:49:15.952811Z",
+ "recordedAt": "2026-12-01T03:14:09.419407Z",
  "status": 200,
- "latencyMs": 109,
+ "latencyMs": 40,
  "live": true,
  "body": {
   "type": "standard",

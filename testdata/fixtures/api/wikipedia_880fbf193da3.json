@@ -2,9 +2,9 @@
  "source": "wikipedia",
  "method": "GET",
  "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Clostridioides_difficile",
- "recordedAt": "2026-12-01T01:49:07.564878Z",
+ "recordedAt": "2026-12-01T03:14:03.376688Z",
  "status": 200,
- "latencyMs": 47,
+ "latencyMs": 50,
  "live": true,
  "body": {
   "type": "standard",

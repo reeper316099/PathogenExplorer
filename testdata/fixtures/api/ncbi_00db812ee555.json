@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/746128/dataset_report?filters.reference_only=true\u0026page_size=10",
- "recordedAt": "2026-12-01T01:49:32.116055Z",
+ "recordedAt": "2026-12-01T03:14:27.86412Z",
  "status": 200,
- "latencyMs": 364,
+ "latencyMs": 185,
  "live": true,
  "body": {
   "reports": [

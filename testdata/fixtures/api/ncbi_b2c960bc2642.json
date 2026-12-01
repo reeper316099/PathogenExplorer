@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/e.%20coli",
- "recordedAt": "2026-12-01T01:50:10.600412Z",
+ "recordedAt": "2026-12-01T03:15:06.826226Z",
  "status": 200,
- "latencyMs": 248,
+ "latencyMs": 266,
  "live": true,
  "body": {
   "sci_name_and_ids": [

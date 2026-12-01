@@ -3,9 +3,9 @@
  "method": "POST",
  "url": "https://query.wikidata.org/sparql",
  "requestBody": "query=SELECT+%3Ftid+%3Fdisease+%3FdiseaseLabel+%3Fkind+%3Fval+%3FvalLabel+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%22694002%22+%222697049%22+%223418604%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%3Fdisease+wdt%3AP828+%3Fitem+.%0A++%7B+BIND%28%22disease%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP4229+%3Fval+.+BIND%28%22icd10cm%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP927+%3Fval+.+BIND%28%22site%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fval+wdt%3AP1924+%3Fdisease+.+BIND%28%22vaccine%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+2000",
- "recordedAt": "2026-12-01T01:49:08.226146Z",
+ "recordedAt": "2026-12-01T03:14:03.812691Z",
  "status": 200,
- "latencyMs": 2547,
+ "latencyMs": 1593,
  "live": true,
  "body": {
   "head": {
@@ -20,6 +20,628 @@
   },
   "results": {
    "bindings": [
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q18975243"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "coronavirus disease"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q81068910"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q83873577"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in the United States"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q86886544"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Norway"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87070975"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Israel"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87406428"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in the Americas"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87452683"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Basque Country"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87587763"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Peru"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87652010"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Venezuela"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87742107"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Georgia"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87743878"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in North Carolina"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87746028"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in Arizona"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q88208091"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Galicia"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q92512996"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Guayana Esequiba"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q93629491"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "pediatric multisystem inflammatory syndrome"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q94278105"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in Baltimore County, Maryland"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q94278114"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in Caroline County, Maryland"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q94278721"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in Howard County, Maryland"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q101235614"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "SARS-CoV-2 Infection"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q110391577"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Flurona"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "icd10cm"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "val": {
+      "type": "literal",
+      "value": "U07.1"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "U07.1"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q18975243"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "coronavirus disease"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q11986959"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "airborne transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q871752"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "droplet infection"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q11986959"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "airborne transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15304504"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "direct transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15304512"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "contact transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21925570"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "eye infection"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q88103997"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "fomite transmission"
+     }
+    },
     {
      "tid": {
       "type": "literal",
@@ -2060,628 +2682,6 @@
       "xml:lang": "en",
       "type": "literal",
       "value": "Kostaive"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q18975243"
-     },
-     "val": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q11986959"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "route"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "coronavirus disease"
-     },
-     "valLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "airborne transmission"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q84263196"
-     },
-     "val": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q871752"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "route"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19"
-     },
-     "valLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "droplet infection"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q84263196"
-     },
-     "val": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q11986959"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "route"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19"
-     },
-     "valLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "airborne transmission"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q84263196"
-     },
-     "val": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q15304504"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "route"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19"
-     },
-     "valLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "direct transmission"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q84263196"
-     },
-     "val": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q15304512"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "route"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19"
-     },
-     "valLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "contact transmission"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q84263196"
-     },
-     "val": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q21925570"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "route"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19"
-     },
-     "valLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "eye infection"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q84263196"
-     },
-     "val": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q88103997"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "route"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19"
-     },
-     "valLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "fomite transmission"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q84263196"
-     },
-     "val": {
-      "type": "literal",
-      "value": "U07.1"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "icd10cm"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19"
-     },
-     "valLabel": {
-      "type": "literal",
-      "value": "U07.1"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q18975243"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "coronavirus disease"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q81068910"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q83873577"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in the United States"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q84263196"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q86886544"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in Norway"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q87070975"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in Israel"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q87406428"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in the Americas"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q87452683"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in Basque Country"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q87587763"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in Peru"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q87652010"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in Venezuela"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q87742107"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in Georgia"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q87743878"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "2020 COVID-19 pandemic in North Carolina"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q87746028"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "2020 COVID-19 pandemic in Arizona"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q88208091"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in Galicia"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q92512996"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "COVID-19 pandemic in Guayana Esequiba"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q93629491"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "pediatric multisystem inflammatory syndrome"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q94278105"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "2020 COVID-19 pandemic in Baltimore County, Maryland"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q94278114"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "2020 COVID-19 pandemic in Caroline County, Maryland"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q94278721"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "2020 COVID-19 pandemic in Howard County, Maryland"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q101235614"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "SARS-CoV-2 Infection"
-     }
-    },
-    {
-     "tid": {
-      "type": "literal",
-      "value": "2697049"
-     },
-     "disease": {
-      "type": "uri",
-      "value": "http://www.wikidata.org/entity/Q110391577"
-     },
-     "kind": {
-      "type": "literal",
-      "value": "disease"
-     },
-     "diseaseLabel": {
-      "xml:lang": "en",
-      "type": "literal",
-      "value": "Flurona"
      }
     }
    ]

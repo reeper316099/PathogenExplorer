@@ -2,9 +2,9 @@
  "source": "bacdive",
  "method": "GET",
  "url": "https://api.bacdive.dsmz.de/v2/fetch/4907",
- "recordedAt": "2026-12-01T01:50:04.570871Z",
+ "recordedAt": "2026-12-01T03:15:00.846294Z",
  "status": 200,
- "latencyMs": 1345,
+ "latencyMs": 1346,
  "live": true,
  "body": {
   "count": 1,

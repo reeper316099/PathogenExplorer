@@ -80,6 +80,7 @@ export const AssemblySchema = z.object({
   gcPercent: z.number().nullable(),
   gcReported: z.number().nullable(),
   sequences: z.number().int(),
+  organelles: z.number().int().nonnegative(),
 });
 export type Assembly = z.infer<typeof AssemblySchema>;
 

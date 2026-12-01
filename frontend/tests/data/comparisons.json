@@ -344,7 +344,7 @@
     "a": {
      "values": [
       "Caco-2",
-      "Q15978631",
+      "Homo sapiens",
       "Canis familiaris",
       "Felis catus",
       "HEK293T",
@@ -471,13 +471,13 @@
       "Sanofi/GSK SARS-CoV-2 subunit vaccine",
       "UB-612",
       "RBD SARS-CoV-2 HBsAg VLP",
-      "Q100532641",
+      "Wikidata item Q100532641 (no English label)",
       "BriLife",
       "bacTRL-Spike",
       "hAd5-S-Fusion+N-ETSD",
       "VXA-CoV2-1",
       "MVC COVID-19 Vaccine",
-      "Q104005526",
+      "Wikidata item Q104005526 (no English label)",
       "SOBERANA 02",
       "COVIran Barekat",
       "CoviVac",
@@ -799,7 +799,7 @@
       "candidiasis",
       "candidiasis in birds",
       "median rhomboid glossitis",
-      "Q10913009"
+      "Wikidata item Q10913009 (no English label)"
      ],
      "sources": [
       "Wikidata"
@@ -1269,7 +1269,7 @@
       "avian colibacillosis",
       "colibacillosis",
       "purulent meningitis",
-      "Q16664738"
+      "Wikidata item Q16664738 (no English label)"
      ],
      "sources": [
       "Wikidata"
@@ -1759,7 +1759,7 @@
       "avian colibacillosis",
       "colibacillosis",
       "purulent meningitis",
-      "Q16664738"
+      "Wikidata item Q16664738 (no English label)"
      ],
      "sources": [
       "Wikidata"
@@ -1810,7 +1810,7 @@
     "b": {
      "values": [
       "Caco-2",
-      "Q15978631",
+      "Homo sapiens",
       "Canis familiaris",
       "Felis catus",
       "HEK293T",
@@ -1936,13 +1936,13 @@
       "Sanofi/GSK SARS-CoV-2 subunit vaccine",
       "UB-612",
       "RBD SARS-CoV-2 HBsAg VLP",
-      "Q100532641",
+      "Wikidata item Q100532641 (no English label)",
       "BriLife",
       "bacTRL-Spike",
       "hAd5-S-Fusion+N-ETSD",
       "VXA-CoV2-1",
       "MVC COVID-19 Vaccine",
-      "Q104005526",
+      "Wikidata item Q104005526 (no English label)",
       "SOBERANA 02",
       "COVIran Barekat",
       "CoviVac",
@@ -2289,7 +2289,7 @@
     "a": {
      "values": [
       "Anopheles",
-      "Q15978631"
+      "Homo sapiens"
      ],
      "sources": [
       "Wikidata"

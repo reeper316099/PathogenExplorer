@@ -2,9 +2,9 @@
  "source": "wikipedia",
  "method": "GET",
  "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Herpes_simplex_virus_1",
- "recordedAt": "2026-12-01T01:49:23.481751Z",
+ "recordedAt": "2026-12-01T03:14:19.388449Z",
  "status": 200,
- "latencyMs": 48,
+ "latencyMs": 39,
  "live": true,
  "body": {
   "type": "standard",

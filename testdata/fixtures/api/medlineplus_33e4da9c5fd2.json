@@ -2,9 +2,9 @@
  "source": "medlineplus",
  "method": "GET",
  "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=B54\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
- "recordedAt": "2026-12-01T01:49:43.754223Z",
+ "recordedAt": "2026-12-01T03:14:37.347041Z",
  "status": 200,
- "latencyMs": 31,
+ "latencyMs": 152,
  "live": true,
  "body": {
   "feed": {
@@ -16,7 +16,7 @@
     "_value": "MedlinePlus Connect"
    },
    "updated": {
-    "_value": "2026-12-01T01:49:43Z"
+    "_value": "2026-12-01T03:14:37Z"
    },
    "id": {
     "_value": ""
@@ -71,7 +71,7 @@
       "_value": "\u003cp\u003eMalaria is a serious disease caused by a parasite. You get it when an infected \u003ca href=\"https://medlineplus.gov/mosquitobites.html?utm_source=mplusconnect\"\u003emosquito\u003c/a\u003e bites you. Malaria is a major cause of death worldwide, but it is almost wiped out in the United States. The disease is mostly a problem in developing countries with warm climates. If you \u003ca href=\"https://medlineplus.gov/travelershealth.html?utm_source=mplusconnect\"\u003etravel\u003c/a\u003e to these countries, you are at risk. There are four different types of malaria caused by four related parasites. The most deadly type occurs in Africa south of the Sahara Desert.\u003c/p\u003e\n\n\u003cp\u003eMalaria symptoms include chills, flu-like symptoms, fever, vomiting, diarrhea, and jaundice. A blood test can diagnose it. It can be life-threatening. However, you can treat malaria with drugs. The type of drug depends on which kind of malaria you have and where you were infected.\u003c/p\u003e\n \n\u003cp\u003eMalaria can be prevented. When traveling to areas where malaria is found:\u003c/p\u003e\u003cul\u003e\n\u003cli\u003eSee your doctor for medicines that protect you \u003c/li\u003e\n\u003cli\u003eWear insect repellent with DEET \u003c/li\u003e\n\u003cli\u003eCover up\u003c/li\u003e\n\u003cli\u003eSleep under mosquito netting \u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp class=\"NLMattribution\"\u003e  Centers for Disease Control and Prevention\u003c/p\u003e"
      },
      "updated": {
-      "_value": "2026-12-01T01:49:43Z"
+      "_value": "2026-12-01T03:14:37Z"
      }
     }
    ]

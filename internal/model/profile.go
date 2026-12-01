@@ -63,6 +63,10 @@ type Assembly struct {
 	GCPercent    *float64 `json:"gcPercent"`  // derived: gc_count / atgc_count * 100, rounded to 0.01; nil = not available
 	GCReported   *float64 `json:"gcReported"` // NCBI's own field, rounded by NCBI to the nearest 0.5; nil = absent
 	Sequences    int      `json:"sequences"`  // chromosomes/segments reported by NCBI
+	// Organelles is how many organelle sequences (mitochondrion, apicoplast, ...) the assembly
+	// has. NCBI Datasets' total length leaves them out (verified against E-utilities: T. gondii's
+	// total differs by exactly its apicoplast), so the UI says so when this is above zero.
+	Organelles int `json:"organelles"`
 }
 
 // LevelCount is how many assemblies NCBI lists at one assembly level.

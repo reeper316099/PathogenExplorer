@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/11320/dataset_report?filters.assembly_source=refseq\u0026page_size=10",
- "recordedAt": "2026-12-01T01:49:11.866236Z",
+ "recordedAt": "2026-12-01T03:14:07.846145Z",
  "status": 200,
- "latencyMs": 229,
+ "latencyMs": 346,
  "live": true,
  "body": {
   "reports": [

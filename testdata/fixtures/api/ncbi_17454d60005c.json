@@ -2,9 +2,9 @@
  "source": "ncbi",
  "method": "GET",
  "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/562/dataset_report?filters.assembly_level=chromosome\u0026page_size=1\u0026returned_content=ASSM_ACC",
- "recordedAt": "2026-12-01T01:50:05.123205Z",
+ "recordedAt": "2026-12-01T03:15:00.801954Z",
  "status": 200,
- "latencyMs": 485,
+ "latencyMs": 331,
  "live": true,
  "body": {
   "reports": [
