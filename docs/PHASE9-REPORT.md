@@ -7,7 +7,7 @@
 | # | Deliverable | Where | Status |
 |---|---|---|---|
 | 1 | Full repo: lint-clean, typecheck-clean, tests passing, no TODOs or placeholder text in shipped code | whole repo | See "Final checks" below |
-| 2 | README: pitch, screenshots, download links (with `<your-username>/<your-repo>` placeholders), features, "How it works" diagram, honest science and safety, validation numbers, how to run, unsigned-app steps, security, limitations, "What I learned" TODO | [README.md](../README.md) | Done |
+| 2 | README: pitch, screenshots, download links (filled in with the real repo), features, "How it works" diagram, honest science and safety, validation numbers, how to run, unsigned-app steps, security, limitations, "What I learned" TODO | [README.md](../README.md) | Done |
 | 3 | ALGORITHMS.md: resolve and merge, coverage, search ranking and fuzzy matching, tree layout, seed generation, caching and rate limits | [ALGORITHMS.md](../ALGORITHMS.md) | Done in earlier phases. Phase 7's organelle and Wikidata-label rules added now |
 | 4 | DATA-SOURCES.md: every source with base URL, endpoints, licence (short quotes), attribution, rate limits, date accessed. The About page mirrors it | [DATA-SOURCES.md](../DATA-SOURCES.md) | Done. All 6 licence and policy links checked: HTTP 200 |
 | 5 | LICENSE (MIT) plus a statement that data and text belong to their providers | [LICENSE](../LICENSE) | Done |
@@ -40,7 +40,7 @@ pushed, and CI is green. They're listed so the process is complete.
 
 3. Open the repo's **Actions** tab and confirm the **CI** workflow passes.
 4. Replace the `<your-username>/<your-repo>` placeholders in `README.md` with your real repo path,
-   then commit and push.
+   then commit and push. (Done: they now point to `reeper316099/PathogenExplorer`.)
 5. Optional dress rehearsal (builds every installer, publishes nothing): **Actions → Release → Run
    workflow**, or
 
@@ -61,7 +61,7 @@ pushed, and CI is green. They're listed so the process is complete.
    ```
 
 8. Wait about 6 minutes, then open **Releases** on the repo page (or
-   `https://github.com/<your-username>/<your-repo>/releases/tag/v0.1.0`). The release holds:
+   `https://github.com/reeper316099/PathogenExplorer/releases/tag/v0.1.0`). The release holds:
    - `PathogenExplorer-v0.1.0-macos-universal.zip`
    - `PathogenExplorer-v0.1.0-windows-amd64-setup.exe` and `…-portable.exe`
    - `PathogenExplorer-v0.1.0-linux-x86_64.AppImage`, `…-linux-amd64.deb` and `…-linux-x86_64.rpm`

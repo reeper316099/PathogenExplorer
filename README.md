@@ -22,7 +22,7 @@ All screenshots, in light and dark: [docs/screenshots](docs/screenshots).
 
 ## Download
 
-Get the latest version from **[Releases](https://github.com/<your-username>/<your-repo>/releases/latest)**.
+Get the latest version from **[Releases](https://github.com/reeper316099/PathogenExplorer/releases/latest)**.
 
 | System | File |
 |---|---|
