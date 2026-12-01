@@ -1,0 +1,38 @@
+{
+ "name": "ncbi_names_tgondii",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/5811/name_report",
+ "params": {
+  "taxId": "5811"
+ },
+ "recordedAt": "2026-12-01T01:07:52.353509Z",
+ "status": 200,
+ "latencyMs": 243,
+ "bytes": 348,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "5811",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Toxoplasma gondii",
+      "authority": "(Nicolle & Manceaux, 1908)",
+      "basionym": {
+       "name": "Leishmania gondii",
+       "authority": "Nicolle & Manceaux, 1908"
+      }
+     },
+     "group_name": "apicomplexans",
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "5811"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "name": "ncbi_tax_sarscov2",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/2697049/dataset_report",
+ "params": {
+  "taxId": "2697049"
+ },
+ "recordedAt": "2026-12-01T01:07:03.783288Z",
+ "status": 200,
+ "latencyMs": 504,
+ "bytes": 1006,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 2697049,
+     "current_scientific_name": {
+      "name": "Severe acute respiratory syndrome coronavirus 2"
+     },
+     "group_name": "viruses",
+     "classification": {
+      "kingdom": {
+       "name": "Orthornavirae",
+       "id": 2732396
+      },
+      "phylum": {
+       "name": "Pisuviricota",
+       "id": 2732408
+      },
+      "class": {
+       "name": "Pisoniviricetes",
+       "id": 2732506
+      },
+      "order": {
+       "name": "Nidovirales",
+       "id": 76804
+      },
+      "family": {
+       "name": "Coronaviridae",
+       "id": 11118
+      },
+      "genus": {
+       "name": "Betacoronavirus",
+       "id": 694002
+      },
+      "species": {
+       "name": "Betacoronavirus pandemicum",
+       "id": 3418604
+      },
+      "realm": {
+       "name": "Riboviria",
+       "id": 2559587
+      },
+      "acellular_root": {
+       "name": "Viruses",
+       "id": 10239
+      }
+     },
+     "parents": [
+      1,
+      10239,
+      2559587,
+      2732396,
+      2732408,
+      2732506,
+      76804,
+      2499399,
+      11118,
+      2501931,
+      694002,
+      2509511,
+      3418604
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 12412
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 11
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 11
+      }
+     ],
+     "genomic_moltype": "ssRNA(+)",
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      }
+     }
+    },
+    "query": [
+     "2697049"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

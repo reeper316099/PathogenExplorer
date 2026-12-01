@@ -1,0 +1,119 @@
+{
+ "name": "wikidata_profile_tsolium",
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql (POST form)",
+ "params": {
+  "taxId": "6204"
+ },
+ "recordedAt": "2026-12-01T01:08:04.409649Z",
+ "status": 200,
+ "latencyMs": 196,
+ "bytes": 2261,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "item",
+    "itemLabel",
+    "enwiki",
+    "host",
+    "hostLabel",
+    "route",
+    "routeLabel",
+    "image",
+    "gram",
+    "gramLabel",
+    "diameter",
+    "diameterUnitLabel",
+    "disease",
+    "diseaseLabel",
+    "diseaseRoute",
+    "diseaseRouteLabel",
+    "site",
+    "siteLabel",
+    "icd10cm",
+    "medlineplus",
+    "vaccine",
+    "vaccineLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q565708"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Taenia_solium"
+     },
+     "host": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q787"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Taenia%20solium%20scolex.JPG"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5201216"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Taenia solium"
+     },
+     "hostLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "pig"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "cysticercosis cutis"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q565708"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Taenia_solium"
+     },
+     "host": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15978631"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Taenia%20solium%20scolex.JPG"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5201216"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Taenia solium"
+     },
+     "hostLabel": {
+      "type": "literal",
+      "value": "Q15978631"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "cysticercosis cutis"
+     }
+    }
+   ]
+  }
+ }
+}

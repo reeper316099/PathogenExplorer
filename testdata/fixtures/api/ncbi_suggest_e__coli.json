@@ -1,0 +1,141 @@
+{
+ "name": "ncbi_suggest_e__coli",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/e.%20coli",
+ "params": {
+  "query": "e. coli"
+ },
+ "recordedAt": "2026-12-01T01:08:20.474022Z",
+ "status": 200,
+ "latencyMs": 141,
+ "bytes": 2545,
+ "live": true,
+ "body": {
+  "sci_name_and_ids": [
+   {
+    "sci_name": "Escherichia phage vB_EcoS_FFH_1",
+    "tax_id": "1446489",
+    "matched_term": "E. coli O157:H7 phage vB_EcoS_FFH1",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage HY03",
+    "tax_id": "1654926",
+    "matched_term": "E. coli O157:H7 Bacteriophage HY03",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage HY01",
+    "tax_id": "1434323",
+    "matched_term": "E. coli O157:H7 Bacteriophage HY01",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage FFH2",
+    "tax_id": "1446490",
+    "matched_term": "E. coli O157:H7 phage vB_EcoM_FFH2",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage HY02",
+    "tax_id": "1527531",
+    "matched_term": "E. coli O157:H7 Bacteriophage HY02",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Enterovirus E",
+    "tax_id": "12064",
+    "matched_term": "Enterovirus E",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Hepatitis E virus",
+    "tax_id": "291484",
+    "matched_term": "Hepatitis E virus",
+    "rank": "SPECIES",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Human mastadenovirus E",
+    "tax_id": "130308",
+    "matched_term": "Human mastadenovirus E",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia coli O157:H7",
+    "tax_id": "83334",
+    "matched_term": "Escherichia coli O157:H7",
+    "group_name": "enterobacteria"
+   },
+   {
+    "sci_name": "Hyaloscypha bicolor E",
+    "tax_id": "1095630",
+    "matched_term": "Hyaloscypha bicolor E",
+    "rank": "STRAIN",
+    "group_name": "ascomycete fungi"
+   },
+   {
+    "sci_name": "Enterobacter hormaechei",
+    "tax_id": "158836",
+    "matched_term": "Enterobacter hormaechei",
+    "rank": "SPECIES",
+    "group_name": "enterobacteria"
+   },
+   {
+    "sci_name": "Enterobacter cloacae",
+    "tax_id": "550",
+    "matched_term": "Enterobacter cloacae",
+    "rank": "SPECIES",
+    "group_name": "enterobacteria"
+   },
+   {
+    "sci_name": "Enterovirus A",
+    "tax_id": "138948",
+    "matched_term": "Enterovirus A",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Enterovirus C",
+    "tax_id": "138950",
+    "matched_term": "Enterovirus C",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Emiliania huxleyi",
+    "tax_id": "2903",
+    "matched_term": "Emiliania huxleyi",
+    "rank": "SPECIES",
+    "group_name": "haptophytes"
+   },
+   {
+    "sci_name": "Enterobacter ludwigii",
+    "tax_id": "299767",
+    "matched_term": "Enterobacter ludwigii",
+    "rank": "SPECIES",
+    "group_name": "enterobacteria"
+   },
+   {
+    "sci_name": "Erwinia amylovora",
+    "tax_id": "552",
+    "matched_term": "Erwinia amylovora",
+    "rank": "SPECIES",
+    "group_name": "enterobacteria"
+   },
+   {
+    "sci_name": "Enterococcus lactis",
+    "tax_id": "357441",
+    "matched_term": "Enterococcus lactis",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Echinococcus granulosus",
+    "tax_id": "6210",
+    "matched_term": "Echinococcus granulosus",
+    "rank": "SPECIES",
+    "group_name": "flatworms"
+   }
+  ]
+ }
+}

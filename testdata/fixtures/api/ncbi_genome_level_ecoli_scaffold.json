@@ -1,0 +1,26 @@
+{
+ "name": "ncbi_genome_level_ecoli_scaffold",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/562/dataset_report?filters.assembly_level=scaffold&page_size=1&returned_content=ASSM_ACC",
+ "params": {
+  "level": "scaffold",
+  "taxId": "562"
+ },
+ "recordedAt": "2026-12-01T01:08:23.096884Z",
+ "status": 200,
+ "latencyMs": 219,
+ "bytes": 235,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCA_000308975.2",
+    "source_database": "SOURCE_DATABASE_GENBANK"
+   }
+  ],
+  "content_type": "ASSM_ACC",
+  "total_count": 46384,
+  "next_page_token": "eNrjMo1WMnU2jTAwNTC1tLQ0NzaxsDA0MDAwNrCwNDe1NLe0UNJRUHJ3doyHC-oZKcUCAEIAC5A"
+ }
+}

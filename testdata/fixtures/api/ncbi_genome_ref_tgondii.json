@@ -1,0 +1,159 @@
+{
+ "name": "ncbi_genome_ref_tgondii",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5811/dataset_report?filters.reference_only=true&page_size=10",
+ "params": {
+  "taxId": "5811"
+ },
+ "recordedAt": "2026-12-01T01:07:53.001337Z",
+ "status": 200,
+ "latencyMs": 383,
+ "bytes": 3578,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000006565.2",
+    "current_accession": "GCF_000006565.2",
+    "paired_accession": "GCA_000006565.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 508771,
+     "organism_name": "Toxoplasma gondii ME49",
+     "infraspecific_names": {
+      "strain": "ME49"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Chromosome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000006565.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by J. Craig Venter Institute",
+      "only_genbank": "3 unlocalized scaffolds on chromosome Api",
+      "only_refseq": "chromosome Pltd",
+      "refseq_genbank_are_different": true,
+      "differences": "Removed 3 unlocalized scaffolds on chromosome Api; Added chromosome Pltd"
+     },
+     "assembly_name": "TGA4",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA28893",
+         "title": "Toxoplasma gondii ME49"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA28893",
+     "release_date": "2013-08-02",
+     "submitter": "J. Craig Venter Institute",
+     "refseq_category": "reference genome",
+     "sequencing_tech": "454 GS FLX Titanium; Sanger",
+     "assembly_method": "Celera Assembler v. 1.92",
+     "biosample": {
+      "accession": "SAMN00255192",
+      "last_updated": "2015-02-12T11:20:47.210",
+      "publication_date": "2011-04-07T13:04:06.840",
+      "submission_date": "2011-04-07T13:04:06.610",
+      "sample_ids": [
+       {
+        "db": "JCVI",
+        "label": "Sample name",
+        "value": "1129283156990 Toxoplasma gondii ME49 strain TOXOPLASMAGONDII-RL-01-705 Sample"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS184342"
+       }
+      ],
+      "description": {
+       "title": "Generic sample from Toxoplasma gondii ME49",
+       "organism": {
+        "tax_id": 508771,
+        "organism_name": "Toxoplasma gondii ME49"
+       },
+       "comment": "Total DNA isolated from Toxoplasma gondii ME49 strain"
+      },
+      "owner": {
+       "name": "J. Craig Venter Institute"
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "ME49"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2012-11-01T20:43:47.237"
+      },
+      "strain": "ME49"
+     },
+     "blast_url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch&PROG_DEF=blastn&BLAST_SPEC=GDH_GCF_000006565.2",
+     "comments": "This work was supported by the National Institute of Allergy and Infectious Diseases (NIAID), Genome Sequencing Centers for Infectious Diseases (GSCID) program. This sequence record is co-owned by JCVI and EuPathDB. Additional Toxoplasma gondii resources are available at ToxoDB, http://toxodb.org/toxo/ and at JCVI, http://gsc.jcvi.org/projects/gsc/t_gondii/index.shtml."
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 14,
+     "total_sequence_length": "65633124",
+     "total_ungapped_length": "65430047",
+     "number_of_contigs": 2507,
+     "contig_n50": 1219553,
+     "contig_l50": 17,
+     "number_of_scaffolds": 2276,
+     "scaffold_n50": 4973582,
+     "scaffold_l50": 6,
+     "gaps_between_scaffolds_count": 13,
+     "number_of_component_sequences": 2507,
+     "atgc_count": "65430026",
+     "gc_count": "34222593",
+     "gc_percent": 52.5,
+     "genome_coverage": "26.55",
+     "number_of_organelles": 1
+    },
+    "organelle_info": [
+     {
+      "description": "Apicoplast",
+      "total_seq_length": "34996",
+      "submitter": "J. Craig Venter Institute"
+     }
+    ],
+    "additional_submitters": [
+     {
+      "genbank_accession": "U87145.2",
+      "refseq_accession": "NC_001799.1",
+      "chr_name": "Pltd",
+      "molecule_type": "Apicoplast",
+      "submitter": "Biology, University of Pennsylvania"
+     }
+    ],
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2023-04-03",
+     "stats": {
+      "gene_counts": {
+       "total": 8925,
+       "protein_coding": 8318,
+       "non_coding": 607
+      }
+     }
+    },
+    "wgs_info": {
+     "wgs_project_accession": "ABPA02",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/ABPA00000000.2",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/ABPA02"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

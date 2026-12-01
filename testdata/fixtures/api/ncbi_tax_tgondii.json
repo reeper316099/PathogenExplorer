@@ -1,0 +1,188 @@
+{
+ "name": "ncbi_tax_tgondii",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/5811/dataset_report",
+ "params": {
+  "taxId": "5811"
+ },
+ "recordedAt": "2026-12-01T01:07:51.513419Z",
+ "status": 200,
+ "latencyMs": 437,
+ "bytes": 1954,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 5811,
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Toxoplasma gondii",
+      "authority": "(Nicolle & Manceaux, 1908)",
+      "basionym": {
+       "name": "Leishmania gondii",
+       "authority": "Nicolle & Manceaux, 1908"
+      }
+     },
+     "group_name": "apicomplexans",
+     "classification": {
+      "phylum": {
+       "name": "Apicomplexa",
+       "id": 5794
+      },
+      "class": {
+       "name": "Conoidasida",
+       "id": 1280412
+      },
+      "order": {
+       "name": "Eucoccidiorida",
+       "id": 75739
+      },
+      "family": {
+       "name": "Sarcocystidae",
+       "id": 5809
+      },
+      "genus": {
+       "name": "Toxoplasma",
+       "id": 5810
+      },
+      "species": {
+       "name": "Toxoplasma gondii",
+       "id": 5811
+      },
+      "domain": {
+       "name": "Eukaryota",
+       "id": 2759
+      }
+     },
+     "parents": [
+      1,
+      131567,
+      2759,
+      2698737,
+      33630,
+      5794,
+      1280412,
+      5796,
+      75739,
+      423054,
+      5809,
+      5810
+     ],
+     "children": [
+      933077,
+      398031,
+      1209523,
+      1209525,
+      1208362,
+      1208361,
+      1073835,
+      1073830,
+      1080242,
+      1208868,
+      1208363,
+      1080241,
+      1130821,
+      943120,
+      1208454,
+      1208666,
+      943121,
+      1208380,
+      1208382,
+      1208369,
+      1073832,
+      1208384,
+      1073828,
+      1073837,
+      1073834,
+      1073829,
+      1208452,
+      935652,
+      1208367,
+      1208368,
+      1208370,
+      383379,
+      1073822,
+      1080348,
+      943119,
+      508771,
+      943118,
+      1208346,
+      1073827,
+      1073825,
+      1073826,
+      1208455,
+      1073836,
+      1208449,
+      1208453,
+      507601,
+      1208348,
+      1208344,
+      1204162,
+      1208381,
+      1130820,
+      1208338,
+      1208451,
+      943167,
+      1194599,
+      1074873,
+      1073824,
+      943122,
+      1080243,
+      1073833,
+      1208412,
+      1208371,
+      1208377,
+      1073831,
+      1208347,
+      1073823,
+      1074872
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 30
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 8925
+      },
+      {
+       "type": "COUNT_TYPE_tRNA",
+       "count": 183
+      },
+      {
+       "type": "COUNT_TYPE_rRNA",
+       "count": 424
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 8318
+      }
+     ],
+     "genomic_moltype": "dsDNA",
+     "current_scientific_name_is_formal": true,
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      },
+      "mitochondrial": {
+       "id": 4,
+       "name": "Mold Mitochondrial; Protozoan Mitochondrial; Coelenterate Mitochondrial; Mycoplasma; Spiroplasma"
+      },
+      "plastid": {
+       "id": 4,
+       "name": "Mold Mitochondrial; Protozoan Mitochondrial; Coelenterate Mitochondrial; Mycoplasma; Spiroplasma"
+      }
+     }
+    },
+    "query": [
+     "5811"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

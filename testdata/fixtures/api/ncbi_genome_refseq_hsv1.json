@@ -1,0 +1,79 @@
+{
+ "name": "ncbi_genome_refseq_hsv1",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10298/dataset_report?filters.assembly_source=refseq&page_size=10",
+ "params": {
+  "taxId": "10298"
+ },
+ "recordedAt": "2026-12-01T01:07:24.562038Z",
+ "status": 200,
+ "latencyMs": 337,
+ "bytes": 1445,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000859985.2",
+    "current_accession": "GCF_000859985.2",
+    "paired_accession": "GCA_000859985.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 10298,
+     "organism_name": "Human alphaherpesvirus 1",
+     "common_name": "Herpes simplex virus type 1",
+     "infraspecific_names": {
+      "strain": "17"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000859985.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by MRC - University of Glasgow Centre for Virus Research"
+     },
+     "assembly_name": "ViralProj15217",
+     "assembly_type": "haploid",
+     "release_date": "2011-10-19",
+     "submitter": "MRC - University of Glasgow Centre for Virus Research",
+     "sequencing_tech": "Illumina",
+     "assembly_method": "Maq v. 0.7.1"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "152222",
+     "total_ungapped_length": "152222",
+     "number_of_contigs": 1,
+     "contig_n50": 152222,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 152222,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "152222",
+     "gc_count": "103969",
+     "gc_percent": 68.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2018-08-13",
+     "stats": {
+      "gene_counts": {
+       "total": 79,
+       "protein_coding": 77,
+       "non_coding": 2
+      }
+     }
+    },
+    "type_material": {
+     "type_label": "TYPE_ICTV",
+     "type_display_text": "ICTV species exemplar"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

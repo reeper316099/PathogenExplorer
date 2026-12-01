@@ -1,0 +1,45 @@
+{
+ "name": "ncbi_names_influenzaa",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/11320/name_report",
+ "params": {
+  "taxId": "11320"
+ },
+ "recordedAt": "2026-12-01T01:07:13.957004Z",
+ "status": 200,
+ "latencyMs": 94,
+ "bytes": 675,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "11320",
+     "current_scientific_name": {
+      "name": "Influenza A virus",
+      "informal_names": [
+       "Influenza virus type A",
+       "Human Influenza A Virus",
+       "influenza A virus"
+      ]
+     },
+     "group_name": "viruses",
+     "other_common_names": [
+      "FLUAV"
+     ],
+     "citations": [
+      {
+       "full_citation": "The Influenza Virus Resource presents data obtained from the NIAID Influenza Genome Sequencing Project as well as from GenBank, combined with tools for flu sequence analysis. In addition, it provides links to other resources that contain flu sequences, publications and general information about flu viruses.",
+       "short_citation": "Influenza Virus Resource"
+      }
+     ]
+    },
+    "query": [
+     "11320"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

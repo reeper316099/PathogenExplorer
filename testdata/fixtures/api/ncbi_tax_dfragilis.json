@@ -1,0 +1,80 @@
+{
+ "name": "ncbi_tax_dfragilis",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/43352/dataset_report",
+ "params": {
+  "taxId": "43352"
+ },
+ "recordedAt": "2026-12-01T01:08:11.56634Z",
+ "status": 200,
+ "latencyMs": 312,
+ "bytes": 748,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 43352,
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Dientamoeba fragilis"
+     },
+     "group_name": "eukaryotes",
+     "classification": {
+      "phylum": {
+       "name": "Parabasalia",
+       "id": 5719
+      },
+      "order": {
+       "name": "Tritrichomonadida",
+       "id": 740972
+      },
+      "family": {
+       "name": "Dientamoebidae",
+       "id": 740973
+      },
+      "genus": {
+       "name": "Dientamoeba",
+       "id": 43351
+      },
+      "species": {
+       "name": "Dientamoeba fragilis",
+       "id": 43352
+      },
+      "domain": {
+       "name": "Eukaryota",
+       "id": 2759
+      }
+     },
+     "parents": [
+      1,
+      131567,
+      2759,
+      2611341,
+      5719,
+      740972,
+      740973,
+      43351
+     ],
+     "genomic_moltype": "dsDNA",
+     "current_scientific_name_is_formal": true,
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      },
+      "plastid": {
+       "id": 11,
+       "name": "Bacterial, Archaeal and Plant Plastid"
+      }
+     }
+    },
+    "query": [
+     "43352"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

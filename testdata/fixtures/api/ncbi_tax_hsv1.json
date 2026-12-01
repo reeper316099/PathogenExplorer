@@ -1,0 +1,127 @@
+{
+ "name": "ncbi_tax_hsv1",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/10298/dataset_report",
+ "params": {
+  "taxId": "10298"
+ },
+ "recordedAt": "2026-12-01T01:07:22.627723Z",
+ "status": 200,
+ "latencyMs": 247,
+ "bytes": 1192,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 10298,
+     "current_scientific_name": {
+      "name": "Human alphaherpesvirus 1"
+     },
+     "curator_common_name": "Herpes simplex virus type 1",
+     "group_name": "viruses",
+     "classification": {
+      "kingdom": {
+       "name": "Heunggongvirae",
+       "id": 2731360
+      },
+      "phylum": {
+       "name": "Peploviricota",
+       "id": 2731361
+      },
+      "class": {
+       "name": "Herviviricetes",
+       "id": 2731363
+      },
+      "order": {
+       "name": "Herpesvirales",
+       "id": 548681
+      },
+      "family": {
+       "name": "Orthoherpesviridae",
+       "id": 3044472
+      },
+      "genus": {
+       "name": "Simplexvirus",
+       "id": 10294
+      },
+      "species": {
+       "name": "Simplexvirus humanalpha1",
+       "id": 3050292
+      },
+      "realm": {
+       "name": "Duplodnaviria",
+       "id": 2731341
+      },
+      "acellular_root": {
+       "name": "Viruses",
+       "id": 10239
+      }
+     },
+     "parents": [
+      1,
+      10239,
+      2731341,
+      2731360,
+      2731361,
+      2731363,
+      548681,
+      3044472,
+      10293,
+      10294,
+      3050292
+     ],
+     "children": [
+      10309,
+      946522,
+      36346,
+      36345,
+      10308,
+      10307,
+      37107,
+      10306,
+      10305,
+      10303,
+      744249,
+      10304,
+      37106,
+      10302,
+      10301,
+      10300,
+      10299
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 107
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 79
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 77
+      },
+      {
+       "type": "COUNT_TYPE_ncRNA",
+       "count": 2
+      }
+     ],
+     "genomic_moltype": "dsDNA",
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      }
+     }
+    },
+    "query": [
+     "10298"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

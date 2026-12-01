@@ -1,0 +1,201 @@
+{
+ "name": "ncbi_names_cdifficile",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/1496/name_report",
+ "params": {
+  "taxId": "1496"
+ },
+ "recordedAt": "2026-12-01T01:06:59.296899Z",
+ "status": 200,
+ "latencyMs": 105,
+ "bytes": 4498,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "1496",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Clostridioides difficile",
+      "authority": "(Hall and O'Toole 1935) Lawson et al. 2016",
+      "curator_synonym": "Clostridium difficile",
+      "homotypic_synonyms": [
+       {
+        "name": "\"Peptoclostridium difficile\"",
+        "authority": "Yutin and Galperin 2013",
+        "notes": [
+         {
+          "name": "Effective Name",
+          "note": "This is an effectively published name.",
+          "note_classifier": "effective_name"
+         }
+        ]
+       },
+       {
+        "name": "Clostridium difficile",
+        "authority": "(Hall and O'Toole 1935) Prevot 1938 (Approved Lists 1980)",
+        "type_strains": [
+         {
+          "type_strain_name": "NCTC:11209",
+          "type_strain_id": "NCTC",
+          "bio_collection_id": "4372",
+          "bio_collection_name": "NCTC",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "NCIMB:10666",
+          "type_strain_id": "NCIMB",
+          "bio_collection_id": "4565",
+          "bio_collection_name": "NCIMB",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "BCCM/LMG:15861",
+          "type_strain_id": "BCCM/LMG",
+          "bio_collection_id": "4410",
+          "bio_collection_name": "BCCM/LMG",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "JCM:1296",
+          "type_strain_id": "JCM",
+          "bio_collection_id": "4496",
+          "bio_collection_name": "JCM",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "DSM:1296",
+          "type_strain_id": "DSM",
+          "bio_collection_id": "1989",
+          "bio_collection_name": "DSM",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "CIP:104282",
+          "type_strain_id": "CIP",
+          "bio_collection_id": "1982",
+          "bio_collection_name": "CIP",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "CCUG:4938",
+          "type_strain_id": "CCUG",
+          "bio_collection_id": "4296",
+          "bio_collection_name": "CCUG",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "BCRC:10642",
+          "type_strain_id": "BCRC",
+          "bio_collection_id": "4312",
+          "bio_collection_name": "BCRC",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "ATCC:9689",
+          "type_strain_id": "ATCC",
+          "bio_collection_id": "4278",
+          "bio_collection_name": "ATCC",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "CGMCC:1.2184",
+          "type_strain_id": "CGMCC",
+          "bio_collection_id": "4486",
+          "bio_collection_name": "CGMCC",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         }
+        ],
+        "basionym": {
+         "name": "\"Bacillus difficilis\"",
+         "authority": "Hall and O'Toole 1935",
+         "notes": [
+          {
+           "name": "Effective Name",
+           "note": "This is an effectively published name.",
+           "note_classifier": "effective_name"
+          }
+         ]
+        },
+        "publications": [
+         {
+          "name": "Skerman VBD et al. (1980)",
+          "citation": "Skerman, V.B.D., McGowan, V., and Sneath, P.H.A. \"Approved Lists of Bacterial Names.\" Intl. J. Syst. Bacteriol. (1980) 30(1):225-420."
+         }
+        ]
+       }
+      ],
+      "informal_names": [
+       "Clostridium sp. HMSC19D05"
+      ],
+      "publications": [
+       {
+        "name": "Validation List No. 171 (2016)",
+        "citation": "Validation List No. 171: \"List of new names and new combinations previously effectively, but not validly, published.\" Int. J. Syst. Evol. Microbiol. (2016) 66(9):3761-3764.",
+        "pmid": "27902176"
+       }
+      ]
+     },
+     "group_name": "firmicutes",
+     "citations": [
+      {
+       "full_citation": "Hall, I.C., and O'Toole, E. \"Intestinal flora in newborn infants with a description of a new pathogenic anaerobe, Bacillus difficilis.\" Am. J. Dis. Child. (1935) 49:390-402. [No PubMed record available.]",
+       "short_citation": "Hall IC & O'Toole E (1935)"
+      },
+      {
+       "full_citation": "Lawson, P.A., Citron, D.M., Tyrrell, K.L., and Finegold, S.M. \"Reclassification of Clostridium difficile as Clostridioides difficile (Hall and O'Toole 1935) Prevot 1938.\" Anaerobe (2016) 40:95-99.",
+       "short_citation": "Lawson PA et al. (2016)",
+       "pmid": "27370902"
+      },
+      {
+       "full_citation": "Prévot, A.R. \"Etudes de systematique bacterienne. IV. Critique de la conception actuelle du genre Clostridium.\" Ann. Inst. Pasteur (Paris) (1938) 61:72-91. [No PubMed record available.]",
+       "short_citation": "Prévot AR (1938b)"
+      },
+      {
+       "full_citation": "Yutin, N., and Galperin, M.Y. \"A genomic update on clostridial phylogeny: Gram-negative spore formers and other misplaced clostridia.\" Environ. Microbiol. (2013) 15(10):2631-2641.",
+       "short_citation": "Yutin N & Galperin MY (2013)",
+       "pmid": "23834245"
+      }
+     ],
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "1496"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

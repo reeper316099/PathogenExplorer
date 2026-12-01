@@ -1,0 +1,170 @@
+{
+ "name": "ncbi_genome_ref_alumbricoides",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6252/dataset_report?filters.reference_only=true&page_size=10",
+ "params": {
+  "taxId": "6252"
+ },
+ "recordedAt": "2026-12-01T01:07:58.123402Z",
+ "status": 200,
+ "latencyMs": 302,
+ "bytes": 3029,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCA_015227635.1",
+    "current_accession": "GCA_015227635.1",
+    "source_database": "SOURCE_DATABASE_GENBANK",
+    "organism": {
+     "tax_id": 6252,
+     "organism_name": "Ascaris lumbricoides",
+     "common_name": "common roundworm",
+     "infraspecific_names": {
+      "isolate": "Kenyan"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Scaffold",
+     "assembly_status": "current",
+     "assembly_name": "ALgV5",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA515325",
+         "title": "Ascaris lumbricoides isolate:Kenyan Genome sequencing and assembly"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA515325",
+     "release_date": "2020-11-04",
+     "submitter": "NIAID",
+     "refseq_category": "reference genome",
+     "sequencing_tech": "Illumina HiSeq",
+     "assembly_method": "BWA v. 0.7.15; PILON v. 1.22; SAMTOOLS v. 1.4",
+     "biosample": {
+      "accession": "SAMN10954212",
+      "last_updated": "2020-10-30T09:18:02.177",
+      "publication_date": "2020-10-30T00:00:00.000",
+      "submission_date": "2019-02-15T14:50:06.780",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "ALgV5"
+       }
+      ],
+      "description": {
+       "title": "Invertebrate sample from Ascaris lumbricoides",
+       "organism": {
+        "tax_id": 6252,
+        "organism_name": "Ascaris lumbricoides"
+       },
+       "comment": "Ascaris lumbricoides samples used to assemble genome"
+      },
+      "owner": {
+       "name": "NIAID",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Invertebrate"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA515325"
+       }
+      ],
+      "package": "Invertebrate.1.0",
+      "attributes": [
+       {
+        "name": "isolate",
+        "value": "Kenyan"
+       },
+       {
+        "name": "isolation_source",
+        "value": "stool"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "collection_date",
+        "value": "2014-03-25"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Kenya: Bungoma"
+       },
+       {
+        "name": "tissue",
+        "value": "intestinal"
+       },
+       {
+        "name": "collected_by",
+        "value": "London Centre for NTD Research"
+       },
+       {
+        "name": "dev_stage",
+        "value": "adult"
+       },
+       {
+        "name": "host_tissue_sampled",
+        "value": "Human Stool"
+       },
+       {
+        "name": "lat_lon",
+        "value": "0.5 N 34.6 E"
+       },
+       {
+        "name": "note",
+        "value": "This sample group is the combination of the 3 individual BioSamples: SAMN10755953, SAMN10755954, and SAMN10755955."
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2020-10-30T09:18:02.177"
+      },
+      "collected_by": "London Centre for NTD Research",
+      "collection_date": "2014-03-25",
+      "dev_stage": "adult",
+      "geo_loc_name": "Kenya: Bungoma",
+      "host": "Homo sapiens",
+      "isolate": "Kenyan",
+      "isolation_source": "stool",
+      "lat_lon": "0.5 N 34.6 E",
+      "tissue": "intestinal"
+     },
+     "blast_url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch&PROG_DEF=blastn&BLAST_SPEC=GDH_GCA_015227635.1"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "295967828",
+     "total_ungapped_length": "295025747",
+     "number_of_contigs": 1734,
+     "contig_n50": 331493,
+     "contig_l50": 259,
+     "number_of_scaffolds": 415,
+     "scaffold_n50": 4633382,
+     "scaffold_l50": 21,
+     "number_of_component_sequences": 415,
+     "atgc_count": "294989561",
+     "gc_count": "111460836",
+     "gc_percent": 38,
+     "genome_coverage": "28"
+    },
+    "wgs_info": {
+     "wgs_project_accession": "SMSY01",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/SMSY00000000.1",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/SMSY01"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

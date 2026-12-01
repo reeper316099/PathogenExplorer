@@ -1,0 +1,83 @@
+{
+ "name": "wikidata_profile_bsubtilis",
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql (POST form)",
+ "params": {
+  "taxId": "1423"
+ },
+ "recordedAt": "2026-12-01T01:08:09.3677Z",
+ "status": 200,
+ "latencyMs": 197,
+ "bytes": 1326,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "item",
+    "itemLabel",
+    "enwiki",
+    "host",
+    "hostLabel",
+    "route",
+    "routeLabel",
+    "image",
+    "gram",
+    "gramLabel",
+    "diameter",
+    "diameterUnitLabel",
+    "disease",
+    "diseaseLabel",
+    "diseaseRoute",
+    "diseaseRouteLabel",
+    "site",
+    "siteLabel",
+    "icd10cm",
+    "medlineplus",
+    "vaccine",
+    "vaccineLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131238"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Bacillus_subtilis"
+     },
+     "host": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23501"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Bacillus%20subtilis%20Gram.jpg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q857288"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bacillus subtilis"
+     },
+     "hostLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "tomato"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-positive bacteria"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1846 @@
+{
+ "name": "ncbi_genome_refseq_mtb",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1773/dataset_report?filters.assembly_source=refseq&page_size=10",
+ "params": {
+  "taxId": "1773"
+ },
+ "recordedAt": "2026-12-01T01:06:55.78477Z",
+ "status": 200,
+ "latencyMs": 288,
+ "bytes": 39191,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000195955.2",
+    "current_accession": "GCF_000195955.2",
+    "paired_accession": "GCA_000195955.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 83332,
+     "organism_name": "Mycobacterium tuberculosis H37Rv",
+     "infraspecific_names": {
+      "strain": "H37Rv"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000195955.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Sanger Institute"
+     },
+     "assembly_name": "ASM19595v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA224",
+         "title": "Causative agent of tuberculosis."
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA224",
+     "release_date": "2013-02-01",
+     "submitter": "Sanger Institute",
+     "refseq_category": "reference genome",
+     "biosample": {
+      "accession": "SAMEA3138326",
+      "last_updated": "2019-04-18T11:07:32.727",
+      "publication_date": "2014-11-20T00:00:00.000",
+      "submission_date": "2014-11-21T08:58:35.217",
+      "sample_ids": [
+       {
+        "db": "SRA",
+        "value": "ERS610261"
+       }
+      ],
+      "description": {
+       "title": "GCA_000195955",
+       "organism": {
+        "tax_id": 83332,
+        "organism_name": "Mycobacterium tuberculosis H37Rv"
+       }
+      },
+      "owner": {
+       "name": "EBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "Alias",
+        "value": "GCA_000195955"
+       },
+       {
+        "name": "Broker name",
+        "value": "European Nucleotide Archive"
+       },
+       {
+        "name": "ENA checklist",
+        "value": "ERC000011"
+       },
+       {
+        "name": "INSDC center alias",
+        "value": "EBI"
+       },
+       {
+        "name": "INSDC center name",
+        "value": "European Bioinformatics Institute"
+       },
+       {
+        "name": "INSDC first public",
+        "value": "2014-11-20T12:20:15Z"
+       },
+       {
+        "name": "INSDC last update",
+        "value": "2014-11-20T11:47:21Z"
+       },
+       {
+        "name": "INSDC status",
+        "value": "public"
+       },
+       {
+        "name": "SRA accession",
+        "value": "ERS610261"
+       },
+       {
+        "name": "sample_name",
+        "value": "ERS610261"
+       },
+       {
+        "name": "Title",
+        "value": "BioSample entry for genome collection GCA_000195955"
+       },
+       {
+        "name": "strain",
+        "value": "H37Rv"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Mycobacterium tuberculosis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-11-21T08:58:35.217"
+      },
+      "sample_name": "ERS610261",
+      "strain": "H37Rv"
+     },
+     "comments": "Note:\nThis annotation is from the TubercuList website, Release 26, Dec 2012 (URL: http://tuberculist.epfl.ch) (email: tuberculist@epfl.ch)"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4411532",
+     "total_ungapped_length": "4411532",
+     "number_of_contigs": 1,
+     "contig_n50": 4411532,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4411532,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4411532",
+     "gc_count": "2894612",
+     "gc_percent": 65.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2017-12-14",
+     "stats": {
+      "gene_counts": {
+       "total": 4008,
+       "protein_coding": 3906,
+       "non_coding": 70,
+       "pseudogene": 30,
+       "other": 2
+      }
+     }
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 97.78,
+     "contamination": 0.37,
+     "completeness_percentile": 94.0513
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis H37Rv",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_000277735.2",
+    "current_accession": "GCF_000277735.2",
+    "paired_accession": "GCA_000277735.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 83332,
+     "organism_name": "Mycobacterium tuberculosis H37Rv",
+     "infraspecific_names": {
+      "strain": "H37Rv"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000277735.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by The Broad Institute"
+     },
+     "assembly_name": "ASM27773v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA37301",
+         "title": "Mycobacterium tuberculosis H37Rv genome sequencing"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA37301",
+     "release_date": "2013-11-26",
+     "submitter": "The Broad Institute",
+     "sequencing_tech": "454/Sanger/Illumina",
+     "assembly_method": "Newbler v. 2.1-PreRelease-4/28/2009",
+     "biosample": {
+      "accession": "SAMN03081436",
+      "last_updated": "2019-06-20T17:06:45.368",
+      "publication_date": "2014-09-26T00:00:00.000",
+      "submission_date": "2014-09-26T10:50:52.703",
+      "sample_ids": [
+       {
+        "db": "GenBank",
+        "value": "gb|CP003248.2"
+       }
+      ],
+      "description": {
+       "title": "Sample from Mycobacterium tuberculosis H37Rv",
+       "organism": {
+        "tax_id": 83332,
+        "organism_name": "Mycobacterium tuberculosis H37Rv"
+       }
+      },
+      "owner": {
+       "name": "Broad Institute of MIT and Harvard"
+      },
+      "models": [
+       "Generic"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA37301"
+       }
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "H37Rv"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Mycobacterium tuberculosis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-09-26T10:50:52.703"
+      },
+      "strain": "H37Rv"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4411709",
+     "total_ungapped_length": "4411709",
+     "number_of_contigs": 1,
+     "contig_n50": 4411709,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4411709,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4411709",
+     "gc_count": "2894785",
+     "gc_percent": 65.5
+    },
+    "annotation_info": {
+     "name": "GCF_000277735.2-RS_2025_06_29",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-29",
+     "stats": {
+      "gene_counts": {
+       "total": 4161,
+       "protein_coding": 3947,
+       "non_coding": 51,
+       "pseudogene": 163
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.78,
+     "contamination": 0.37,
+     "completeness_percentile": 94.0513
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis H37Rv",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000195955.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000195955.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_061390545.1",
+    "current_accession": "GCF_061390545.1",
+    "paired_accession": "GCA_061390545.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1773,
+     "organism_name": "Mycobacterium tuberculosis",
+     "infraspecific_names": {
+      "strain": "CT2018-00085"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_061390545.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM6139054v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA1010209",
+         "title": "Defining the Mycobacterium tuberculosis Pangenome and Suggestions for a New Composite Reference Sequence"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA1010209",
+     "release_date": "2026-09-18",
+     "submitter": "Rutgers NJMS",
+     "sequencing_tech": "Oxford Nanopore MinION",
+     "assembly_method": "Bact-builder v. 1.1.1",
+     "biosample": {
+      "accession": "SAMN37183572",
+      "last_updated": "2026-09-02T00:19:35.490",
+      "publication_date": "2025-12-31T00:00:00.000",
+      "submission_date": "2023-08-29T13:45:04.180",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "BCCM_085"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS18732643"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Mycobacterium tuberculosis",
+       "organism": {
+        "tax_id": 1773,
+        "organism_name": "Mycobacterium tuberculosis"
+       }
+      },
+      "owner": {
+       "name": "Rutgers NJMS",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA1010209"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "isolation_source",
+        "value": "Belgian Coordinated Collections of Microorganisms"
+       },
+       {
+        "name": "collection_date",
+        "value": "not applicable"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "China"
+       },
+       {
+        "name": "sample_type",
+        "value": "cell culture"
+       },
+       {
+        "name": "isolate",
+        "value": "missing"
+       },
+       {
+        "name": "strain",
+        "value": "CT2018-00085"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2025-12-31T00:50:53.593"
+      },
+      "collection_date": "not applicable",
+      "geo_loc_name": "China",
+      "isolate": "missing",
+      "isolation_source": "Belgian Coordinated Collections of Microorganisms",
+      "strain": "CT2018-00085"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4640384",
+     "total_ungapped_length": "4640384",
+     "number_of_contigs": 1,
+     "contig_n50": 4640384,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4640384,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4640384",
+     "gc_count": "3044496",
+     "gc_percent": 65.5,
+     "genome_coverage": "100"
+    },
+    "annotation_info": {
+     "name": "GCF_061390545.1-RS_2026_09_19",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-09-19",
+     "stats": {
+      "gene_counts": {
+       "total": 4406,
+       "protein_coding": 4045,
+       "non_coding": 52,
+       "pseudogene": 309
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.11"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.64,
+     "contamination": 0.68,
+     "completeness_percentile": 78.4241
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.9,
+      "assembly_coverage": 94.18,
+      "type_assembly_coverage": 99.06
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.9,
+      "assembly_coverage": 94.18,
+      "type_assembly_coverage": 99.06
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_030566675.1",
+    "current_accession": "GCF_030566675.1",
+    "paired_accession": "GCA_030566675.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1773,
+     "organism_name": "Mycobacterium tuberculosis",
+     "infraspecific_names": {
+      "strain": "MTb-Oman-3215873"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_030566675.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM3056667v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA994284",
+         "title": "CPHL-NTRL-Oman MTB project 2021"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA994284",
+     "release_date": "2023-08-01",
+     "submitter": "Ministry of Health",
+     "sequencing_tech": "IonTorrent",
+     "assembly_method": "Bionumeric 8.1 v. 8.1",
+     "biosample": {
+      "accession": "SAMN36419410",
+      "last_updated": "2023-07-25T12:20:00.105",
+      "publication_date": "2023-07-13T00:00:00.000",
+      "submission_date": "2023-07-13T02:34:06.623",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "66"
+       }
+      ],
+      "description": {
+       "title": "MTb-Oman-3215873",
+       "organism": {
+        "tax_id": 1773,
+        "organism_name": "Mycobacterium tuberculosis"
+       }
+      },
+      "owner": {
+       "name": "Ministry of Health",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA994284"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "collected_by",
+        "value": "CPHL"
+       },
+       {
+        "name": "collection_date",
+        "value": "2021"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Oman"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "Tuberculosis"
+       },
+       {
+        "name": "isolation_source",
+        "value": "sputum"
+       },
+       {
+        "name": "lat_lon",
+        "value": "21.4735 N 55.9754 E"
+       },
+       {
+        "name": "isolate",
+        "value": "missing"
+       },
+       {
+        "name": "strain",
+        "value": "MTb-Oman-3215873"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2023-07-13T13:27:27.483"
+      },
+      "collected_by": "CPHL",
+      "collection_date": "2021",
+      "geo_loc_name": "Oman",
+      "host": "Homo sapiens",
+      "host_disease": "Tuberculosis",
+      "isolate": "missing",
+      "isolation_source": "sputum",
+      "lat_lon": "21.4735 N 55.9754 E",
+      "strain": "MTb-Oman-3215873"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4516435",
+     "total_ungapped_length": "4516435",
+     "number_of_contigs": 1,
+     "contig_n50": 4516435,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4516435,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4516435",
+     "gc_count": "2948741",
+     "gc_percent": 65.5,
+     "genome_coverage": "20"
+    },
+    "annotation_info": {
+     "name": "GCF_030566675.1-RS_2025_08_18",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-08-18",
+     "stats": {
+      "gene_counts": {
+       "total": 4500,
+       "protein_coding": 3983,
+       "non_coding": 51,
+       "pseudogene": 466
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 95.66,
+     "contamination": 0.74,
+     "completeness_percentile": 6.7882
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.9,
+      "assembly_coverage": 95.18,
+      "type_assembly_coverage": 97.44
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.9,
+      "assembly_coverage": 95.18,
+      "type_assembly_coverage": 97.44
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_963525475.1",
+    "current_accession": "GCF_963525475.1",
+    "paired_accession": "GCA_963525475.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1773,
+     "organism_name": "Mycobacterium tuberculosis",
+     "infraspecific_names": {
+      "isolate": "GReAT_CRyPTIC_Unmapped_H37Rv"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_963525475.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Seoul National University"
+     },
+     "assembly_name": "MtbRf",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJEB66375",
+         "title": "This study presents a comprehensive pan-lineage reference genome, termed \"MtbRf\", derived from a wide array of Mycobacterium tuberculosis lineages. MtbRf seeks to bridge the current bioinformatics gap in molecular drug susceptibility testing (molDST-WGS) by providing a more inclusive and accurate genetic reference."
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJEB66375",
+     "release_date": "2023-09-30",
+     "submitter": "Seoul National University",
+     "sequencing_tech": "Illumina MiSeq",
+     "assembly_method": "MEGAHIT",
+     "biosample": {
+      "accession": "SAMEA114443862",
+      "last_updated": "2023-09-28T04:55:30.000",
+      "publication_date": "2023-09-28T00:00:00.000",
+      "submission_date": "2023-09-29T08:16:40.310",
+      "sample_ids": [
+       {
+        "db": "SRA",
+        "value": "ERS16431646"
+       }
+      ],
+      "description": {
+       "title": "Combined Unmapped Reads from GReAT and CRyPTIC Consortia for Mycobacterium tuberculosis",
+       "organism": {
+        "tax_id": 1773,
+        "organism_name": "Mycobacterium tuberculosis"
+       },
+       "comment": "This sample comprises reads from the GReAT and CRyPTIC consortia that were not mapped to the H37Rv reference. These pre-assembled reads provide insights into the genomic regions not covered by the standard H37Rv reference, underscoring the genetic diversity and lineage discrepancies in MTB."
+      },
+      "owner": {
+       "name": "EBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "ENA-CHECKLIST",
+        "value": "ERC000011"
+       },
+       {
+        "name": "INSDC center name",
+        "value": "Seoul National University"
+       },
+       {
+        "name": "Submitter Id",
+        "value": "GReAT_CRyPTIC_Unmapped_H37Rv"
+       },
+       {
+        "name": "collection_date",
+        "value": "2002/2020"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "not applicable"
+       },
+       {
+        "name": "sample_name",
+        "value": "GReAT_CRyPTIC_Unmapped_H37Rv"
+       },
+       {
+        "name": "scientific_name",
+        "value": "Mycobacterium tuberculosis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2023-09-30T08:14:56.793"
+      },
+      "collection_date": "2002/2020",
+      "geo_loc_name": "not applicable",
+      "sample_name": "GReAT_CRyPTIC_Unmapped_H37Rv"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4469156",
+     "total_ungapped_length": "4469156",
+     "number_of_contigs": 1,
+     "contig_n50": 4469156,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4469156,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4469156",
+     "gc_count": "2931818",
+     "gc_percent": 65.5,
+     "genome_coverage": "100"
+    },
+    "annotation_info": {
+     "name": "GCF_963525475.1-RS_2026_02_22",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-02-22",
+     "stats": {
+      "gene_counts": {
+       "total": 4204,
+       "protein_coding": 3985,
+       "non_coding": 51,
+       "pseudogene": 168
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.78,
+     "contamination": 0.37,
+     "completeness_percentile": 94.0513
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.71,
+      "type_assembly_coverage": 100
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.71,
+      "type_assembly_coverage": 100
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_017901095.1",
+    "current_accession": "GCF_017901095.1",
+    "paired_accession": "GCA_017901095.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1773,
+     "organism_name": "Mycobacterium tuberculosis",
+     "infraspecific_names": {
+      "strain": "CG24"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_017901095.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM1790109v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA718842",
+         "title": "Sequencing of Mycobacterium tuberculosis phage-resistant strains"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA718842",
+     "release_date": "2021-04-12",
+     "submitter": "Pittsburgh Bacteriophage Institute",
+     "sequencing_tech": "Illumina MiSeq",
+     "assembly_method": "Unicycler v. 0.4.0; Consed v. 25",
+     "biosample": {
+      "accession": "SAMN18576182",
+      "last_updated": "2021-04-05T13:22:17.331",
+      "publication_date": "2021-03-31T00:00:00.000",
+      "submission_date": "2021-03-31T13:12:07.380",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Mycobacterium tuberculosis CG24"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Mycobacterium tuberculosis",
+       "organism": {
+        "tax_id": 1773,
+        "organism_name": "Mycobacterium tuberculosis"
+       }
+      },
+      "owner": {
+       "name": "University of Pittsburgh",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA718842"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "CG24"
+       },
+       {
+        "name": "collected_by",
+        "value": "Carlos A. Guerrero-Bustamante"
+       },
+       {
+        "name": "collection_date",
+        "value": "2020"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "USA: Pittsburgh, PA"
+       },
+       {
+        "name": "sample_type",
+        "value": "Lab mutant"
+       },
+       {
+        "name": "isolation_source",
+        "value": "Lab mutant"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2021-04-04T14:51:09.528"
+      },
+      "collected_by": "Carlos A. Guerrero-Bustamante",
+      "collection_date": "2020",
+      "geo_loc_name": "USA: Pittsburgh, PA",
+      "isolation_source": "Lab mutant",
+      "strain": "CG24"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4459449",
+     "total_ungapped_length": "4459449",
+     "number_of_contigs": 1,
+     "contig_n50": 4459449,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4459449,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4459449",
+     "gc_count": "2925443",
+     "gc_percent": 65.5,
+     "genome_coverage": "111"
+    },
+    "annotation_info": {
+     "name": "GCF_017901095.1-RS_2025_02_14",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-02-14",
+     "stats": {
+      "gene_counts": {
+       "total": 4231,
+       "protein_coding": 4010,
+       "non_coding": 55,
+       "pseudogene": 166
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.9"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.78,
+     "contamination": 0.8,
+     "completeness_percentile": 94.0513
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.91,
+      "type_assembly_coverage": 99.98
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.91,
+      "type_assembly_coverage": 99.98
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_030566105.1",
+    "current_accession": "GCF_030566105.1",
+    "paired_accession": "GCA_030566105.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1773,
+     "organism_name": "Mycobacterium tuberculosis",
+     "infraspecific_names": {
+      "strain": "MTb-Oman-3216462"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_030566105.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM3056610v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA994284",
+         "title": "CPHL-NTRL-Oman MTB project 2021"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA994284",
+     "release_date": "2023-08-01",
+     "submitter": "Ministry of Health",
+     "sequencing_tech": "IonTorrent",
+     "assembly_method": "Bionumeric 8.1 v. 8.1",
+     "biosample": {
+      "accession": "SAMN36419413",
+      "last_updated": "2023-07-25T12:20:00.132",
+      "publication_date": "2023-07-13T00:00:00.000",
+      "submission_date": "2023-07-13T02:34:06.650",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "69"
+       }
+      ],
+      "description": {
+       "title": "MTb-Oman-3216462",
+       "organism": {
+        "tax_id": 1773,
+        "organism_name": "Mycobacterium tuberculosis"
+       }
+      },
+      "owner": {
+       "name": "Ministry of Health",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA994284"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "collected_by",
+        "value": "CPHL"
+       },
+       {
+        "name": "collection_date",
+        "value": "2021"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Oman"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "Tuberculosis"
+       },
+       {
+        "name": "isolation_source",
+        "value": "sputum"
+       },
+       {
+        "name": "lat_lon",
+        "value": "21.4735 N 55.9754 E"
+       },
+       {
+        "name": "isolate",
+        "value": "missing"
+       },
+       {
+        "name": "strain",
+        "value": "MTb-Oman-3216462"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2023-07-13T13:27:27.529"
+      },
+      "collected_by": "CPHL",
+      "collection_date": "2021",
+      "geo_loc_name": "Oman",
+      "host": "Homo sapiens",
+      "host_disease": "Tuberculosis",
+      "isolate": "missing",
+      "isolation_source": "sputum",
+      "lat_lon": "21.4735 N 55.9754 E",
+      "strain": "MTb-Oman-3216462"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4459087",
+     "total_ungapped_length": "4459087",
+     "number_of_contigs": 1,
+     "contig_n50": 4459087,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4459087,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4459087",
+     "gc_count": "2908002",
+     "gc_percent": 65,
+     "genome_coverage": "20"
+    },
+    "annotation_info": {
+     "name": "GCF_030566105.1-RS_2025_08_18",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-08-18",
+     "stats": {
+      "gene_counts": {
+       "total": 4515,
+       "protein_coding": 3964,
+       "non_coding": 51,
+       "pseudogene": 500
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 96.7,
+     "contamination": 1.27,
+     "completeness_percentile": 14.2
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000195955.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.96,
+      "assembly_coverage": 95.61,
+      "type_assembly_coverage": 96.64
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000195955.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.96,
+      "assembly_coverage": 95.61,
+      "type_assembly_coverage": 96.64
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_033124885.1",
+    "current_accession": "GCF_033124885.1",
+    "paired_accession": "GCA_033124885.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1773,
+     "organism_name": "Mycobacterium tuberculosis",
+     "infraspecific_names": {
+      "strain": "MTBCR170027"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_033124885.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM3312488v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA833906",
+         "title": "Mycobacterium tuberculosis Genome sequencing and assembly (HAP2)"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA833906",
+     "release_date": "2023-10-30",
+     "submitter": "Medical Life Sciences Institute",
+     "sequencing_tech": "Illumina NextSeq; PacBio",
+     "assembly_method": "Flye v. 2.9; Minimap2 v. 2.24; Pilon v. 1.24",
+     "biosample": {
+      "accession": "SAMN28021337",
+      "last_updated": "2022-05-05T07:58:19.464",
+      "publication_date": "2022-05-02T00:00:00.000",
+      "submission_date": "2022-05-02T00:29:04.580",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "MTBCR170027"
+       }
+      ],
+      "description": {
+       "title": "Mycobacterium tuberculosis, sublineage 1.2.2.2 (EAI2_NTB), MTBCR170027",
+       "organism": {
+        "tax_id": 1773,
+        "organism_name": "Mycobacterium tuberculosis"
+       }
+      },
+      "owner": {
+       "name": "Medical Life Sciences Institute",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA833906"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "subsrc_note",
+        "value": "Lineage1"
+       },
+       {
+        "name": "isolate",
+        "value": "missing"
+       },
+       {
+        "name": "collected_by",
+        "value": "Medical Life Sciences Institute (MLSI),Department of Medical Sciences (DMSc)"
+       },
+       {
+        "name": "collection_date",
+        "value": "2017-05-05"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Thailand: Chiang Rai province"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "Pulmonary TB"
+       },
+       {
+        "name": "isolation_source",
+        "value": "sputum"
+       },
+       {
+        "name": "lat_lon",
+        "value": "19.9105 N 99.8406 E"
+       },
+       {
+        "name": "genotype",
+        "value": "L1.2.2.2"
+       },
+       {
+        "name": "host_age",
+        "value": "34"
+       },
+       {
+        "name": "host_disease_outcome",
+        "value": "Cure"
+       },
+       {
+        "name": "host_sex",
+        "value": "male"
+       },
+       {
+        "name": "strain",
+        "value": "MTBCR170027"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2022-05-02T00:29:04.580"
+      },
+      "collected_by": "Medical Life Sciences Institute (MLSI),Department of Medical Sciences (DMSc)",
+      "collection_date": "2017-05-05",
+      "geo_loc_name": "Thailand: Chiang Rai province",
+      "host": "Homo sapiens",
+      "host_disease": "Pulmonary TB",
+      "isolate": "missing",
+      "isolation_source": "sputum",
+      "lat_lon": "19.9105 N 99.8406 E",
+      "strain": "MTBCR170027"
+     },
+     "comments": "Bacteria and source DNA available from Medical Life Sciences Institute (MLSI),Department of Medical Sciences (DMSc) Thailand\nThe annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4456234",
+     "total_ungapped_length": "4456234",
+     "number_of_contigs": 1,
+     "contig_n50": 4456234,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4456234,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4456234",
+     "gc_count": "2923107",
+     "gc_percent": 65.5,
+     "genome_coverage": "257"
+    },
+    "annotation_info": {
+     "name": "GCF_033124885.1-RS_2025_01_15",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-01-15",
+     "stats": {
+      "gene_counts": {
+       "total": 4189,
+       "protein_coding": 3905,
+       "non_coding": 51,
+       "pseudogene": 233
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.9"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.57,
+     "contamination": 0.37,
+     "completeness_percentile": 72.8952
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.86,
+      "assembly_coverage": 98.58,
+      "type_assembly_coverage": 99.57
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.86,
+      "assembly_coverage": 98.58,
+      "type_assembly_coverage": 99.57
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_014899985.1",
+    "current_accession": "GCF_014899985.1",
+    "paired_accession": "GCA_014899985.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1773,
+     "organism_name": "Mycobacterium tuberculosis",
+     "infraspecific_names": {
+      "strain": "3-0096P6C4"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_014899985.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM1489998v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA555636",
+         "title": "Mycobacterium tuberculosis reference-quality clinical genomes"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA555636",
+     "release_date": "2020-10-20",
+     "submitter": "San Diego State University",
+     "sequencing_tech": "PacBio RSII",
+     "assembly_method": "HGAP v. 2",
+     "biosample": {
+      "accession": "SAMN12325240",
+      "last_updated": "2020-10-21T18:38:38.180",
+      "publication_date": "2020-10-21T18:38:38.180",
+      "submission_date": "2019-07-19T20:31:04.923",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "3-0096P6C4"
+       }
+      ],
+      "description": {
+       "title": "Pathogen: clinical or host-associated sample from Mycobacterium tuberculosis",
+       "organism": {
+        "tax_id": 1773,
+        "organism_name": "Mycobacterium tuberculosis"
+       }
+      },
+      "owner": {
+       "name": "San Diego State University",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA555636"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "collected_by",
+        "value": "Tropical Disease Foundation"
+       },
+       {
+        "name": "collection_date",
+        "value": "missing"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Philippines"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "tuberculosis"
+       },
+       {
+        "name": "isolation_source",
+        "value": "lung"
+       },
+       {
+        "name": "lat_lon",
+        "value": "missing"
+       },
+       {
+        "name": "strain",
+        "value": "3-0096P6C4"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2020-10-21T18:38:38.180"
+      },
+      "collected_by": "Tropical Disease Foundation",
+      "collection_date": "missing",
+      "geo_loc_name": "Philippines",
+      "host": "Homo sapiens",
+      "host_disease": "tuberculosis",
+      "isolation_source": "lung",
+      "lat_lon": "missing",
+      "strain": "3-0096P6C4"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4450340",
+     "total_ungapped_length": "4450340",
+     "number_of_contigs": 1,
+     "contig_n50": 4450340,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4450340,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4450340",
+     "gc_count": "2919634",
+     "gc_percent": 65.5,
+     "genome_coverage": "92"
+    },
+    "annotation_info": {
+     "name": "GCF_014899985.1-RS_2025_02_10",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-02-10",
+     "stats": {
+      "gene_counts": {
+       "total": 4185,
+       "protein_coding": 3925,
+       "non_coding": 51,
+       "pseudogene": 209
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.9"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.78,
+     "contamination": 0.37,
+     "completeness_percentile": 94.0513
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.88,
+      "assembly_coverage": 98.63,
+      "type_assembly_coverage": 99.5
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.88,
+      "assembly_coverage": 98.63,
+      "type_assembly_coverage": 99.5
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_040208995.1",
+    "current_accession": "GCF_040208995.1",
+    "paired_accession": "GCA_040208995.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1773,
+     "organism_name": "Mycobacterium tuberculosis",
+     "infraspecific_names": {
+      "strain": "H-19-0008"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_040208995.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM4020899v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA1113402",
+         "title": "Using Host-Responses and Pathogen Genomics to Improve Diagnostics for Tuberculosis in the Philippines"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA1113402",
+     "release_date": "2024-06-17",
+     "submitter": "Research Institute for Tropical Medicine",
+     "sequencing_tech": "Oxford Nanopore MinION; Illumina MiSeq",
+     "assembly_method": "Flye (long-read polishing using medaka, short-read polishing using polypolish and POLCA) v. 2.9.3",
+     "biosample": {
+      "accession": "SAMN41453947",
+      "last_updated": "2024-05-30T07:24:00.810",
+      "publication_date": "2024-05-20T00:00:00.000",
+      "submission_date": "2024-05-20T03:08:05.740",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "H-19-0008"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS21342947"
+       }
+      ],
+      "description": {
+       "title": "Pathogen: clinical or host-associated sample from Mycobacterium tuberculosis",
+       "organism": {
+        "tax_id": 1773,
+        "organism_name": "Mycobacterium tuberculosis"
+       }
+      },
+      "owner": {
+       "name": "Research Institute for Tropical Medicine",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA1113402"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "H-19-0008"
+       },
+       {
+        "name": "collected_by",
+        "value": "RITM TB DOTS Center"
+       },
+       {
+        "name": "collection_date",
+        "value": "2019-08-06"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Philippines"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "Tuberculosis"
+       },
+       {
+        "name": "isolation_source",
+        "value": "sputum"
+       },
+       {
+        "name": "lat_lon",
+        "value": "14.4100 N 121.0447 E"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2024-05-20T03:08:05.743"
+      },
+      "collected_by": "RITM TB DOTS Center",
+      "collection_date": "2019-08-06",
+      "geo_loc_name": "Philippines",
+      "host": "Homo sapiens",
+      "host_disease": "Tuberculosis",
+      "isolation_source": "sputum",
+      "lat_lon": "14.4100 N 121.0447 E",
+      "strain": "H-19-0008"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4448271",
+     "total_ungapped_length": "4448271",
+     "number_of_contigs": 1,
+     "contig_n50": 4448271,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4448271,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4448271",
+     "gc_count": "2918047",
+     "gc_percent": 65.5,
+     "genome_coverage": "208.6"
+    },
+    "annotation_info": {
+     "name": "GCF_040208995.1-RS_2025_06_27",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-27",
+     "stats": {
+      "gene_counts": {
+       "total": 4189,
+       "protein_coding": 3926,
+       "non_coding": 51,
+       "pseudogene": 212
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.78,
+     "contamination": 0.37,
+     "completeness_percentile": 94.0513
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000195955.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.87,
+      "assembly_coverage": 98.64,
+      "type_assembly_coverage": 99.46
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000195955.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.87,
+      "assembly_coverage": 98.64,
+      "type_assembly_coverage": 99.46
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 7600,
+  "next_page_token": "eNrjMo1WMnU2jDA0NrS0tDQ1NTU0N7IwMDEwMrAAci0tLC2UdBSU3J3d4uGCeoZKsQBB-QuY"
+ }
+}

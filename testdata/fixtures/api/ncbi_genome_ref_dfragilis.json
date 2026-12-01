@@ -1,0 +1,15 @@
+{
+ "name": "ncbi_genome_ref_dfragilis",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/43352/dataset_report?filters.reference_only=true&page_size=10",
+ "params": {
+  "taxId": "43352"
+ },
+ "recordedAt": "2026-12-01T01:08:12.798173Z",
+ "status": 200,
+ "latencyMs": 154,
+ "bytes": 2,
+ "live": true,
+ "body": {}
+}

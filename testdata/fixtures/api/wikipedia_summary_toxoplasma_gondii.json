@@ -1,0 +1,63 @@
+{
+ "name": "wikipedia_summary_toxoplasma_gondii",
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Toxoplasma_gondii",
+ "params": {
+  "title": "Toxoplasma_gondii"
+ },
+ "recordedAt": "2026-12-01T01:08:24.543094Z",
+ "status": 200,
+ "latencyMs": 135,
+ "bytes": 2122,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Toxoplasma gondii",
+  "displaytitle": "<i>Toxoplasma gondii</i>",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q131003",
+  "titles": {
+   "canonical": "Toxoplasma_gondii",
+   "normalized": "Toxoplasma gondii",
+   "display": "<i>Toxoplasma gondii</i>"
+  },
+  "pageid": 196523,
+  "thumbnail": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Toxoplasma_gondii_tachy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "width": 200,
+   "height": 200
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Toxoplasma_gondii_tachy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "width": 200,
+   "height": 200
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1385965676",
+  "tid": "a2dd54a8-e176-11f1-a883-bab97f50252f",
+  "timestamp": "2026-11-16T04:31:48Z",
+  "description": "Species of protozoan parasite",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
+    "revisions": "https://en.wikipedia.org/wiki/Toxoplasma_gondii?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Toxoplasma_gondii?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Toxoplasma_gondii"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Toxoplasma_gondii",
+    "edit": "https://en.wikipedia.org/wiki/Toxoplasma_gondii?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Toxoplasma_gondii"
+   }
+  },
+  "extract": "Toxoplasma gondii is a species of parasitic alveolate that causes toxoplasmosis. Found worldwide, T. gondii is capable of infecting virtually all warm-blooded animals, but members of the cat family (Felidae) are the only known definitive hosts in which the parasite may undergo sexual reproduction.",
+  "extract_html": "<p><i><b>Toxoplasma gondii</b></i> is a species of parasitic alveolate that causes toxoplasmosis. Found worldwide, <i>T. gondii</i> is capable of infecting virtually all warm-blooded animals, but members of the cat family (Felidae) are the only known definitive hosts in which the parasite may undergo sexual reproduction.</p>"
+ }
+}

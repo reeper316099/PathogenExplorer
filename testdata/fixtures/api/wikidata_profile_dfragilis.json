@@ -1,0 +1,74 @@
+{
+ "name": "wikidata_profile_dfragilis",
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql (POST form)",
+ "params": {
+  "taxId": "43352"
+ },
+ "recordedAt": "2026-12-01T01:08:13.976256Z",
+ "status": 200,
+ "latencyMs": 102,
+ "bytes": 1127,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "item",
+    "itemLabel",
+    "enwiki",
+    "host",
+    "hostLabel",
+    "route",
+    "routeLabel",
+    "image",
+    "gram",
+    "gramLabel",
+    "diameter",
+    "diameterUnitLabel",
+    "disease",
+    "diseaseLabel",
+    "diseaseRoute",
+    "diseaseRouteLabel",
+    "site",
+    "siteLabel",
+    "icd10cm",
+    "medlineplus",
+    "vaccine",
+    "vaccineLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1834255"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Dientamoeba_fragilis"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Dientamoeba%20fragilis%20%283027773918%29.jpg"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5274956"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Dientamoeba fragilis"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "dientamoebiasis"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "name": "ncbi_genome_ref_saureus",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1280/dataset_report?filters.reference_only=true&page_size=10",
+ "params": {
+  "taxId": "1280"
+ },
+ "recordedAt": "2026-12-01T01:06:49.655984Z",
+ "status": 200,
+ "latencyMs": 429,
+ "bytes": 2974,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000013425.1",
+    "current_accession": "GCF_000013425.1",
+    "paired_accession": "GCA_000013425.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 93061,
+     "organism_name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+     "infraspecific_names": {
+      "strain": "NCTC 8325"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000013425.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by University of Oklahoma Health Sciences Center"
+     },
+     "assembly_name": "ASM1342v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA237",
+         "title": "Typical laboratory strain"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA237",
+     "release_date": "2006-02-13",
+     "submitter": "University of Oklahoma Health Sciences Center",
+     "refseq_category": "reference genome",
+     "biosample": {
+      "accession": "SAMN02604235",
+      "last_updated": "2026-06-21T02:06:17.570",
+      "publication_date": "2014-01-30T00:00:00.000",
+      "submission_date": "2014-01-30T15:13:19.920",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "CP000253"
+       }
+      ],
+      "description": {
+       "title": "Sample from Staphylococcus aureus subsp. aureus NCTC 8325",
+       "organism": {
+        "tax_id": 93061,
+        "organism_name": "Staphylococcus aureus subsp. aureus NCTC 8325"
+       }
+      },
+      "owner": {
+       "name": "NCBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA237"
+       }
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "NCTC 8325"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-01-30T15:13:19.920"
+      },
+      "strain": "NCTC 8325"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "2821361",
+     "total_ungapped_length": "2821361",
+     "number_of_contigs": 1,
+     "contig_n50": 2821361,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 2821361,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "2821360",
+     "gc_count": "927332",
+     "gc_percent": 33
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2016-08-03",
+     "stats": {
+      "gene_counts": {
+       "total": 2872,
+       "protein_coding": 2767,
+       "non_coding": 75,
+       "pseudogene": 30
+      }
+     }
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Staphylococcus aureus",
+     "checkm_species_tax_id": 1280,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.59,
+     "contamination": 0.39,
+     "completeness_percentile": 14.5612
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Staphylococcus aureus subsp. aureus NCTC 8325",
+     "submitted_species": "Staphylococcus aureus",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_006094915.1",
+      "organism_name": "Staphylococcus aureus",
+      "category": "type",
+      "ani": 99.94,
+      "assembly_coverage": 96.32,
+      "type_assembly_coverage": 97.66
+     },
+     "best_ani_match": {
+      "assembly": "GCA_006094915.1",
+      "organism_name": "Staphylococcus aureus",
+      "category": "type",
+      "ani": 99.94,
+      "assembly_coverage": 96.32,
+      "type_assembly_coverage": 97.66
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

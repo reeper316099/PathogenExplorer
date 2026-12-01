@@ -1,0 +1,85 @@
+{
+ "name": "medlineplus_icd10_b58_9",
+ "source": "medlineplus",
+ "method": "GET",
+ "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en&knowledgeResponseType=application%2Fjson&mainSearchCriteria.v.c=B58.9&mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
+ "params": {
+  "icd10cm": "B58.9"
+ },
+ "recordedAt": "2026-12-01T01:08:32.698935Z",
+ "status": 200,
+ "latencyMs": 150,
+ "bytes": 3049,
+ "live": true,
+ "body": {
+  "feed": {
+   "base": "https://medlineplus.gov/",
+   "lang": "en",
+   "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+   "title": {
+    "type": "text",
+    "_value": "MedlinePlus Connect"
+   },
+   "updated": {
+    "_value": "2026-12-01T01:08:32Z"
+   },
+   "id": {
+    "_value": ""
+   },
+   "author": {
+    "name": {
+     "_value": "U.S. National Library of Medicine"
+    },
+    "uri": {
+     "_value": "https://www.nlm.nih.gov"
+    }
+   },
+   "subtitle": {
+    "type": "text",
+    "_value": "MedlinePlus Connect results for ICD-10-CM B58.9"
+   },
+   "category": [
+    {
+     "scheme": "mainSearchCriteria.v.c",
+     "term": "B58.9"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.cs",
+     "term": "ICD10CM"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.dn",
+     "term": ""
+    },
+    {
+     "scheme": "informationRecipient",
+     "term": "PAT"
+    }
+   ],
+   "entry": [
+    {
+     "title": {
+      "_value": "Toxoplasmosis",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/toxoplasmosis.html?utm_source=mplusconnect&utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/toxoplasmosis.html?utm_source=mplusconnect&utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "<p>Toxoplasmosis is a disease caused by the parasite Toxoplasma gondii. More than 60 million people in the U.S. have the parasite.  Most of them don't get sick. But the parasite causes serious problems for some people. These include people with weak immune systems and babies whose mothers become infected for the first time during pregnancy. Problems can include damage to the brain, eyes, and other organs.</p>\n\t\n<p>You can get toxoplasmosis from :</p><ul>\n<li>\tWaste from an infected cat</li>\n<li>\tEating contaminated meat that is raw or not well cooked </li>\n<li>\tUsing utensils or cutting boards after they've had contact with contaminated raw meat </li>\n<li>\tDrinking infected water </li>\n<li>\tReceiving an infected organ transplant or blood transfusion</li>\n</ul>\n<p>Most people with toxoplasmosis don't need treatment. There are drugs to treat it for pregnant women and people with weak immune systems. </p>\n\n<p class=\"NLMattribution\">  Centers for Disease Control and Prevention</p>"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:08:32Z"
+     }
+    }
+   ]
+  }
+ }
+}

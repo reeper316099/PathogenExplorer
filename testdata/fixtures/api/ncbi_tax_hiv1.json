@@ -1,0 +1,111 @@
+{
+ "name": "ncbi_tax_hiv1",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/11676/dataset_report",
+ "params": {
+  "taxId": "11676"
+ },
+ "recordedAt": "2026-12-01T01:07:17.911513Z",
+ "status": 200,
+ "latencyMs": 250,
+ "bytes": 1017,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 11676,
+     "current_scientific_name": {
+      "name": "Human immunodeficiency virus 1"
+     },
+     "group_name": "viruses",
+     "classification": {
+      "kingdom": {
+       "name": "Pararnavirae",
+       "id": 2732397
+      },
+      "phylum": {
+       "name": "Artverviricota",
+       "id": 2732409
+      },
+      "class": {
+       "name": "Revtraviricetes",
+       "id": 2732514
+      },
+      "order": {
+       "name": "Ortervirales",
+       "id": 2169561
+      },
+      "family": {
+       "name": "Retroviridae",
+       "id": 11632
+      },
+      "genus": {
+       "name": "Lentivirus",
+       "id": 11646
+      },
+      "species": {
+       "name": "Lentivirus humimdef1",
+       "id": 3418650
+      },
+      "realm": {
+       "name": "Riboviria",
+       "id": 2559587
+      },
+      "acellular_root": {
+       "name": "Viruses",
+       "id": 10239
+      }
+     },
+     "parents": [
+      1,
+      10239,
+      2559587,
+      2732397,
+      2732409,
+      2732514,
+      2169561,
+      11632,
+      327045,
+      11646,
+      3418650
+     ],
+     "children": [
+      35274,
+      540993,
+      2815258,
+      388799,
+      388817,
+      388795
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 499
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 10
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 10
+      }
+     ],
+     "genomic_moltype": "ssRNA-RT",
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      }
+     }
+    },
+    "query": [
+     "11676"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

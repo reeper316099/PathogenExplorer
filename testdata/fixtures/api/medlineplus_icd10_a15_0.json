@@ -1,0 +1,85 @@
+{
+ "name": "medlineplus_icd10_a15_0",
+ "source": "medlineplus",
+ "method": "GET",
+ "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en&knowledgeResponseType=application%2Fjson&mainSearchCriteria.v.c=A15.0&mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
+ "params": {
+  "icd10cm": "A15.0"
+ },
+ "recordedAt": "2026-12-01T01:08:31.309547Z",
+ "status": 200,
+ "latencyMs": 385,
+ "bytes": 10636,
+ "live": true,
+ "body": {
+  "feed": {
+   "base": "https://medlineplus.gov/",
+   "lang": "en",
+   "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+   "title": {
+    "type": "text",
+    "_value": "MedlinePlus Connect"
+   },
+   "updated": {
+    "_value": "2026-12-01T01:08:31Z"
+   },
+   "id": {
+    "_value": ""
+   },
+   "author": {
+    "name": {
+     "_value": "U.S. National Library of Medicine"
+    },
+    "uri": {
+     "_value": "https://www.nlm.nih.gov"
+    }
+   },
+   "subtitle": {
+    "type": "text",
+    "_value": "MedlinePlus Connect results for ICD-10-CM A15.0"
+   },
+   "category": [
+    {
+     "scheme": "mainSearchCriteria.v.c",
+     "term": "A15.0"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.cs",
+     "term": "ICD10CM"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.dn",
+     "term": ""
+    },
+    {
+     "scheme": "informationRecipient",
+     "term": "PAT"
+    }
+   ],
+   "entry": [
+    {
+     "title": {
+      "_value": "Tuberculosis",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/tuberculosis.html?utm_source=mplusconnect&utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/tuberculosis.html?utm_source=mplusconnect&utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "<h3>What is tuberculosis (TB)?</h3>\n<p>Tuberculosis (TB) is a <a href=\"https://medlineplus.gov/bacterialinfections.html?utm_source=mplusconnect\">bacterial disease</a> that usually attacks the lungs. But it can also attack other parts of the body, including the kidneys, spine, and brain.</p> \n\n<p>Not everyone infected with TB bacteria (germs) becomes sick. So, there are two types of TB conditions:</p>\n<ul>\n<li><strong>Inactive (latent) TB infection</strong>, where the TB germs live in your body but don't make you sick.</li> \n<li><strong>TB disease (active TB)</strong> where you get sick from the TB germs. TB disease can almost always be cured with <a href=\"https://medlineplus.gov/antibiotics.html?utm_source=mplusconnect\">antibiotics</a>. But if it's not treated properly, it can be fatal.</li>\n</ul>\n\n<p>TB is found in the U.S., but it is more common in certain other countries.</p>\n\n<h3>What causes tuberculosis (TB)?</h3>\n<p>TB is caused by bacteria (germs) called <em>Mycobacterium tuberculosis</em>. The germs spread from person to person through the air. People who have TB disease in their throat or lungs spread the germs in the air when they cough, sneeze, talk, or sing. If you breathe in the air that has the germs, you can get TB.</p>\n\n<p>TB is not spread by touching, kissing, or sharing food or dishes.</p>\n\n<p>You're more likely to catch TB from people you live or work with than from people you see for shorter amounts of time.</p>\n\n<h3>Who is more likely to get infected with tuberculosis (TB) germs?</h3>\n<p>Anyone who is near a person with TB disease can get infected with the germs. You are more likely to be near someone with TB disease if you:</p>\n<ul>\n<li>Were born in or often travel to countries where TB disease is common</li>\n<li>Are a health care worker</li>\n<li>Work or live in a place where TB is more common, such as shelters for people without homes, jails, and nursing homes</li>\n</ul>\n\n<h3>Who is more likely to develop TB disease?</h3>\n<p>Certain people are more likely to get sick with TB disease after they get infected. They include people who:</p>\n<ul>\n<li>Have <a href=\"https://medlineplus.gov/hiv.html?utm_source=mplusconnect\">HIV</a></li>\n<li>Became infected with TB in the last 2 years</li>\n<li>Have other diseases, such as <a href=\"https://medlineplus.gov/diabetes.html?utm_source=mplusconnect\">diabetes</a>, that make it hard for your body to fight TB germs</li>\n<li>Have <a href=\"https://medlineplus.gov/alcoholusedisorderaud.html?utm_source=mplusconnect\">alcohol use disorder</a> (AUD) or inject <a href=\"https://medlineplus.gov/druguseandaddiction.html?utm_source=mplusconnect\">illegal drugs</a></li> \n<li>Were not treated correctly for TB in the past</li>\n<li>Are under age 5</li>\n<li>Are an older adult</li>\n<li>Take medicines that <a href=\"https://medlineplus.gov/immunesystemanddisorders.html?utm_source=mplusconnect\">weaken the immune system</a>, such as medicines taken after an <a href=\"https://medlineplus.gov/organtransplantation.html?utm_source=mplusconnect\">organ transplant</a>, <a href=\"https://medlineplus.gov/steroids.html?utm_source=mplusconnect\">steroids</a>, and specialized treatments for certain <a href=\"https://medlineplus.gov/autoimmunediseases.html?utm_source=mplusconnect\">autoimmune diseases</a></li>\n</ul> \n\n<h3>What are the symptoms of tuberculosis (TB)?</h3>\n<p>Most people who have TB germs in their bodies don't get sick with TB disease. Instead, they have inactive TB infection. With an inactive TB infection, you:</p>\n<ul>\n<li>Don't have symptoms</li>\n<li>Can't spread TB to others</li>\n<li>Could get sick with active TB disease in the future if your immune system becomes weak for another reason</li>\n<li>Need to take medicine to prevent getting sick with active TB disease in the future</li>\n</ul>\n\n<p><strong>If you have TB disease</strong>, the TB germs are active, meaning that they are growing (multiplying) inside your body and making you sick. If the TB is growing in your lungs or throat, you can spread the TB germs to other people. You can get sick with TB disease weeks to years after you're infected with TB germs.</p>\n\n<p>With TB disease, your symptoms will depend on where the TB is growing in your body:</p>\n<ul>\n<li>General symptoms may include: \n\t<ul>\n\t\t<li>Chills and <a href=\"https://medlineplus.gov/fever.html?utm_source=mplusconnect\">fever</a></li>\n\t\t<li>Night sweats (heavy sweating during sleep)</li>\n\t\t<li>Losing weight without trying</li>\n\t\t<li>Loss of appetite</li>\n\t\t<li>Weakness or <a href=\"https://medlineplus.gov/fatigue.html?utm_source=mplusconnect\">fatigue</a></li>\n\t</ul>\n</li>\n<li>Symptoms from TB disease in your lungs may include:\n\t<ul>\n\t\t<li>A <a href=\"https://medlineplus.gov/cough.html?utm_source=mplusconnect\">cough</a> that lasts longer than 3 weeks</li>\n\t\t<li>Coughing up blood or sputum (a thick mucus from the lungs)</li>\n\t\t<li><a href=\"https://medlineplus.gov/chestpain.html?utm_source=mplusconnect\">Chest pain</a></li>\n\t</ul>\n</li>\n</ul>\n\n<h3>How is tuberculosis (TB) diagnosed?</h3>\n<p>Your health care provider or your local health department can test you to find out if you have TB germs in your body. They will give you either a <a href=\"https://medlineplus.gov/lab-tests/tuberculosis-screening/?utm_source=mplusconnect\">TB skin or blood test</a>.</p> \n\n<p>If your test shows that you have TB germs, you'll need to have other tests to see if the germs are actively growing:</p>\n<ul>\n<li><strong>Tests for TB disease in the lungs</strong> usually include <a href=\"https://medlineplus.gov/lab-tests/acid-fast-bacillus-afb-tests/?utm_source=mplusconnect\">testing samples of your sputum</a> and having chest <a href=\"https://medlineplus.gov/xrays.html?utm_source=mplusconnect\">x-rays</a>.</li> \n<li><strong>Tests for TB disease in other parts of your body</strong> may include tests of <a href=\"https://medlineplus.gov/urinalysis.html?utm_source=mplusconnect\">urine</a> and <a href=\"https://medlineplus.gov/biopsy.html?utm_source=mplusconnect\">tissue samples</a>.</li> \n</ul>\n\n<p>You may need a TB test if you have symptoms of TB disease or if you are at high risk because you are more likely to be near someone with TB disease.</p> \n\n<p>People who have HIV also need to get tested for TB. HIV weakens your immune system. So if you have both HIV and inactive TB, the TB can quickly become active TB disease. You will need treatment for the inactive TB as soon as possible to prevent active TB disease.</p>\n\n<h3>What is the treatment for tuberculosis (TB)?</h3> \n<p>The treatment for both inactive TB infection and TB disease is antibiotics. To make sure you get rid of all the TB germs in your body, it's very important to follow the directions for taking your medicine.</p>\n\n<p>If you don't follow the directions, the TB germs in your body could change and become <a href=\"https://medlineplus.gov/antibioticresistance.html?utm_source=mplusconnect\">antibiotic resistant</a>. That means the medicine may stop working and your TB may become hard to cure.</p>  \n<ul>\n<li><strong>For inactive TB infections</strong>, you need to take medicines for three, four, six, or nine months, depending on the treatment plan. Treatment helps make sure you don't get TB disease in the future.</li> \n<li><strong>For active TB disease</strong>, you usually need to take medicines for four, six, or nine months, depending on the treatment plan. Treatment will almost always cure you if you take your pills the right way.</li> \n<li><strong>For TB disease in your lungs or throat</strong>, you'll need to stay home for a few weeks, so you don't spread disease to other people. You can protect the people you live with by: \n\t<ul>\n\t\t<li>Covering your nose and mouth.</li>\n\t\t<li>Opening windows when possible.</li>\n\t\t<li>Not getting too close to them.</li>\n\t</ul>\n</li>\n<li><strong>For drug-resistant TB disease,</strong> which means that the TB germs are resistant to certain TB medicines, you will need to take special medicines. Treatment may take a long time, sometimes months or years. The medicines can cause <a href=\"https://medlineplus.gov/drugreactions.html?utm_source=mplusconnect\">side effects</a>. Your provider will closely monitor your treatment to make sure the medicines are working.</li>\n</ul>\n\n<p>By following medical advice for TB testing and treatment, you can keep yourself healthy and help stop the spread of TB.</p>\n\n<p class=\"NLMattribution\">  Centers for Disease Control and Prevention</p>"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:08:31Z"
+     }
+    }
+   ]
+  }
+ }
+}

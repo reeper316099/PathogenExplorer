@@ -1,0 +1,420 @@
+{
+ "name": "ncbi_names_bsubtilis",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/1423/name_report",
+ "params": {
+  "taxId": "1423"
+ },
+ "recordedAt": "2026-12-01T01:08:07.40767Z",
+ "status": 200,
+ "latencyMs": 269,
+ "bytes": 8579,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "1423",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Bacillus subtilis",
+      "authority": "(Ehrenberg 1835) Cohn 1872 (Approved Lists 1980)",
+      "type_strains": [
+       {
+        "type_strain_name": "ATCC:6051",
+        "type_strain_id": "ATCC",
+        "bio_collection_id": "4278",
+        "bio_collection_name": "ATCC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "ATCC:6051-U",
+        "type_strain_id": "ATCC",
+        "bio_collection_id": "4278",
+        "bio_collection_name": "ATCC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "BCRC:10255",
+        "type_strain_id": "BCRC",
+        "bio_collection_id": "4312",
+        "bio_collection_name": "BCRC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "CCM:2216",
+        "type_strain_id": "CCM",
+        "bio_collection_id": "4318",
+        "bio_collection_name": "CCM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "CCUG:163 B",
+        "type_strain_id": "CCUG",
+        "bio_collection_id": "4296",
+        "bio_collection_name": "CCUG",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "CFBP:4228",
+        "type_strain_id": "CFBP",
+        "bio_collection_id": "4554",
+        "bio_collection_name": "CFBP",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "CIP:52.65",
+        "type_strain_id": "CIP",
+        "bio_collection_id": "1982",
+        "bio_collection_name": "CIP",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "DSM:10",
+        "type_strain_id": "DSM",
+        "bio_collection_id": "1989",
+        "bio_collection_name": "DSM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "IAM:12118",
+        "type_strain_id": "IAM",
+        "bio_collection_id": "4383",
+        "bio_collection_name": "IAM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "IFO:13719",
+        "type_strain_id": "IFO",
+        "bio_collection_id": "5565",
+        "bio_collection_name": "IFO",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "IFO:16412",
+        "type_strain_id": "IFO",
+        "bio_collection_id": "5565",
+        "bio_collection_name": "IFO",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "IMET:10758",
+        "type_strain_id": "IMET",
+        "bio_collection_id": "2003",
+        "bio_collection_name": "IMET",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "JCM:1465",
+        "type_strain_id": "JCM",
+        "bio_collection_id": "4496",
+        "bio_collection_name": "JCM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "BCCM/LMG:7135",
+        "type_strain_id": "BCCM/LMG",
+        "bio_collection_id": "4410",
+        "bio_collection_name": "BCCM/LMG",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NBRC:13719",
+        "type_strain_id": "NBRC",
+        "bio_collection_id": "4707",
+        "bio_collection_name": "NBRC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NBRC:16412",
+        "type_strain_id": "NBRC",
+        "bio_collection_id": "4707",
+        "bio_collection_name": "NBRC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCAIM B.01095",
+        "type_strain_id": "NCAIM",
+        "bio_collection_id": "unresolved",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCCB:32009",
+        "type_strain_id": "NCCB",
+        "bio_collection_id": "4683",
+        "bio_collection_name": "NCCB",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCCB:53016",
+        "type_strain_id": "NCCB",
+        "bio_collection_id": "4683",
+        "bio_collection_name": "NCCB",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCCB:70064",
+        "type_strain_id": "NCCB",
+        "bio_collection_id": "4683",
+        "bio_collection_name": "NCCB",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCDO:1769",
+        "type_strain_id": "NCDO",
+        "bio_collection_id": "unresolved",
+        "bio_collection_name": "NCDO",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCIMB:3610",
+        "type_strain_id": "NCIMB",
+        "bio_collection_id": "4565",
+        "bio_collection_name": "NCIMB",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCTC:3610",
+        "type_strain_id": "NCTC",
+        "bio_collection_id": "4372",
+        "bio_collection_name": "NCTC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NRRL:B-4219",
+        "type_strain_id": "NRRL",
+        "bio_collection_id": "4332",
+        "bio_collection_name": "NRRL",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NRRL:NRS-1315",
+        "type_strain_id": "NRRL",
+        "bio_collection_id": "4332",
+        "bio_collection_name": "NRRL",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NRRL:NRS-744",
+        "type_strain_id": "NRRL",
+        "bio_collection_id": "4332",
+        "bio_collection_name": "NRRL",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "VKM:B-501",
+        "type_strain_id": "VKM",
+        "bio_collection_id": "4422",
+        "bio_collection_name": "VKM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "personal::168",
+        "type_strain_id": "personal",
+        "bio_collection_id": "unresolved",
+        "bio_collection_name": "personal",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "PNCM:1514",
+        "type_strain_id": "PNCM",
+        "bio_collection_id": "unresolved",
+        "bio_collection_name": "PNCM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "IFO:12210",
+        "type_strain_id": "IFO",
+        "bio_collection_id": "5565",
+        "bio_collection_name": "IFO",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "KCTC:3135",
+        "type_strain_id": "KCTC",
+        "bio_collection_id": "2012",
+        "bio_collection_name": "KCTC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       }
+      ],
+      "heterotypic_synonyms": [
+       {
+        "name": "Bacillus uniflagellatus"
+       },
+       {
+        "name": "Bacillus natto"
+       }
+      ],
+      "informal_names": [
+       "Bacillus sp. RSP-GLU",
+       "Bacillus sp. S2 BC-1",
+       "Bacillus sp. UMX-03",
+       "Bacillus sp. LB002",
+       "Bacillus sp. LKM-BL",
+       "Bacillus sp. HE08",
+       "Brevibacillus sp. BHR3P2B5-M",
+       "Arthrobacter sp. CHR2P1B1-M",
+       "Bacillus sp. BV5",
+       "Bacillus sp. BV3",
+       "Bacillus sp. BS9(2013)",
+       "Bacillus sp. BS4(2013)",
+       "Bacillus sp. AECSB14",
+       "Bacillus sp. AECSB13",
+       "Bacillus sp. AECSB12",
+       "Bacillus sp. AECSB08",
+       "Bacillus sp. AECSB07",
+       "Bacillus sp. AECSB06",
+       "Bacillus sp. AECSB05",
+       "Bacillus sp. AECSB04",
+       "Bacillus sp. AECSB01",
+       "Bacillus sp. SWI06",
+       "Bacillus sp. PW19",
+       "Bacillus sp. PW16b",
+       "Bacillus sp. 10405",
+       "Bacillus sp. 15:2",
+       "Bacillus sp. JKR21"
+      ],
+      "basionym": {
+       "name": "\"Vibrio subtilis\"",
+       "authority": "Ehrenberg 1835",
+       "notes": [
+        {
+         "name": "Effective Name",
+         "note": "This is an effectively published name.",
+         "note_classifier": "effective_name"
+        }
+       ]
+      }
+     },
+     "group_name": "firmicutes",
+     "citations": [
+      {
+       "full_citation": "Cohn, F. \"Untersuchungen uber Bakterien.\" Beitrage zur Biologie der Pflanzen, 1875 1 (Heft 2) (1872) 1:127-224. [No PubMed record available.]",
+       "short_citation": "Cohn F (1872)"
+      },
+      {
+       "full_citation": "Fritze, D., and Pukall, R. \"Reclassification of bioindicator strains Bacillus subtilis DSM 675 and Bacillus subtilis DSM 2277 as Bacillus atrophaeus.\" Int. J. Syst. Evol. Microbiol. (2001) 51(1):35-37.",
+       "short_citation": "Fritze D & Pukall R (2001)",
+       "pmid": "11211269"
+      },
+      {
+       "full_citation": "Skerman, V.B.D., McGowan, V., and Sneath, P.H.A. (editors). \"Approved lists of bacterial names.\" Int. J. Syst. Bacteriol. (1980) 30(1):225-420. [No PubMed record available.]",
+       "short_citation": "Skerman VBD et al. (1980)"
+      },
+      {
+       "full_citation": "Ehrenberg, C.G. \"Dritter Beitrag zur Erkenntniss grosser Organisation in der Richtung des kleinsten Raumes.\" Physikalische Abhandlungen der Koeniglichen Akademie der Wissenschaften zu Berlin aus den Jahren 1833-1835 (1835). pp.143-336. [No PubMed record available.]",
+       "short_citation": "Ehrenberg CG (1835)"
+      }
+     ],
+     "current_scientific_name_is_formal": true,
+     "in_part_names": [
+      {
+       "name": "Bacillus subtilis/Bacillus globigii"
+      },
+      {
+       "name": "Bacillus mesentericus"
+      }
+     ]
+    },
+    "query": [
+     "1423"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

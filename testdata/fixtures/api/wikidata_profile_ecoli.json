@@ -1,0 +1,358 @@
+{
+ "name": "wikidata_profile_ecoli",
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql (POST form)",
+ "params": {
+  "taxId": "562"
+ },
+ "recordedAt": "2026-12-01T01:06:45.765907Z",
+ "status": 200,
+ "latencyMs": 645,
+ "bytes": 8709,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "item",
+    "itemLabel",
+    "enwiki",
+    "host",
+    "hostLabel",
+    "route",
+    "routeLabel",
+    "image",
+    "gram",
+    "gramLabel",
+    "diameter",
+    "diameterUnitLabel",
+    "disease",
+    "diseaseLabel",
+    "diseaseRoute",
+    "diseaseRouteLabel",
+    "site",
+    "siteLabel",
+    "icd10cm",
+    "medlineplus",
+    "vaccine",
+    "vaccineLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25419"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Escherichia_coli"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/E.%20coli%20Bacteria%20%287316101966%29.jpg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q632006"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q109466005"
+     },
+     "site": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q268930"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Escherichia coli"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-negative bacteria"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "purulent meningitis"
+     },
+     "siteLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "meninges"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25419"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Escherichia_coli"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/202502%20Escherichia%20coli.svg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q632006"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q109466005"
+     },
+     "site": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q268930"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Escherichia coli"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-negative bacteria"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "purulent meningitis"
+     },
+     "siteLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "meninges"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25419"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Escherichia_coli"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/E.%20coli%20Bacteria%20%287316101966%29.jpg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q632006"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16664738"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Escherichia coli"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-negative bacteria"
+     },
+     "diseaseLabel": {
+      "type": "literal",
+      "value": "Q16664738"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25419"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Escherichia_coli"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/202502%20Escherichia%20coli.svg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q632006"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16664738"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Escherichia coli"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-negative bacteria"
+     },
+     "diseaseLabel": {
+      "type": "literal",
+      "value": "Q16664738"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25419"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Escherichia_coli"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/E.%20coli%20Bacteria%20%287316101966%29.jpg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q632006"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3682612"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Escherichia coli"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-negative bacteria"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "colibacillosis"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25419"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Escherichia_coli"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/202502%20Escherichia%20coli.svg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q632006"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3682612"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Escherichia coli"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-negative bacteria"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "colibacillosis"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25419"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Escherichia_coli"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/E.%20coli%20Bacteria%20%287316101966%29.jpg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q632006"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1108800"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Escherichia coli"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-negative bacteria"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "avian colibacillosis"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q25419"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Escherichia_coli"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/202502%20Escherichia%20coli.svg"
+     },
+     "gram": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q632006"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1108800"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Escherichia coli"
+     },
+     "gramLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gram-negative bacteria"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "avian colibacillosis"
+     }
+    }
+   ]
+  }
+ }
+}

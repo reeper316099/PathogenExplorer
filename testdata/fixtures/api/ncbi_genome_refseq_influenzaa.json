@@ -1,0 +1,484 @@
+{
+ "name": "ncbi_genome_refseq_influenzaa",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/11320/dataset_report?filters.assembly_source=refseq&page_size=10",
+ "params": {
+  "taxId": "11320"
+ },
+ "recordedAt": "2026-12-01T01:07:15.020175Z",
+ "status": 200,
+ "latencyMs": 312,
+ "bytes": 10366,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000865725.1",
+    "current_accession": "GCF_000865725.1",
+    "paired_accession": "GCA_000865725.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 211044,
+     "organism_name": "Influenza A virus (A/Puerto Rico/8/1934(H1N1))",
+     "infraspecific_names": {
+      "strain": "A/Puerto Rico/8/1934"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000865725.1",
+      "status": "current"
+     },
+     "assembly_name": "ViralMultiSegProj15521",
+     "assembly_type": "haploid",
+     "release_date": "1993-04-21"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "13588",
+     "total_ungapped_length": "13588",
+     "number_of_contigs": 8,
+     "contig_n50": 2233,
+     "contig_l50": 3,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 2233,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 8,
+     "atgc_count": "13588",
+     "gc_count": "5895",
+     "gc_percent": 43.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2018-08-13",
+     "stats": {
+      "gene_counts": {
+       "total": 12,
+       "protein_coding": 12
+      }
+     }
+    },
+    "type_material": {
+     "type_label": "TYPE_ICTV",
+     "type_display_text": "ICTV species exemplar"
+    }
+   },
+   {
+    "accession": "GCF_000864105.1",
+    "current_accession": "GCF_000864105.1",
+    "paired_accession": "GCA_000864105.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 93838,
+     "organism_name": "Influenza A virus (A/goose/Guangdong/1/1996(H5N1))",
+     "infraspecific_names": {
+      "strain": "A/goose/Guangdong/1/1996"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000864105.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Influenza Branch, Center for Diseases Control and Prevention"
+     },
+     "assembly_name": "ViralMultiSegProj15617",
+     "assembly_type": "haploid",
+     "release_date": "1999-08-31",
+     "submitter": "Influenza Branch, Center for Diseases Control and Prevention"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "13590",
+     "total_ungapped_length": "13590",
+     "number_of_contigs": 8,
+     "contig_n50": 2233,
+     "contig_l50": 3,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 2233,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 8,
+     "atgc_count": "13590",
+     "gc_count": "5994",
+     "gc_percent": 44
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2016-11-01",
+     "stats": {
+      "gene_counts": {
+       "total": 12,
+       "protein_coding": 12
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_000865085.1",
+    "current_accession": "GCF_000865085.1",
+    "paired_accession": "GCA_000865085.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 335341,
+     "organism_name": "Influenza A virus (A/New York/392/2004(H3N2))",
+     "infraspecific_names": {
+      "strain": "A/New York/392/2004"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000865085.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by on behalf of TIGR/Wadsworth-NYSDOH/NCBI, National Center for Biotechnology Information, NIH"
+     },
+     "assembly_name": "ViralMultiSegProj15622",
+     "assembly_type": "haploid",
+     "release_date": "2005-08-01",
+     "submitter": "on behalf of TIGR/Wadsworth-NYSDOH/NCBI, National Center for Biotechnology Information, NIH"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "13627",
+     "total_ungapped_length": "13627",
+     "number_of_contigs": 8,
+     "contig_n50": 2233,
+     "contig_l50": 3,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 2233,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 8,
+     "atgc_count": "13627",
+     "gc_count": "5850",
+     "gc_percent": 43
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2015-02-06",
+     "stats": {
+      "gene_counts": {
+       "total": 12,
+       "protein_coding": 12
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_000866645.1",
+    "current_accession": "GCF_000866645.1",
+    "paired_accession": "GCA_000866645.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 488241,
+     "organism_name": "Influenza A virus (A/Korea/426/1968(H2N2))",
+     "infraspecific_names": {
+      "strain": "A/Korea/426/1968"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000866645.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by INSDC submitter"
+     },
+     "assembly_name": "ViralMultiSegProj15620",
+     "assembly_type": "haploid",
+     "release_date": "1993-08-02"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "13460",
+     "total_ungapped_length": "13460",
+     "number_of_contigs": 8,
+     "contig_n50": 2233,
+     "contig_l50": 3,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 2233,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 8,
+     "atgc_count": "13459",
+     "gc_count": "5839",
+     "gc_percent": 43.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2015-02-06",
+     "stats": {
+      "gene_counts": {
+       "total": 12,
+       "protein_coding": 12
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_000851145.1",
+    "current_accession": "GCF_000851145.1",
+    "paired_accession": "GCA_000851145.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 130760,
+     "organism_name": "Influenza A virus (A/Hong Kong/1073/99(H9N2))",
+     "infraspecific_names": {
+      "strain": "A/Hong Kong/1073/99"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000851145.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Lin Y., Virology, National Institute for Medical Research, The Ridgeway, Mill Hill, London, NW7 1AA, UNITED KINGDOM"
+     },
+     "assembly_name": "ViralMultiSegProj14892",
+     "assembly_type": "haploid",
+     "release_date": "2000-07-01",
+     "submitter": "Lin Y., Virology, National Institute for Medical Research, The Ridgeway, Mill Hill, London, NW7 1AA, UNITED KINGDOM",
+     "biosample": {
+      "accession": "SAMEA3283062",
+      "last_updated": "2021-08-21T04:27:38.000",
+      "publication_date": "2015-03-05T00:00:00.000",
+      "submission_date": "2015-03-06T08:10:22.376",
+      "sample_ids": [
+       {
+        "db": "SRA",
+        "value": "ERS670491"
+       }
+      ],
+      "description": {
+       "title": "BioSample entry for Influenza A virus genome (A/Hong Kong/1073/99(H9N2)) genome",
+       "organism": {
+        "tax_id": 130760,
+        "organism_name": "Influenza A virus (A/Hong Kong/1073/99(H9N2))"
+       }
+      },
+      "owner": {
+       "name": "EBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "ENA first public",
+        "value": "2015-03-05"
+       },
+       {
+        "name": "ENA last update",
+        "value": "2015-03-05"
+       },
+       {
+        "name": "ENA-CHECKLIST",
+        "value": "ERC000011"
+       },
+       {
+        "name": "External Id",
+        "value": "SAMEA3283062"
+       },
+       {
+        "name": "INSDC center alias",
+        "value": "EBI"
+       },
+       {
+        "name": "INSDC center name",
+        "value": "European Bioinformatics Institute"
+       },
+       {
+        "name": "INSDC first public",
+        "value": "2015-03-05T11:19:35Z"
+       },
+       {
+        "name": "INSDC last update",
+        "value": "2015-03-05T09:17:05Z"
+       },
+       {
+        "name": "INSDC status",
+        "value": "public"
+       },
+       {
+        "name": "Submitter Id",
+        "value": "InfA/Hong Kong/1073/99 genome"
+       },
+       {
+        "name": "broker name",
+        "value": "European Nucleotide Archive"
+       },
+       {
+        "name": "sample_name",
+        "value": "InfA/Hong Kong/1073/99 genome"
+       },
+       {
+        "name": "strain",
+        "value": "A/Hong Kong/1073/99"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2015-08-12T11:03:41"
+      },
+      "sample_name": "InfA/Hong Kong/1073/99 genome",
+      "strain": "A/Hong Kong/1073/99"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "13498",
+     "total_ungapped_length": "13498",
+     "number_of_contigs": 8,
+     "contig_n50": 2225,
+     "contig_l50": 3,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 2225,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 8,
+     "atgc_count": "13498",
+     "gc_count": "5945",
+     "gc_percent": 44
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2015-03-09",
+     "stats": {
+      "gene_counts": {
+       "total": 10,
+       "protein_coding": 10
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_000928555.1",
+    "current_accession": "GCF_000928555.1",
+    "paired_accession": "GCA_000928555.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1332244,
+     "organism_name": "Influenza A virus (A/Shanghai/02/2013(H7N9))",
+     "infraspecific_names": {
+      "strain": "A/Shanghai/02/2013"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000928555.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Centre of Influenza Research, School of Public Health, The University of Hong Kong"
+     },
+     "assembly_name": "ViralMultiSegProj274585",
+     "assembly_type": "haploid",
+     "release_date": "2013-05-10",
+     "submitter": "Centre of Influenza Research, School of Public Health, The University of Hong Kong",
+     "sequencing_tech": "454",
+     "assembly_method": "Lasergene v. 8.0"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "13191",
+     "total_ungapped_length": "13191",
+     "number_of_contigs": 8,
+     "contig_n50": 2176,
+     "contig_l50": 3,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 2176,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 8,
+     "atgc_count": "13190",
+     "gc_count": "5848",
+     "gc_percent": 44.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2015-02-04",
+     "stats": {
+      "gene_counts": {
+       "total": 12,
+       "protein_coding": 12
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_001343785.1",
+    "current_accession": "GCF_001343785.1",
+    "paired_accession": "GCA_001343785.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 641809,
+     "organism_name": "Influenza A virus (A/California/07/2009(H1N1))",
+     "infraspecific_names": {
+      "strain": "A/California/07/2009"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_001343785.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by 2009 H1N1 Flu Outbreak Sequencing Centers"
+     },
+     "assembly_name": "ViralMultiSegProj274766",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA37813",
+         "title": "2009 H1N1 Flu Outbreak"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA37813",
+     "release_date": "2009-05-04",
+     "submitter": "2009 H1N1 Flu Outbreak Sequencing Centers"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "13158",
+     "total_ungapped_length": "13158",
+     "number_of_contigs": 8,
+     "contig_n50": 2151,
+     "contig_l50": 3,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 2151,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 8,
+     "atgc_count": "13154",
+     "gc_count": "5746",
+     "gc_percent": 43.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2015-02-23",
+     "stats": {
+      "gene_counts": {
+       "total": 12,
+       "protein_coding": 11,
+       "other": 1
+      }
+     }
+    }
+   }
+  ],
+  "total_count": 7
+ }
+}

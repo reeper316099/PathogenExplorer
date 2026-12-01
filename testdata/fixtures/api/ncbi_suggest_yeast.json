@@ -1,0 +1,41 @@
+{
+ "name": "ncbi_suggest_yeast",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/yeast",
+ "params": {
+  "query": "yeast"
+ },
+ "recordedAt": "2026-12-01T01:08:19.247966Z",
+ "status": 200,
+ "latencyMs": 249,
+ "bytes": 522,
+ "live": true,
+ "body": {
+  "sci_name_and_ids": [
+   {
+    "sci_name": "Saccharomyces cerevisiae",
+    "tax_id": "4932",
+    "common_name": "brewer's yeast",
+    "matched_term": "baker's yeast",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts & allies"
+   },
+   {
+    "sci_name": "Schizosaccharomyces pombe",
+    "tax_id": "4896",
+    "common_name": "fission yeast",
+    "matched_term": "fission yeast",
+    "rank": "SPECIES",
+    "group_name": "ascomycete fungi"
+   },
+   {
+    "sci_name": "Saccharomyces pastorianus",
+    "tax_id": "27292",
+    "matched_term": "lager yeast",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts & allies"
+   }
+  ]
+ }
+}

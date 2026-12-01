@@ -1,0 +1,53 @@
+{
+ "name": "ncbi_names_hsv1",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/10298/name_report",
+ "params": {
+  "taxId": "10298"
+ },
+ "recordedAt": "2026-12-01T01:07:23.277461Z",
+ "status": 200,
+ "latencyMs": 99,
+ "bytes": 616,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "10298",
+     "current_scientific_name": {
+      "name": "Human alphaherpesvirus 1",
+      "curator_synonym": "Herpes simplex virus 1",
+      "heterotypic_synonyms": [
+       {
+        "name": "Human herpesvirus 1"
+       },
+       {
+        "name": "Herpes simplex virus 1"
+       }
+      ],
+      "informal_names": [
+       "Human herpesvirus type 1",
+       "herpes simplex virus 1 HSV-1",
+       "herpes simplex virus HSV-1",
+       "herpes simplex virus type 1 HSV-1",
+       "herpes simplex virus type 1 HSV1",
+       "herpes simplex virus type-1 HSV-1"
+      ]
+     },
+     "group_name": "viruses",
+     "curator_common_name": "Herpes simplex virus type 1",
+     "other_common_names": [
+      "HSV1",
+      "HSV-1"
+     ]
+    },
+    "query": [
+     "10298"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

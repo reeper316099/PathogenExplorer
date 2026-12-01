@@ -1,0 +1,226 @@
+{
+ "name": "wikidata_profile_norovirus",
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql (POST form)",
+ "params": {
+  "taxId": "142786"
+ },
+ "recordedAt": "2026-12-01T01:07:30.080267Z",
+ "status": 200,
+ "latencyMs": 242,
+ "bytes": 4777,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "item",
+    "itemLabel",
+    "enwiki",
+    "host",
+    "hostLabel",
+    "route",
+    "routeLabel",
+    "image",
+    "gram",
+    "gramLabel",
+    "diameter",
+    "diameterUnitLabel",
+    "disease",
+    "diseaseLabel",
+    "diseaseRoute",
+    "diseaseRouteLabel",
+    "site",
+    "siteLabel",
+    "icd10cm",
+    "medlineplus",
+    "vaccine",
+    "vaccineLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1142751"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Norovirus"
+     },
+     "host": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Norwalk.jpg"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q156103"
+     },
+     "icd10cm": {
+      "type": "literal",
+      "value": "K52.9"
+     },
+     "medlineplus": {
+      "type": "literal",
+      "value": "000252"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Norovirus"
+     },
+     "hostLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "human"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gastroenteritis"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1142751"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Norovirus"
+     },
+     "host": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7377"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Norwalk.jpg"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q156103"
+     },
+     "icd10cm": {
+      "type": "literal",
+      "value": "K52.9"
+     },
+     "medlineplus": {
+      "type": "literal",
+      "value": "000252"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Norovirus"
+     },
+     "hostLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mammal"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gastroenteritis"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1142751"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Norovirus"
+     },
+     "host": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q5"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Norwalk.jpg"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q156103"
+     },
+     "icd10cm": {
+      "type": "literal",
+      "value": "K52.9"
+     },
+     "medlineplus": {
+      "type": "literal",
+      "value": "000254"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Norovirus"
+     },
+     "hostLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "human"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gastroenteritis"
+     }
+    },
+    {
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1142751"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Norovirus"
+     },
+     "host": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7377"
+     },
+     "image": {
+      "type": "uri",
+      "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Norwalk.jpg"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q156103"
+     },
+     "icd10cm": {
+      "type": "literal",
+      "value": "K52.9"
+     },
+     "medlineplus": {
+      "type": "literal",
+      "value": "000254"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Norovirus"
+     },
+     "hostLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mammal"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "gastroenteritis"
+     }
+    }
+   ]
+  }
+ }
+}

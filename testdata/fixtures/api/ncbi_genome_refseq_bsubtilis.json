@@ -1,0 +1,1875 @@
+{
+ "name": "ncbi_genome_refseq_bsubtilis",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1423/dataset_report?filters.assembly_source=refseq&page_size=10",
+ "params": {
+  "taxId": "1423"
+ },
+ "recordedAt": "2026-12-01T01:08:08.650386Z",
+ "status": 200,
+ "latencyMs": 312,
+ "bytes": 39006,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000009045.1",
+    "current_accession": "GCF_000009045.1",
+    "paired_accession": "GCA_000009045.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 224308,
+     "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+     "infraspecific_names": {
+      "strain": "168"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000009045.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by BSNR"
+     },
+     "assembly_name": "ASM904v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA76",
+         "title": "Model organism for prokaryotic cell differentiation and development"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA76",
+     "release_date": "2009-03-17",
+     "submitter": "BSNR",
+     "refseq_category": "reference genome",
+     "biosample": {
+      "accession": "SAMEA3138188",
+      "last_updated": "2026-07-26T08:36:50.227",
+      "publication_date": "2014-11-20T00:00:00.000",
+      "submission_date": "2014-11-21T08:58:17.646",
+      "sample_ids": [
+       {
+        "db": "SRA",
+        "value": "ERS610123"
+       }
+      ],
+      "description": {
+       "title": "GCA_000009045",
+       "organism": {
+        "tax_id": 224308,
+        "organism_name": "Bacillus subtilis subsp. subtilis str. 168"
+       }
+      },
+      "owner": {
+       "name": "EBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "Alias",
+        "value": "GCA_000009045"
+       },
+       {
+        "name": "Broker name",
+        "value": "European Nucleotide Archive"
+       },
+       {
+        "name": "ENA checklist",
+        "value": "ERC000011"
+       },
+       {
+        "name": "INSDC center alias",
+        "value": "EBI"
+       },
+       {
+        "name": "INSDC center name",
+        "value": "European Bioinformatics Institute"
+       },
+       {
+        "name": "INSDC first public",
+        "value": "2014-11-20T12:20:15Z"
+       },
+       {
+        "name": "INSDC last update",
+        "value": "2014-11-20T11:47:17Z"
+       },
+       {
+        "name": "INSDC status",
+        "value": "public"
+       },
+       {
+        "name": "SRA accession",
+        "value": "ERS610123"
+       },
+       {
+        "name": "sample_name",
+        "value": "ERS610123"
+       },
+       {
+        "name": "Title",
+        "value": "BioSample entry for genome collection GCA_000009045"
+       },
+       {
+        "name": "strain",
+        "value": "168"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-11-21T08:58:17.647"
+      },
+      "sample_name": "ERS610123",
+      "strain": "168"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4215606",
+     "total_ungapped_length": "4215606",
+     "number_of_contigs": 1,
+     "contig_n50": 4215606,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4215606,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4215606",
+     "gc_count": "1834396",
+     "gc_percent": 43.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2021-02-12",
+     "stats": {
+      "gene_counts": {
+       "total": 4536,
+       "protein_coding": 4237,
+       "non_coding": 211,
+       "pseudogene": 88
+      }
+     }
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 98.62,
+     "contamination": 1.32,
+     "completeness_percentile": 97.2813
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis subsp. subtilis str. 168",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000344745.1",
+      "organism_name": "Bacillus subtilis subsp. subtilis 6051-HGW",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000344745.1",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_029537415.2",
+    "current_accession": "GCF_029537415.2",
+    "paired_accession": "GCA_029537415.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1423,
+     "organism_name": "Bacillus subtilis",
+     "infraspecific_names": {
+      "strain": "DSM 10"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_029537415.2",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM2953741v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA941188",
+         "title": "Complete genome sequences of 52 Bacillus and Priestia strains isolated from West-African fermentations and 26 reference strains from the DSMZ collection"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA941188",
+     "release_date": "2025-04-15",
+     "submitter": "University of Copenhagen",
+     "sequencing_tech": "Oxford Nanopore PromethION - SUP model",
+     "assembly_method": "Hybracter v. 0.9.0",
+     "biosample": {
+      "accession": "SAMN33591689",
+      "last_updated": "2026-09-01T19:56:05.894",
+      "publication_date": "2023-03-06T00:00:00.000",
+      "submission_date": "2023-03-06T07:21:04.193",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "DSM10"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS16968655"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Bacillus subtilis",
+       "organism": {
+        "tax_id": 1423,
+        "organism_name": "Bacillus subtilis"
+       }
+      },
+      "owner": {
+       "name": "University of Copenhagen",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA941188"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "DSM 10"
+       },
+       {
+        "name": "note",
+        "value": "Marburg"
+       },
+       {
+        "name": "isolation_source",
+        "value": "missing"
+       },
+       {
+        "name": "culture_collection",
+        "value": "DSM:10"
+       },
+       {
+        "name": "collection_date",
+        "value": "not applicable"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "not applicable"
+       },
+       {
+        "name": "sample_type",
+        "value": "cell culture"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not applicable"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       },
+       {
+        "name": "subsrc_note",
+        "value": "Marburg"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2023-03-06T07:21:04.195"
+      },
+      "collection_date": "not applicable",
+      "geo_loc_name": "not applicable",
+      "isolation_source": "missing",
+      "lat_lon": "not applicable",
+      "strain": "DSM 10"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4299842",
+     "total_ungapped_length": "4299842",
+     "number_of_contigs": 2,
+     "contig_n50": 4215627,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4215627,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4299842",
+     "gc_count": "1863970",
+     "gc_percent": 43.5,
+     "genome_coverage": "86.5864"
+    },
+    "annotation_info": {
+     "name": "GCF_029537415.2-RS_2025_04_18",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-04-18",
+     "stats": {
+      "gene_counts": {
+       "total": 4534,
+       "protein_coding": 4349,
+       "non_coding": 123,
+       "pseudogene": 62
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.51,
+     "contamination": 1.33,
+     "completeness_percentile": 88.4752
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.04,
+      "type_assembly_coverage": 100
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.04,
+      "type_assembly_coverage": 100
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_002055965.1",
+    "current_accession": "GCF_002055965.1",
+    "paired_accession": "GCA_002055965.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1423,
+     "organism_name": "Bacillus subtilis",
+     "infraspecific_names": {
+      "strain": "NCIB 3610"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_002055965.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM205596v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA377766",
+         "title": "Bacillus subtilis NCIB 3610"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA377766",
+     "release_date": "2017-03-21",
+     "submitter": "University of Michigan, Ann Arbor",
+     "sequencing_tech": "PacBio",
+     "assembly_method": "Celera Assembler v. 8.1",
+     "biosample": {
+      "accession": "SAMN06472805",
+      "last_updated": "2026-08-30T04:47:33.038",
+      "publication_date": "2017-03-02T00:00:00.000",
+      "submission_date": "2017-03-02T19:27:04.236",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "DK1042"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS2029034"
+       }
+      ],
+      "description": {
+       "title": "Bacillus subtilis str. NCIB 3610",
+       "organism": {
+        "tax_id": 1423,
+        "organism_name": "Bacillus subtilis"
+       },
+       "comment": "Bacillus subtilis str. NCIB 3610 (abbreviated as 3610) is a derivative of Marburg showing genomic similarity to B. subtilis 168"
+      },
+      "owner": {
+       "name": "University of Michigan, Ann Arbor",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "NCIB 3610"
+       },
+       {
+        "name": "host",
+        "value": "not applicable"
+       },
+       {
+        "name": "isolation_source",
+        "value": "missing"
+       },
+       {
+        "name": "collection_date",
+        "value": "not collected"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "not applicable"
+       },
+       {
+        "name": "sample_type",
+        "value": "missing"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2017-03-02T19:27:04.238"
+      },
+      "collection_date": "not collected",
+      "geo_loc_name": "not applicable",
+      "host": "not applicable",
+      "isolation_source": "missing",
+      "strain": "NCIB 3610"
+     },
+     "comments": "Bacteria and source DNA available from Lyle Simmons, 830N University Ave, Kraus Natural Science Building Room 4141, Ann Arbor, MI, 48109.\nThe annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4299822",
+     "total_ungapped_length": "4299822",
+     "number_of_contigs": 2,
+     "contig_n50": 4215607,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4215607,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4299822",
+     "gc_count": "1863970",
+     "gc_percent": 43.5,
+     "genome_coverage": "625"
+    },
+    "annotation_info": {
+     "name": "GCF_002055965.1-RS_2025_06_29",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-29",
+     "stats": {
+      "gene_counts": {
+       "total": 4532,
+       "protein_coding": 4339,
+       "non_coding": 123,
+       "pseudogene": 70
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.89,
+     "contamination": 1.33,
+     "completeness_percentile": 63.357
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Bacillus subtilis",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_029537415.2",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "best_ani_match": {
+      "assembly": "GCA_029537415.2",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_037914925.1",
+    "current_accession": "GCF_037914925.1",
+    "paired_accession": "GCA_037914925.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1423,
+     "organism_name": "Bacillus subtilis",
+     "infraspecific_names": {
+      "strain": "DSM 10"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_037914925.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM3791492v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA607328",
+         "title": "Whole-genome sequencing of bacteria, fungi, plants, and metagenomes"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA607328",
+     "release_date": "2024-03-30",
+     "submitter": "Lawrence Berkeley National Laboratory",
+     "sequencing_tech": "Illumina MiSeq, Oxford Nanopore MiniION",
+     "assembly_method": "Unicycler v. v0.4.9b",
+     "biosample": {
+      "accession": "SAMN40298372",
+      "last_updated": "2024-03-22T14:41:24.968",
+      "publication_date": "2024-03-07T00:00:00.000",
+      "submission_date": "2024-03-07T10:34:04.836",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Bacillus subtilis FELIX_MS350"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS20686594"
+       }
+      ],
+      "description": {
+       "title": "Bacillus subtilis FELIX_MS350",
+       "organism": {
+        "tax_id": 1423,
+        "organism_name": "Bacillus subtilis"
+       }
+      },
+      "owner": {
+       "name": "Lawrence Berkeley National Lab",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA607328"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "DSM 10"
+       },
+       {
+        "name": "host",
+        "value": "missing"
+       },
+       {
+        "name": "collection_date",
+        "value": "missing"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "missing"
+       },
+       {
+        "name": "sample_type",
+        "value": "whole organism"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       },
+       {
+        "name": "genotype",
+        "value": "missing"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2024-03-07T10:34:04.838"
+      },
+      "collection_date": "missing",
+      "geo_loc_name": "missing",
+      "host": "missing",
+      "strain": "DSM 10"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4295479",
+     "total_ungapped_length": "4295479",
+     "number_of_contigs": 2,
+     "contig_n50": 4211264,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4211264,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4295479",
+     "gc_count": "1861785",
+     "gc_percent": 43.5,
+     "genome_coverage": "89.01"
+    },
+    "annotation_info": {
+     "name": "GCF_037914925.1-RS_2025_04_28",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-04-28",
+     "stats": {
+      "gene_counts": {
+       "total": 4535,
+       "protein_coding": 4355,
+       "non_coding": 123,
+       "pseudogene": 57
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.6,
+     "contamination": 1.33,
+     "completeness_percentile": 93.2624
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.04,
+      "type_assembly_coverage": 99.9
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.04,
+      "type_assembly_coverage": 99.9
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_029027845.1",
+    "current_accession": "GCF_029027845.1",
+    "paired_accession": "GCA_029027845.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1423,
+     "organism_name": "Bacillus subtilis",
+     "infraspecific_names": {
+      "strain": "NCIB 3610"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_029027845.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM2902784v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA817865",
+         "title": "Bacillus subtilis strain:NCIB 3610 | isolate:soil Genome sequencing"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA817865",
+     "release_date": "2023-03-08",
+     "submitter": "Shenzhen University",
+     "sequencing_tech": "Nanopore; Illumina PE150",
+     "assembly_method": "Unicycler v. MAY-2021",
+     "biosample": {
+      "accession": "SAMN26811691",
+      "last_updated": "2023-01-01T00:56:22.460",
+      "publication_date": "2023-01-01T00:56:22.460",
+      "submission_date": "2022-03-20T04:00:20.163",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "XY-tm3MB"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Bacillus subtilis",
+       "organism": {
+        "tax_id": 1423,
+        "organism_name": "Bacillus subtilis"
+       }
+      },
+      "owner": {
+       "name": "Shenzhen University",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA817865"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "NCIB 3610"
+       },
+       {
+        "name": "isolation_source",
+        "value": "soil"
+       },
+       {
+        "name": "collection_date",
+        "value": "2021-04-11"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "China: Shenzhen"
+       },
+       {
+        "name": "sample_type",
+        "value": "bacterial culture"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2023-01-01T00:56:22.460"
+      },
+      "collection_date": "2021-04-11",
+      "geo_loc_name": "China: Shenzhen",
+      "isolation_source": "soil",
+      "strain": "NCIB 3610"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4295123",
+     "total_ungapped_length": "4295123",
+     "number_of_contigs": 2,
+     "contig_n50": 4210909,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4210909,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4295123",
+     "gc_count": "1861615",
+     "gc_percent": 43.5,
+     "genome_coverage": "998"
+    },
+    "annotation_info": {
+     "name": "GCF_029027845.1-RS_2025_05_18",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-05-18",
+     "stats": {
+      "gene_counts": {
+       "total": 4535,
+       "protein_coding": 4352,
+       "non_coding": 122,
+       "pseudogene": 61
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.51,
+     "contamination": 1.33,
+     "completeness_percentile": 88.4752
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.04,
+      "type_assembly_coverage": 99.89
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 98.04,
+      "type_assembly_coverage": 99.89
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_013009385.1",
+    "current_accession": "GCF_013009385.1",
+    "paired_accession": "GCA_013009385.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 224308,
+     "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+     "infraspecific_names": {
+      "strain": "168"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_013009385.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM1300938v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA626600",
+         "title": "Phage recombination drives evolution of spore-forming Bacilli"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA626600",
+     "release_date": "2020-05-11",
+     "submitter": "Dansk: Universitet",
+     "sequencing_tech": "PacBio",
+     "assembly_method": "HGAP v. 3",
+     "biosample": {
+      "accession": "SAMN14645747",
+      "last_updated": "2026-06-21T04:23:29.000",
+      "publication_date": "2020-04-20T00:00:00.000",
+      "submission_date": "2020-04-20T11:59:07.603",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "B410mB"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Bacillus subtilis subsp. subtilis str. 168",
+       "organism": {
+        "tax_id": 224308,
+        "organism_name": "Bacillus subtilis subsp. subtilis str. 168"
+       }
+      },
+      "owner": {
+       "name": "Dansk: Universitet",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA626600"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "168"
+       },
+       {
+        "name": "subsrc_note",
+        "value": "evolved population 4 of biofilm-deficient mutant"
+       },
+       {
+        "name": "isolation_source",
+        "value": "liquid-air interface biofilm"
+       },
+       {
+        "name": "collection_date",
+        "value": "2016"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Germany: Jena"
+       },
+       {
+        "name": "sample_type",
+        "value": "single isolate"
+       },
+       {
+        "name": "genotype",
+        "value": "rearrangements within prophage region"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2020-04-20T11:59:07.605"
+      },
+      "collection_date": "2016",
+      "geo_loc_name": "Germany: Jena",
+      "isolation_source": "liquid-air interface biofilm",
+      "strain": "168"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4316079",
+     "total_ungapped_length": "4316079",
+     "number_of_contigs": 1,
+     "contig_n50": 4316079,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4316079,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4316079",
+     "gc_count": "1866506",
+     "gc_percent": 43,
+     "genome_coverage": "189.95"
+    },
+    "annotation_info": {
+     "name": "GCF_013009385.1-RS_2025_06_30",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-30",
+     "stats": {
+      "gene_counts": {
+       "total": 4580,
+       "protein_coding": 4338,
+       "non_coding": 121,
+       "pseudogene": 121
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.25,
+     "contamination": 1.32,
+     "completeness_percentile": 37.766
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis subsp. subtilis str. 168",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_012931705.2",
+      "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 97.21,
+      "type_assembly_coverage": 99.25
+     },
+     "best_ani_match": {
+      "assembly": "GCA_012931705.2",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 97.21,
+      "type_assembly_coverage": 99.25
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_012931705.2",
+    "current_accession": "GCF_012931705.2",
+    "paired_accession": "GCA_012931705.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 224308,
+     "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+     "infraspecific_names": {
+      "strain": "168"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_012931705.2",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM1293170v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA626600",
+         "title": "Phage recombination drives evolution of spore-forming Bacilli"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA626600",
+     "release_date": "2020-12-04",
+     "submitter": "Dansk: Universitet",
+     "sequencing_tech": "PacBio",
+     "assembly_method": "HGAP v. 3",
+     "biosample": {
+      "accession": "SAMN14645746",
+      "last_updated": "2026-06-21T04:23:28.976",
+      "publication_date": "2020-04-20T00:00:00.000",
+      "submission_date": "2020-04-20T11:59:07.583",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "B310mA"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Bacillus subtilis subsp. subtilis str. 168",
+       "organism": {
+        "tax_id": 224308,
+        "organism_name": "Bacillus subtilis subsp. subtilis str. 168"
+       }
+      },
+      "owner": {
+       "name": "Dansk: Universitet",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA626600"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "168"
+       },
+       {
+        "name": "subsrc_note",
+        "value": "evolved population 3 of biofilm-deficient mutant; rearrangements within prophage region"
+       },
+       {
+        "name": "isolation_source",
+        "value": "liquid-air interface biofilm"
+       },
+       {
+        "name": "collection_date",
+        "value": "2016"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Germany: Jena"
+       },
+       {
+        "name": "sample_type",
+        "value": "single isolate"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2020-04-20T11:59:07.585"
+      },
+      "collection_date": "2016",
+      "geo_loc_name": "Germany: Jena",
+      "isolation_source": "liquid-air interface biofilm",
+      "strain": "168"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4227167",
+     "total_ungapped_length": "4227167",
+     "number_of_contigs": 1,
+     "contig_n50": 4227167,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4227167,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4227167",
+     "gc_count": "1838529",
+     "gc_percent": 43.5,
+     "genome_coverage": "223.23"
+    },
+    "annotation_info": {
+     "name": "GCF_012931705.2-RS_2025_06_29",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-29",
+     "stats": {
+      "gene_counts": {
+       "total": 4444,
+       "protein_coding": 4230,
+       "non_coding": 121,
+       "pseudogene": 93
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.78,
+     "contamination": 1.32,
+     "completeness_percentile": 57.6241
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis subsp. subtilis str. 168",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_013009385.1",
+      "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 99.25,
+      "type_assembly_coverage": 97.21
+     },
+     "best_ani_match": {
+      "assembly": "GCA_013009385.1",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 99.25,
+      "type_assembly_coverage": 97.21
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_037414465.1",
+    "current_accession": "GCF_037414465.1",
+    "paired_accession": "GCA_037414465.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 224308,
+     "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+     "infraspecific_names": {
+      "strain": "168"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_037414465.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM3741446v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA607328",
+         "title": "Whole-genome sequencing of bacteria, fungi, plants, and metagenomes"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA607328",
+     "release_date": "2024-03-20",
+     "submitter": "Lawrence Berkeley National Laboratory",
+     "sequencing_tech": "Illumina MiSeq, Oxford Nanopore MiniION",
+     "assembly_method": "Unicycler v. v0.4.8",
+     "biosample": {
+      "accession": "SAMN40298358",
+      "last_updated": "2026-07-27T22:37:23.136",
+      "publication_date": "2024-03-07T00:00:00.000",
+      "submission_date": "2024-03-07T10:34:04.693",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Bacillus subtilis FELIX_MS257"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS20686587"
+       }
+      ],
+      "description": {
+       "title": "Bacillus subtilis FELIX_MS257",
+       "organism": {
+        "tax_id": 224308,
+        "organism_name": "Bacillus subtilis subsp. subtilis str. 168"
+       }
+      },
+      "owner": {
+       "name": "Lawrence Berkeley National Lab",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA607328"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "168"
+       },
+       {
+        "name": "host",
+        "value": "missing"
+       },
+       {
+        "name": "collection_date",
+        "value": "missing"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "missing"
+       },
+       {
+        "name": "sample_type",
+        "value": "whole organism"
+       },
+       {
+        "name": "genotype",
+        "value": "trpC2 amyE::PspoIIE-gfp Cm-r"
+       },
+       {
+        "name": "biol_stat",
+        "value": "engineered mutant"
+       },
+       {
+        "name": "genetic_mod",
+        "value": "homolgous recombination"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2024-03-07T10:34:04.695"
+      },
+      "collection_date": "missing",
+      "geo_loc_name": "missing",
+      "host": "missing",
+      "strain": "168"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4217427",
+     "total_ungapped_length": "4217427",
+     "number_of_contigs": 1,
+     "contig_n50": 4217427,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4217427,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4217427",
+     "gc_count": "1835060",
+     "gc_percent": 43.5,
+     "genome_coverage": "519.45"
+    },
+    "annotation_info": {
+     "name": "GCF_037414465.1-RS_2025_04_28",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-04-28",
+     "stats": {
+      "gene_counts": {
+       "total": 4438,
+       "protein_coding": 4253,
+       "non_coding": 121,
+       "pseudogene": 64
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.6,
+     "contamination": 1.32,
+     "completeness_percentile": 93.2624
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis subsp. subtilis str. 168",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 99.95,
+      "type_assembly_coverage": 99.99
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 99.95,
+      "type_assembly_coverage": 99.99
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_032681245.1",
+    "current_accession": "GCF_032681245.1",
+    "paired_accession": "GCA_032681245.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 224308,
+     "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+     "infraspecific_names": {
+      "strain": "168"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_032681245.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM3268124v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA607328",
+         "title": "Whole-genome sequencing of bacteria, fungi, plants, and metagenomes"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA607328",
+     "release_date": "2023-10-15",
+     "submitter": "Lawrence Berkeley National Laboratory",
+     "sequencing_tech": "Illumina MiSeq, Oxford Nanopore MiniION",
+     "assembly_method": "Unicycler v. v0.4.9b",
+     "biosample": {
+      "accession": "SAMN37648158",
+      "last_updated": "2026-07-27T19:50:46.007",
+      "publication_date": "2023-10-02T00:00:00.000",
+      "submission_date": "2023-10-02T13:43:04.616",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Bacillus subtilis FELIX_MS746"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS19041655"
+       }
+      ],
+      "description": {
+       "title": "Bacillus subtilis FELIX_MS746",
+       "organism": {
+        "tax_id": 224308,
+        "organism_name": "Bacillus subtilis subsp. subtilis str. 168"
+       }
+      },
+      "owner": {
+       "name": "Lawrence Berkeley National Lab",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA607328"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "168"
+       },
+       {
+        "name": "host",
+        "value": "missing"
+       },
+       {
+        "name": "collection_date",
+        "value": "missing"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "missing"
+       },
+       {
+        "name": "sample_type",
+        "value": "whole organism"
+       },
+       {
+        "name": "genotype",
+        "value": "trpC2 amyE(WPRE; amyE'; 'amyE; GNAT; KanR; pUC19_MCS)"
+       },
+       {
+        "name": "biol_stat",
+        "value": "engineered mutant"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2023-10-02T13:43:04.617"
+      },
+      "collection_date": "missing",
+      "geo_loc_name": "missing",
+      "host": "missing",
+      "strain": "168"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4217417",
+     "total_ungapped_length": "4217417",
+     "number_of_contigs": 1,
+     "contig_n50": 4217417,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4217417,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4217417",
+     "gc_count": "1835234",
+     "gc_percent": 43.5,
+     "genome_coverage": "70.33"
+    },
+    "annotation_info": {
+     "name": "GCF_032681245.1-RS_2025_01_07",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-01-07",
+     "stats": {
+      "gene_counts": {
+       "total": 4437,
+       "protein_coding": 4252,
+       "non_coding": 121,
+       "pseudogene": 64
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.9"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.6,
+     "contamination": 1.32,
+     "completeness_percentile": 93.2624
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis subsp. subtilis str. 168",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 99.95,
+      "type_assembly_coverage": 99.99
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 99.95,
+      "type_assembly_coverage": 99.99
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_000789275.1",
+    "current_accession": "GCF_000789275.1",
+    "paired_accession": "GCA_000789275.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 224308,
+     "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+     "infraspecific_names": {
+      "strain": "168"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000789275.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM78927v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA268543",
+         "title": "Altered germination properties of Bacillus subtilis 168 strains"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA268543",
+     "release_date": "2014-12-04",
+     "submitter": "Medical University of Gdansk",
+     "sequencing_tech": "Illumina HiSeq",
+     "assembly_method": "CLC NGS Cell v. unknown",
+     "biosample": {
+      "accession": "SAMN03222589",
+      "last_updated": "2026-06-21T02:10:50.584",
+      "publication_date": "2014-11-26T00:00:00.000",
+      "submission_date": "2014-11-26T02:19:13.556",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "BS168F"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS752745"
+       }
+      ],
+      "description": {
+       "title": "Bacillus subtilis subsp. subtilis 168F",
+       "organism": {
+        "tax_id": 224308,
+        "organism_name": "Bacillus subtilis subsp. subtilis str. 168"
+       }
+      },
+      "owner": {
+       "name": "Medical University of Gdansk",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA268543"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "168"
+       },
+       {
+        "name": "collection_date",
+        "value": "2000"
+       },
+       {
+        "name": "sample_type",
+        "value": "bacterial cell culture"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "France"
+       },
+       {
+        "name": "isolation_source",
+        "value": "laboratory strain"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Bacillus subtilis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-11-28T13:22:35"
+      },
+      "collection_date": "2000",
+      "geo_loc_name": "France",
+      "isolation_source": "laboratory strain",
+      "strain": "168"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4215619",
+     "total_ungapped_length": "4215619",
+     "number_of_contigs": 1,
+     "contig_n50": 4215619,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4215619,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4215619",
+     "gc_count": "1834406",
+     "gc_percent": 43.5,
+     "genome_coverage": "10"
+    },
+    "annotation_info": {
+     "name": "GCF_000789275.1-RS_2025_06_28",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-28",
+     "stats": {
+      "gene_counts": {
+       "total": 4432,
+       "protein_coding": 4257,
+       "non_coding": 121,
+       "pseudogene": 54
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Bacillus subtilis",
+     "checkm_species_tax_id": 1423,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.62,
+     "contamination": 1.32,
+     "completeness_percentile": 97.2813
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "derived_species_match",
+     "submitted_organism": "Bacillus subtilis subsp. subtilis str. 168",
+     "submitted_species": "Bacillus subtilis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis subsp. subtilis str. 168",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000009045.1",
+      "organism_name": "Bacillus subtilis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 1310,
+  "next_page_token": "eNrjMo1WMnU2DDE0Mne2tDQ1tzAxtjAAAnMLSyNzU0sLSwslHQUld2e3eLignqFSLABEcwun"
+ }
+}

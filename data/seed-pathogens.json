@@ -1,0 +1,2449 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-11-30",
+ "generator": "tools/buildseed (Phase 1 prototype: scratch/seed/verify.py)",
+ "lists": {
+  "who-bppl-2024": {
+   "title": "WHO Bacterial Priority Pathogens List, 2024",
+   "publisher": "World Health Organization",
+   "year": 2024,
+   "url": "https://www.who.int/publications/i/item/9789240093461",
+   "citation": "WHO bacterial priority pathogens list, 2024. Geneva: World Health Organization; 2024. Licence: CC BY-NC-SA 3.0 IGO."
+  },
+  "who-fppl-2022": {
+   "title": "WHO Fungal Priority Pathogens List, 2022",
+   "publisher": "World Health Organization",
+   "year": 2022,
+   "url": "https://www.who.int/publications/i/item/9789240060241",
+   "citation": "WHO fungal priority pathogens list to guide research, development and public health action. Geneva: World Health Organization; 2022. Licence: CC BY-NC-SA 3.0 IGO."
+  },
+  "who-epidemic-2024": {
+   "title": "WHO Pathogens Prioritization for Epidemic and Pandemic Research Preparedness, 2024 (Table 1)",
+   "publisher": "World Health Organization",
+   "year": 2024,
+   "url": "https://www.who.int/publications/m/item/pathogens-prioritization-a-scientific-framework-for-epidemic-and-pandemic-research-preparedness",
+   "citation": "Pathogens prioritization: a scientific framework for epidemic and pandemic research preparedness. Geneva: World Health Organization; 2024."
+  },
+  "cdc-ar-threats-2026": {
+   "title": "CDC Antimicrobial Resistance Threats Report, 2026 update",
+   "publisher": "U.S. Centers for Disease Control and Prevention",
+   "year": 2026,
+   "url": "https://arpsp.cdc.gov/artr/antimicrobial-resistance-threats",
+   "citation": "CDC. Antimicrobial Resistance Threats Report, 2026 update. Atlanta, GA: U.S. Department of Health and Human Services, CDC; 2026."
+  },
+  "cdc-nndss-2026": {
+   "title": "CDC National Notifiable Conditions (infectious), 2026",
+   "publisher": "U.S. Centers for Disease Control and Prevention",
+   "year": 2026,
+   "url": "https://ndc.services.cdc.gov/search-results-year/",
+   "citation": "CDC National Notifiable Diseases Surveillance System. 2026 National Notifiable Conditions."
+  },
+  "who-ntd": {
+   "title": "WHO list of neglected tropical diseases",
+   "publisher": "World Health Organization",
+   "year": 2026,
+   "url": "https://www.who.int/news-room/questions-and-answers/item/neglected-tropical-diseases",
+   "citation": "World Health Organization. Neglected tropical diseases (Q&A), accessed 2026-11-30."
+  }
+ },
+ "entries": [
+  {
+   "taxId": 469,
+   "scientificName": "Acinetobacter",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "urgent",
+     "listedAs": "Carbapenem-resistant Acinetobacter"
+    }
+   ]
+  },
+  {
+   "taxId": 470,
+   "scientificName": "Acinetobacter baumannii",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "critical",
+     "listedAs": "Acinetobacter baumannii, carbapenem-resistant"
+    }
+   ]
+  },
+  {
+   "taxId": 2955291,
+   "scientificName": "Alphainfluenzavirus influenzae",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Alphainfluenzavirus influenzae (subtypes H1, H2, H3, H5, H6, H7, H10)"
+    }
+   ]
+  },
+  {
+   "taxId": 3426298,
+   "scientificName": "Alphavirus chikungunya",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Alphavirus chikungunya"
+    }
+   ]
+  },
+  {
+   "taxId": 3426322,
+   "scientificName": "Alphavirus venezuelan",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Alphavirus venezuelan"
+    }
+   ]
+  },
+  {
+   "taxId": 948,
+   "scientificName": "Anaplasma phagocytophilum",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Anaplasma phagocytophilum"
+    }
+   ]
+  },
+  {
+   "taxId": 51022,
+   "scientificName": "Ancylostoma duodenale",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Soil-transmitted helminthiases",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
+      "term": "Ancylostoma duodenale"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 6252,
+   "scientificName": "Ascaris lumbricoides",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Soil-transmitted helminthiases",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
+      "term": "Ascaris lumbricoides"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 746128,
+   "scientificName": "Aspergillus fumigatus",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "critical",
+     "listedAs": "Aspergillus fumigatus"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "watch",
+     "listedAs": "Azole-resistant Aspergillus fumigatus"
+    }
+   ]
+  },
+  {
+   "taxId": 5864,
+   "scientificName": "Babesia",
+   "rank": "genus",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Babesiosis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/babesiosis/about/index.html",
+      "term": "Babesia"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 1392,
+   "scientificName": "Bacillus anthracis",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Anthrax",
+     "mappingEvidence": {
+      "url": "https://medlineplus.gov/anthrax.html",
+      "term": "Bacillus anthracis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 2748958,
+   "scientificName": "Bandavirus dabieense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Bandavirus dabieense"
+    }
+   ]
+  },
+  {
+   "taxId": 520,
+   "scientificName": "Bordetella pertussis",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "watch",
+     "listedAs": "Drug-resistant Bordetella pertussis"
+    }
+   ]
+  },
+  {
+   "taxId": 139,
+   "scientificName": "Borreliella burgdorferi",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Lyme disease",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/lyme/about/index.html",
+      "term": "Borrelia burgdorferi"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 234,
+   "scientificName": "Brucella",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Brucellosis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/brucellosis",
+      "term": "Brucella"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 6279,
+   "scientificName": "Brugia malayi",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Lymphatic filariasis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
+      "term": "Brugia malayi"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 28450,
+   "scientificName": "Burkholderia pseudomallei",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Melioidosis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/melioidosis/about/index.html",
+      "term": "Burkholderia pseudomallei"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 194,
+   "scientificName": "Campylobacter",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Drug-resistant Campylobacter"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Campylobacteriosis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/campylobacter",
+      "term": "Campylobacter"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5475,
+   "scientificName": "Candida",
+   "rank": "genus",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Drug-resistant Candida"
+    }
+   ]
+  },
+  {
+   "taxId": 5476,
+   "scientificName": "Candida albicans",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "critical",
+     "listedAs": "Candida albicans"
+    }
+   ]
+  },
+  {
+   "taxId": 5482,
+   "scientificName": "Candida tropicalis",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "high",
+     "listedAs": "Candida tropicalis"
+    }
+   ]
+  },
+  {
+   "taxId": 498019,
+   "scientificName": "Candidozyma auris",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "critical",
+     "listedAs": "Candida auris"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "urgent",
+     "listedAs": "Candida auris (C. auris)"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Candida auris, clinical"
+    }
+   ]
+  },
+  {
+   "taxId": 37124,
+   "scientificName": "Chikungunya virus",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Chikungunya virus disease"
+    },
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Chikungunya",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chikungunya",
+      "term": "chikungunya virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 813,
+   "scientificName": "Chlamydia trachomatis",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Chlamydia trachomatis infection"
+    },
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Trachoma",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/trachoma",
+      "term": "Chlamydia trachomatis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 1496,
+   "scientificName": "Clostridioides difficile",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Clostridioides difficile (C. diff)"
+    }
+   ]
+  },
+  {
+   "taxId": 1491,
+   "scientificName": "Clostridium botulinum",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Botulism",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/botulism",
+      "term": "Clostridium botulinum"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 1513,
+   "scientificName": "Clostridium tetani",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Tetanus",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tetanus",
+      "term": "Clostridium tetani"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5500,
+   "scientificName": "Coccidioides",
+   "rank": "genus",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "medium",
+     "listedAs": "Coccidioides spp."
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Coccidioidomycosis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/valley-fever/about/index.html",
+      "term": "Coccidioides"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 1717,
+   "scientificName": "Corynebacterium diphtheriae",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Diphtheria",
+     "mappingEvidence": {
+      "url": "https://medlineplus.gov/ency/article/001608.htm",
+      "term": "Corynebacterium diphtheriae"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 777,
+   "scientificName": "Coxiella burnetii",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Q fever",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/q-fever/about/index.html",
+      "term": "Coxiella burnetii"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 413496,
+   "scientificName": "Cronobacter",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Invasive Cronobacter infection among infants"
+    }
+   ]
+  },
+  {
+   "taxId": 37769,
+   "scientificName": "Cryptococcus gattii",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "medium",
+     "listedAs": "Cryptococcus gattii"
+    }
+   ]
+  },
+  {
+   "taxId": 5207,
+   "scientificName": "Cryptococcus neoformans",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "critical",
+     "listedAs": "Cryptococcus neoformans"
+    }
+   ]
+  },
+  {
+   "taxId": 5806,
+   "scientificName": "Cryptosporidium",
+   "rank": "genus",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Cryptosporidiosis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/cryptosporidium/about/index.html",
+      "term": "Cryptosporidium"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 88456,
+   "scientificName": "Cyclospora cayetanensis",
+   "rank": "species",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Cyclosporiasis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/cyclosporiasis/about/index.html",
+      "term": "Cyclospora cayetanensis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 318479,
+   "scientificName": "Dracunculus medinensis",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Dracunculiasis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease)",
+      "term": "Dracunculus medinensis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 11021,
+   "scientificName": "Eastern equine encephalitis virus",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Eastern equine encephalitis virus disease"
+    }
+   ]
+  },
+  {
+   "taxId": 6210,
+   "scientificName": "Echinococcus granulosus",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Echinococcosis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/echinococcosis",
+      "term": "Echinococcus granulosus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 6211,
+   "scientificName": "Echinococcus multilocularis",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Echinococcosis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/echinococcosis",
+      "term": "E. multilocularis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 945,
+   "scientificName": "Ehrlichia chaffeensis",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Ehrlichia chaffeensis"
+    }
+   ]
+  },
+  {
+   "taxId": 947,
+   "scientificName": "Ehrlichia ewingii",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Ehrlichia ewingii"
+    }
+   ]
+  },
+  {
+   "taxId": 91347,
+   "scientificName": "Enterobacterales",
+   "rank": "order",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "critical",
+     "listedAs": "Enterobacterales, third-generation cephalosporin- and carbapenem-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "urgent",
+     "listedAs": "Carbapenem-resistant Enterobacterales (CRE)"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Extended-spectrum cephalosporin-resistant Enterobacterales (ESC-RE)"
+    }
+   ]
+  },
+  {
+   "taxId": 1350,
+   "scientificName": "Enterococcus",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Vancomycin-resistant Enterococcus (VRE)"
+    }
+   ]
+  },
+  {
+   "taxId": 1352,
+   "scientificName": "Enterococcus faecium",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "high",
+     "listedAs": "Enterococcus faecium, vancomycin-resistant"
+    }
+   ]
+  },
+  {
+   "taxId": 3428500,
+   "scientificName": "Enterovirus alphacoxsackie",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Enterovirus alphacoxsackie (type 71)"
+    }
+   ]
+  },
+  {
+   "taxId": 3428505,
+   "scientificName": "Enterovirus coxsackiepol",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Enterovirus coxsackiepol"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Poliovirus infection",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis",
+      "term": "poliovirus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3428506,
+   "scientificName": "Enterovirus deconjuncti",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Enterovirus deconjucti (type 68)",
+     "spellingCorrection": {
+      "listed": "Enterovirus deconjucti",
+      "corrected": "Enterovirus deconjuncti"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 562,
+   "scientificName": "Escherichia coli",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Shiga toxin-producing Escherichia coli"
+    }
+   ]
+  },
+  {
+   "taxId": 263,
+   "scientificName": "Francisella tularensis",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Tularemia",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/tularemia/about/index.html",
+      "term": "Francisella tularensis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5506,
+   "scientificName": "Fusarium",
+   "rank": "genus",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "high",
+     "listedAs": "Fusarium spp."
+    }
+   ]
+  },
+  {
+   "taxId": 5741,
+   "scientificName": "Giardia duodenalis",
+   "rank": "species",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Giardiasis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/giardia/about/index.html",
+      "term": "Giardia duodenalis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 727,
+   "scientificName": "Haemophilus influenzae",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "medium",
+     "listedAs": "Haemophilus influenzae, ampicillin-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "watch",
+     "listedAs": "Drug-resistant Haemophilus influenzae (Hi)"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Haemophilus influenzae, invasive disease"
+    }
+   ]
+  },
+  {
+   "taxId": 3052225,
+   "scientificName": "Henipavirus nipahense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Henipavirus nipahense"
+    }
+   ]
+  },
+  {
+   "taxId": 3407641,
+   "scientificName": "Hepatovirus ahepa",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Hepatitis A, acute",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a",
+      "term": "hepatitis A virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5036,
+   "scientificName": "Histoplasma",
+   "rank": "genus",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "high",
+     "listedAs": "Histoplasma spp."
+    }
+   ]
+  },
+  {
+   "taxId": 10335,
+   "scientificName": "Human alphaherpesvirus 3",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Varicella",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/chickenpox/about/index.html",
+      "term": "varicella-zoster virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 11676,
+   "scientificName": "Human immunodeficiency virus 1",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "HIV infection",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+      "term": "human immunodeficiency virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 11320,
+   "scientificName": "Influenza A virus",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Novel influenza A virus infections"
+    }
+   ]
+  },
+  {
+   "taxId": 573,
+   "scientificName": "Klebsiella pneumoniae",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Klebsiella pneumoniae"
+    }
+   ]
+  },
+  {
+   "taxId": 445,
+   "scientificName": "Legionella",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Legionellosis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/legionellosis",
+      "term": "Legionella"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5658,
+   "scientificName": "Leishmania",
+   "rank": "genus",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Leishmaniasis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/leishmaniasis",
+      "term": "Leishmania"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3418650,
+   "scientificName": "Lentivirus humimdef1",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Lentivirus humimdef1"
+    }
+   ]
+  },
+  {
+   "taxId": 171,
+   "scientificName": "Leptospira",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Leptospirosis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/leptospirosis/about/index.html",
+      "term": "Leptospira"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 1639,
+   "scientificName": "Listeria monocytogenes",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Listeriosis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/listeriosis",
+      "term": "Listeria monocytogenes"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5480,
+   "scientificName": "Lodderomyces parapsilosis",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "high",
+     "listedAs": "Candida parapsilosis"
+    }
+   ]
+  },
+  {
+   "taxId": 41688,
+   "scientificName": "Lomentospora prolificans",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "medium",
+     "listedAs": "Lomentospora prolificans"
+    }
+   ]
+  },
+  {
+   "taxId": 11292,
+   "scientificName": "Lyssavirus rabies",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Rabies, human",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+      "term": "rabies virus"
+     }
+    },
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Rabies",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+      "term": "rabies virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3430641,
+   "scientificName": "Mamastrovirus virginiaense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Mamastrovirus virginiaense"
+    }
+   ]
+  },
+  {
+   "taxId": 2169991,
+   "scientificName": "Mammarenavirus juninense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Mammarenavirus juninense"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "New World arenavirus – Junin virus"
+    }
+   ]
+  },
+  {
+   "taxId": 3052310,
+   "scientificName": "Mammarenavirus lassaense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Mammarenavirus lassaense"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Lassa virus",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lassa-fever",
+      "term": "Lassa virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3052314,
+   "scientificName": "Mammarenavirus lujoense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Mammarenavirus lujoense"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Lujo virus"
+    }
+   ]
+  },
+  {
+   "taxId": 3052317,
+   "scientificName": "Mammarenavirus machupoense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "New World arenavirus – Machupo virus"
+    }
+   ]
+  },
+  {
+   "taxId": 3241406,
+   "scientificName": "Mastadenovirus blackbeardi",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Mastadenovirus blackbeardi (serotype 14)"
+    }
+   ]
+  },
+  {
+   "taxId": 2509494,
+   "scientificName": "Merbecovirus",
+   "rank": "subgenus",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Merbecovirus (subgenus)"
+    }
+   ]
+  },
+  {
+   "taxId": 3048148,
+   "scientificName": "Metapneumovirus hominis",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Metapneumovirus hominis"
+    }
+   ]
+  },
+  {
+   "taxId": 4827,
+   "scientificName": "Mucorales",
+   "rank": "order",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "high",
+     "listedAs": "Mucorales"
+    }
+   ]
+  },
+  {
+   "taxId": 1769,
+   "scientificName": "Mycobacterium leprae",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Leprosy (Hansen's Disease)",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/leprosy",
+      "term": "Mycobacterium leprae"
+     }
+    },
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Leprosy",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/leprosy",
+      "term": "Mycobacterium leprae"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 1773,
+   "scientificName": "Mycobacterium tuberculosis",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "critical",
+     "listedAs": "Mycobacterium tuberculosis, rifampicin-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Drug-resistant Mycobacterium tuberculosis"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Tuberculosis",
+     "mappingEvidence": {
+      "url": "https://medlineplus.gov/tuberculosis.html",
+      "term": "Mycobacterium tuberculosis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 1809,
+   "scientificName": "Mycobacterium ulcerans",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Buruli ulcer",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/buruli-ulcer-(mycobacterium-ulcerans-infection)",
+      "term": "Mycobacterium ulcerans"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 2097,
+   "scientificName": "Mycoplasmoides genitalium",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "watch",
+     "listedAs": "Drug-resistant Mycoplasma genitalium"
+    }
+   ]
+  },
+  {
+   "taxId": 5478,
+   "scientificName": "Nakaseomyces glabratus",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "high",
+     "listedAs": "Nakaseomyces glabrata (Candida glabrata)"
+    }
+   ]
+  },
+  {
+   "taxId": 51031,
+   "scientificName": "Necator americanus",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Soil-transmitted helminthiases",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
+      "term": "Necator americanus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 485,
+   "scientificName": "Neisseria gonorrhoeae",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "high",
+     "listedAs": "Neisseria gonorrhoeae, third-generation cephalosporin- and/or fluoroquinolone-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "urgent",
+     "listedAs": "Drug-resistant Neisseria gonorrhoeae"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Gonorrhea",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection)",
+      "term": "Neisseria gonorrhoeae"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 487,
+   "scientificName": "Neisseria meningitidis",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Drug-resistant Neisseria meningitidis"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Meningococcal disease",
+     "mappingEvidence": {
+      "url": "https://medlineplus.gov/ency/article/000608.htm",
+      "term": "Neisseria meningitidis"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 6282,
+   "scientificName": "Onchocerca volvulus",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Onchocerciasis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/onchocerciasis",
+      "term": "Onchocerca volvulus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 1714619,
+   "scientificName": "Orthobornavirus bornaense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthobornavirus bornaense"
+    }
+   ]
+  },
+  {
+   "taxId": 3052429,
+   "scientificName": "Orthobunyavirus oropoucheense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthobunyavirus oropoucheense"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Oropouche Virus Disease"
+    }
+   ]
+  },
+  {
+   "taxId": 3052460,
+   "scientificName": "Orthoebolavirus sudanense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthoebolavirus sudanense"
+    }
+   ]
+  },
+  {
+   "taxId": 3052462,
+   "scientificName": "Orthoebolavirus zairense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthoebolavirus zairense"
+    }
+   ]
+  },
+  {
+   "taxId": 3052464,
+   "scientificName": "Orthoflavivirus denguei",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus denguei"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Dengue virus infections",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+      "term": "dengue virus"
+     }
+    },
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Dengue",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+      "term": "dengue virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3052465,
+   "scientificName": "Orthoflavivirus encephalitidis",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus encephalitidis"
+    }
+   ]
+  },
+  {
+   "taxId": 3046277,
+   "scientificName": "Orthoflavivirus flavi",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus flavi"
+    }
+   ]
+  },
+  {
+   "taxId": 3048448,
+   "scientificName": "Orthoflavivirus nilense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus nilense"
+    }
+   ]
+  },
+  {
+   "taxId": 3048459,
+   "scientificName": "Orthoflavivirus zikaense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthoflavivirus zikaense"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Zika virus disease"
+    }
+   ]
+  },
+  {
+   "taxId": 3052480,
+   "scientificName": "Orthohantavirus hantanense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthohantavirus hantanense"
+    }
+   ]
+  },
+  {
+   "taxId": 3052499,
+   "scientificName": "Orthohantavirus sinnombreense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthohantavirus sinnombreense"
+    }
+   ]
+  },
+  {
+   "taxId": 3052230,
+   "scientificName": "Orthohepacivirus hominis",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Hepatitis C, acute and chronic",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c",
+      "term": "hepatitis C virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3431302,
+   "scientificName": "Orthohepadnavirus hominoidei",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthohepadnavirus hominoidei (genotype C)"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Hepatitis B, acute and chronic",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+      "term": "hepatitis B virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3052505,
+   "scientificName": "Orthomarburgvirus marburgense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthomarburgvirus marburgense"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Marburg virus",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/marburg-virus-disease",
+      "term": "Marburg virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3052518,
+   "scientificName": "Orthonairovirus haemorrhagiae",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthonairovirus haemorrhagiae"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Crimean-Congo hemorrhagic fever virus",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+      "term": "Crimean-Congo haemorrhagic fever"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 2956252,
+   "scientificName": "Orthopicobirnavirus hominis",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthopicobirnavirus hominis"
+    }
+   ]
+  },
+  {
+   "taxId": 3431483,
+   "scientificName": "Orthopoxvirus monkeypox",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthopoxvirus monkeypox"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Mpox virus infection"
+    }
+   ]
+  },
+  {
+   "taxId": 10245,
+   "scientificName": "Orthopoxvirus vaccinia",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthopoxvirus vaccinia"
+    }
+   ]
+  },
+  {
+   "taxId": 3431487,
+   "scientificName": "Orthopoxvirus variola",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthopoxvirus variola"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Smallpox",
+     "mappingEvidence": {
+      "url": "https://medlineplus.gov/smallpox.html",
+      "term": "Variola major virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 3422298,
+   "scientificName": "Orthoreovirus mammalis",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Orthoreovirus mammalis"
+    }
+   ]
+  },
+  {
+   "taxId": 3052560,
+   "scientificName": "Orthorubulavirus parotitidis",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Mumps",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/mumps/about/index.html",
+      "term": "mumps virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 38946,
+   "scientificName": "Paracoccidioides",
+   "rank": "genus",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "medium",
+     "listedAs": "Paracoccidioides spp."
+    }
+   ]
+  },
+  {
+   "taxId": 1678143,
+   "scientificName": "Paslahepevirus balayani",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Paslahepevirus balayani (genotype 3)"
+    }
+   ]
+  },
+  {
+   "taxId": 3052676,
+   "scientificName": "Phlebovirus riftense",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Phlebovirus riftense"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Rift Valley fever virus",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rift-valley-fever",
+      "term": "Rift Valley fever"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 4909,
+   "scientificName": "Pichia kudriavzevii",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "medium",
+     "listedAs": "Pichia kudriavzeveii (Candida krusei)"
+    }
+   ]
+  },
+  {
+   "taxId": 5820,
+   "scientificName": "Plasmodium",
+   "rank": "genus",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Malaria",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+      "term": "Plasmodium"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5833,
+   "scientificName": "Plasmodium falciparum",
+   "rank": "species",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Malaria",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+      "term": "P. falciparum"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 42068,
+   "scientificName": "Pneumocystis jirovecii",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "medium",
+     "listedAs": "Pneumocystis jirovecii"
+    }
+   ]
+  },
+  {
+   "taxId": 11083,
+   "scientificName": "Powassan virus",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Powassan virus disease"
+    }
+   ]
+  },
+  {
+   "taxId": 3052707,
+   "scientificName": "Protoparvovirus carnivoran1",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Protoparvovirus carnivoran",
+     "spellingCorrection": {
+      "listed": "Protoparvovirus carnivoran",
+      "corrected": "Protoparvovirus carnivoran1"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 287,
+   "scientificName": "Pseudomonas aeruginosa",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "high",
+     "listedAs": "Pseudomonas aeruginosa, carbapenem-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Multidrug-resistant Pseudomonas aeruginosa"
+    }
+   ]
+  },
+  {
+   "taxId": 783,
+   "scientificName": "Rickettsia rickettsii",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Spotted fever rickettsiosis",
+     "mappingEvidence": {
+      "url": "https://medlineplus.gov/ency/article/000654.htm",
+      "term": "Rickettsia rickettsii"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 10912,
+   "scientificName": "Rotavirus",
+   "rank": "genus",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Rotavirus (genus)"
+    }
+   ]
+  },
+  {
+   "taxId": 2846071,
+   "scientificName": "Rubivirus rubellae",
+   "rank": "species",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Rubella",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rubella",
+      "term": "rubella virus"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 28901,
+   "scientificName": "Salmonella enterica",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "high",
+     "listedAs": "Non-typhoidal Salmonella, fluoroquinolone-resistant"
+    },
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Salmonella enterica (non-typhoidal serovars)"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Drug-resistant nontyphoidal Salmonella"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Salmonellosis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/salmonella-(non-typhoidal)",
+      "term": "Salmonella"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 90370,
+   "scientificName": "Salmonella enterica subsp. enterica serovar Typhi",
+   "rank": "no_rank",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "high",
+     "listedAs": "Salmonella Typhi, fluoroquinolone-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Drug-resistant Salmonella Typhi"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Salmonella Typhi infection (Salmonella enterica serotype Typhi)"
+    }
+   ]
+  },
+  {
+   "taxId": 2509511,
+   "scientificName": "Sarbecovirus",
+   "rank": "subgenus",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Sarbecovirus (subgenus)"
+    }
+   ]
+  },
+  {
+   "taxId": 52283,
+   "scientificName": "Sarcoptes scabiei",
+   "rank": "species",
+   "group": "other",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Scabies",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/scabies",
+      "term": "Sarcoptes scabiei"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 41687,
+   "scientificName": "Scedosporium",
+   "rank": "genus",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "medium",
+     "listedAs": "Scedosporium spp."
+    }
+   ]
+  },
+  {
+   "taxId": 6181,
+   "scientificName": "Schistosoma",
+   "rank": "genus",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Schistosomiasis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis",
+      "term": "Schistosoma"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 620,
+   "scientificName": "Shigella",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "high",
+     "listedAs": "Shigella spp., fluoroquinolone-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Drug-resistant Shigella"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Shigellosis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/shigella/about/index.html",
+      "term": "Shigella"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 622,
+   "scientificName": "Shigella dysenteriae",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Shigella dysenteriae (serotype 1)"
+    }
+   ]
+  },
+  {
+   "taxId": 11080,
+   "scientificName": "St. Louis encephalitis virus",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "St. Louis encephalitis virus disease"
+    }
+   ]
+  },
+  {
+   "taxId": 1280,
+   "scientificName": "Staphylococcus aureus",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "high",
+     "listedAs": "Staphylococcus aureus, methicillin-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Vancomycin-intermediate and vancomycin-resistant Staphylococcus aureus"
+    }
+   ]
+  },
+  {
+   "taxId": 1313,
+   "scientificName": "Streptococcus pneumoniae",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-bppl-2024",
+     "tier": "medium",
+     "listedAs": "Streptococcus pneumoniae, macrolide-resistant"
+    },
+    {
+     "listId": "cdc-ar-threats-2026",
+     "tier": "serious",
+     "listedAs": "Drug-resistant Streptococcus pneumoniae"
+    }
+   ]
+  },
+  {
+   "taxId": 6204,
+   "scientificName": "Taenia solium",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Taeniasis/cysticercosis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/taeniasis-cysticercosis",
+      "term": "Taenia solium"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 37727,
+   "scientificName": "Talaromyces marneffei",
+   "rank": "species",
+   "group": "fungus",
+   "lists": [
+    {
+     "listId": "who-fppl-2022",
+     "tier": "medium",
+     "listedAs": "Talaromyces marneffei"
+    }
+   ]
+  },
+  {
+   "taxId": 160,
+   "scientificName": "Treponema pallidum",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Syphilis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/syphilis",
+      "term": "Treponema pallidum"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 168,
+   "scientificName": "Treponema pallidum subsp. pertenue",
+   "rank": "subspecies",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Yaws",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/yaws",
+      "term": "Treponema pallidum subspecies pertenue"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 6333,
+   "scientificName": "Trichinella",
+   "rank": "genus",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Trichinellosis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/trichinellosis/about/index.html",
+      "term": "Trichinella"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 36087,
+   "scientificName": "Trichuris trichiura",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Soil-transmitted helminthiases",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
+      "term": "Trichuris trichiura"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5691,
+   "scientificName": "Trypanosoma brucei",
+   "rank": "species",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Human African trypanosomiasis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)",
+      "term": "Trypanosoma brucei"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 5693,
+   "scientificName": "Trypanosoma cruzi",
+   "rank": "species",
+   "group": "protozoan",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Chagas disease",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+      "term": "Trypanosoma cruzi"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 11271,
+   "scientificName": "Vesiculovirus",
+   "rank": "genus",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Vesiculovirus (genus)"
+    }
+   ]
+  },
+  {
+   "taxId": 662,
+   "scientificName": "Vibrio",
+   "rank": "genus",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Vibriosis",
+     "mappingEvidence": {
+      "url": "https://www.cdc.gov/vibrio/about/index.html",
+      "term": "Vibrio"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 666,
+   "scientificName": "Vibrio cholerae",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Vibrio cholerae (serogroup O139)"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Cholera",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cholera",
+      "term": "Vibrio cholerae"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 11082,
+   "scientificName": "West Nile virus",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "West Nile virus disease"
+    }
+   ]
+  },
+  {
+   "taxId": 11039,
+   "scientificName": "Western equine encephalitis virus",
+   "rank": "no_rank",
+   "group": "virus",
+   "lists": [
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Western equine encephalitis virus disease"
+    }
+   ]
+  },
+  {
+   "taxId": 6293,
+   "scientificName": "Wuchereria bancrofti",
+   "rank": "species",
+   "group": "helminth",
+   "lists": [
+    {
+     "listId": "who-ntd",
+     "tier": "listed",
+     "listedAs": "Lymphatic filariasis",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
+      "term": "Wuchereria bancrofti"
+     }
+    }
+   ]
+  },
+  {
+   "taxId": 632,
+   "scientificName": "Yersinia pestis",
+   "rank": "species",
+   "group": "bacteria",
+   "lists": [
+    {
+     "listId": "who-epidemic-2024",
+     "tier": "listed",
+     "listedAs": "Yersinia pestis"
+    },
+    {
+     "listId": "cdc-nndss-2026",
+     "tier": "listed",
+     "listedAs": "Plague",
+     "mappingEvidence": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/plague",
+      "term": "Yersinia pestis"
+     }
+    }
+   ]
+  }
+ ]
+}

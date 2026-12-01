@@ -1,0 +1,22 @@
+{
+ "name": "bacdive_ccno_dsm30083",
+ "source": "bacdive",
+ "method": "GET",
+ "url": "https://api.bacdive.dsmz.de/v2/culturecollectionno/DSM%2030083",
+ "params": {
+  "ccno": "DSM 30083"
+ },
+ "recordedAt": "2026-12-01T01:08:39.438778Z",
+ "status": 200,
+ "latencyMs": 814,
+ "bytes": 56,
+ "live": true,
+ "body": {
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+   4907
+  ]
+ }
+}

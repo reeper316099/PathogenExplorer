@@ -1,0 +1,46 @@
+{
+ "name": "ncbi_names_tsolium",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/6204/name_report",
+ "params": {
+  "taxId": "6204"
+ },
+ "recordedAt": "2026-12-01T01:08:02.345169Z",
+ "status": 200,
+ "latencyMs": 180,
+ "bytes": 415,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "6204",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Taenia solium",
+      "authority": "Linnaeus, 1758",
+      "heterotypic_synonyms": [
+       {
+        "name": "Cysticercus cellulosae"
+       },
+       {
+        "name": "Taenia cellulosae"
+       }
+      ]
+     },
+     "group_name": "flatworms",
+     "curator_common_name": "pork tapeworm",
+     "other_common_names": [
+      "pig tapeworm"
+     ],
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "6204"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

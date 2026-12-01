@@ -1,0 +1,1784 @@
+{
+ "name": "ncbi_genome_refseq_ecoli",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/562/dataset_report?filters.assembly_source=refseq&page_size=10",
+ "params": {
+  "taxId": "562"
+ },
+ "recordedAt": "2026-12-01T01:06:45.136303Z",
+ "status": 200,
+ "latencyMs": 227,
+ "bytes": 39207,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000005845.2",
+    "current_accession": "GCF_000005845.2",
+    "paired_accession": "GCA_000005845.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 511145,
+     "organism_name": "Escherichia coli str. K-12 substr. MG1655",
+     "infraspecific_names": {
+      "strain": "K-12 substr. MG1655"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000005845.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Univ. Wisconsin"
+     },
+     "assembly_name": "ASM584v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA225",
+         "title": "Model organism for genetics, physiology, biochemistry"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA225",
+     "release_date": "2013-09-26",
+     "submitter": "Univ. Wisconsin",
+     "refseq_category": "reference genome",
+     "biosample": {
+      "accession": "SAMN02604091",
+      "last_updated": "2020-01-27T14:15:18.170",
+      "publication_date": "2014-01-30T14:54:21.310",
+      "submission_date": "2014-01-30T14:54:21.310",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "U00096"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS6067201"
+       }
+      ],
+      "description": {
+       "title": "Sample from Escherichia coli str. K-12 substr. MG1655",
+       "organism": {
+        "tax_id": 511145,
+        "organism_name": "Escherichia coli str. K-12 substr. MG1655"
+       }
+      },
+      "owner": {
+       "name": "NCBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA225"
+       }
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "K-12"
+       },
+       {
+        "name": "substrain",
+        "value": "MG1655"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-01-30T14:54:21.310"
+      },
+      "strain": "K-12"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4641652",
+     "total_ungapped_length": "4641652",
+     "number_of_contigs": 1,
+     "contig_n50": 4641652,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4641652,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4641652",
+     "gc_count": "2357528",
+     "gc_percent": 51
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-09-02",
+     "stats": {
+      "gene_counts": {
+       "total": 4651,
+       "protein_coding": 4290,
+       "non_coding": 215,
+       "pseudogene": 145,
+       "other": 1
+      }
+     }
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 99.48,
+     "contamination": 0.15,
+     "completeness_percentile": 88.9632
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli str. K-12 substr. MG1655",
+     "submitted_species": "Escherichia coli",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000210475.1",
+      "organism_name": "Escherichia coli ETEC H10407",
+      "category": "claderef",
+      "ani": 99.46,
+      "assembly_coverage": 94.38,
+      "type_assembly_coverage": 82.26
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000210475.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 99.46,
+      "assembly_coverage": 94.38,
+      "type_assembly_coverage": 82.26
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_000008865.2",
+    "current_accession": "GCF_000008865.2",
+    "paired_accession": "GCA_000008865.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 386585,
+     "organism_name": "Escherichia coli O157:H7 str. Sakai",
+     "infraspecific_names": {
+      "strain": "Sakai substr. RIMD 0509952"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000008865.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by GIRC"
+     },
+     "assembly_name": "ASM886v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA226",
+         "title": "Enterohemorrhagic Escherichia coli"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA226",
+     "release_date": "2018-06-08",
+     "submitter": "GIRC",
+     "refseq_category": "reference genome",
+     "biosample": {
+      "accession": "SAMN01911278",
+      "last_updated": "2026-08-27T10:00:37.320",
+      "publication_date": "2013-02-05T00:00:00.000",
+      "submission_date": "2013-02-05T09:09:06.203",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Escherichia coli O157:H7 str. Sakai"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS391048"
+       }
+      ],
+      "description": {
+       "title": "Bacterial, clinical or host-associated sample for Escherichia coli O157:H7 str. SAKAI (EHEC)",
+       "organism": {
+        "tax_id": 386585,
+        "organism_name": "Escherichia coli O157:H7 str. Sakai"
+       },
+       "comment": "Full genome sequenced type strain Escherichia coli O157:H7 str. SAKAI.  This strain is associated with Hamburger disease, which is caused by the contamination of meat products by enterohemorrhagic E. coli (EHEC). The identifier O157:H7 refers to the serotype of EHEC, and reflects the specific antigenic markers found on the surface of the cell. EHEC attaches and effaces to cells in the large intestine.There are numerous differences that distinguish O157:H7 from K-12, hundreds of them associated with genomic islands in either strain, including at least 9 large PAIs in O157:H7 that encode virulence factors. A type III secretion system, the locus of enterocyte effacement, numerous toxins and adhesins, as well as fimbrial gene clusters and iron uptake systems are found in these PAIs. Pathogenicity genes are also found on the plasmid pO157. Escherichia coli O157:H7 strain Sakai. This strain of O157:H7 was isolated in a 1996 outbreak in Sakai, Japan."
+      },
+      "owner": {
+       "name": "ATCC",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.ba-cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA226"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "collection_date",
+        "value": "1996"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Japan: Sakai City, Osaka prefecture"
+       },
+       {
+        "name": "lat_lon",
+        "value": "missing"
+       },
+       {
+        "name": "isolation_source",
+        "value": "Human intestinal microflora"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "Hemorrhagic colitis, HUS"
+       },
+       {
+        "name": "collected_by",
+        "value": "M Yoh, T Honda"
+       },
+       {
+        "name": "host_tissue_sampled",
+        "value": "Human feces"
+       },
+       {
+        "name": "host_description",
+        "value": "typical patient during the Sakai outbreak"
+       },
+       {
+        "name": "culture_collection",
+        "value": "ATCC:BAA-460"
+       },
+       {
+        "name": "serotype",
+        "value": "E. coli O157:H7"
+       },
+       {
+        "name": "pathotype",
+        "value": "EHEC, STEC"
+       },
+       {
+        "name": "Sequencing Center",
+        "value": "RIKEN"
+       },
+       {
+        "name": "GOLD",
+        "value": "Gc00046"
+       },
+       {
+        "name": "Genbank",
+        "value": "BA000007"
+       },
+       {
+        "name": "Refseq",
+        "value": "NC_002695"
+       },
+       {
+        "name": "strain",
+        "value": "SAKAI (EHEC)"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-11-20T09:44:57"
+      },
+      "collected_by": "M Yoh, T Honda",
+      "collection_date": "1996",
+      "geo_loc_name": "Japan: Sakai City, Osaka prefecture",
+      "host": "Homo sapiens",
+      "host_disease": "Hemorrhagic colitis, HUS",
+      "isolation_source": "Human intestinal microflora",
+      "lat_lon": "missing",
+      "strain": "SAKAI (EHEC)"
+     },
+     "comments": "On May 10, 2018 this sequence version replased gi: 47118301\n\nThis update is obtained as follows: the Sakai genome was resequenced by illumina MiSeq and PacBio RS II sequencers and 78 sites of single base error, 11 sites of insertion (10 one-base insertions and a 141-base insertion) and 16 sites of deletion (14 one-base deletions, a three-base deletion and a six-base deletion) were corrected. Annotation was performed using DFAST auto-annotation system with manual curation.\n\nThis work was done in collaboration with Tetsuya Hayashi, Makoto Ohnishi, Keisuke Nakayama (Miyazaki Medical College), Kozo Makino, Ken Kurokawa, Katsushi Yokoyama, Masashi Tanaka, Takeshi Honda, Teruo Yasunaga, Hideo Shinagawa (Osaka University), Takahiro Murata (Shinshu University), Chang-Gyun Han, Eiichi Ohtsubo, Toru Tobe, Chihiro Sasakawa (University of Tokyo), Hideto Takami (Japan Marine Science and Technology Center), Naotake Ogasawara (Nara Institute of Science and Technology), Satoru Kuhara (Kuyshu University), and supported by the Research for the Future Program of the Japan Society for the Promotion of Science."
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 3,
+     "total_sequence_length": "5594605",
+     "total_ungapped_length": "5594605",
+     "number_of_contigs": 3,
+     "contig_n50": 5498578,
+     "contig_l50": 1,
+     "number_of_scaffolds": 3,
+     "scaffold_n50": 5498578,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 3,
+     "atgc_count": "5594605",
+     "gc_count": "2824389",
+     "gc_percent": 50.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2021-02-12",
+     "stats": {
+      "gene_counts": {
+       "total": 5417,
+       "protein_coding": 5155,
+       "non_coding": 126,
+       "pseudogene": 136
+      }
+     }
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 99.51,
+     "contamination": 0.15,
+     "completeness_percentile": 91.4366
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli O157:H7 str. Sakai",
+     "submitted_species": "Escherichia coli",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_001281725.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 99.97,
+      "assembly_coverage": 94.32,
+      "type_assembly_coverage": 99.57
+     },
+     "best_ani_match": {
+      "assembly": "GCA_001281725.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 99.97,
+      "assembly_coverage": 94.32,
+      "type_assembly_coverage": 99.57
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_002853715.1",
+    "current_accession": "GCF_002853715.1",
+    "paired_accession": "GCA_002853715.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 562,
+     "organism_name": "Escherichia coli",
+     "infraspecific_names": {
+      "strain": "14EC020"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_002853715.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM285371v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA414689",
+         "title": "Escherichia coli strain:14EC020 Genome sequencing and assembly"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA414689",
+     "release_date": "2018-01-03",
+     "submitter": "South China Sea Institute of Oceanology",
+     "sequencing_tech": "PacBio",
+     "assembly_method": "HGAP v. v3",
+     "biosample": {
+      "accession": "SAMN07807401",
+      "last_updated": "2018-01-04T18:37:30.110",
+      "publication_date": "2018-01-04T18:37:30.110",
+      "submission_date": "2017-10-18T01:52:02.707",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "14EC020"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Escherichia coli",
+       "organism": {
+        "tax_id": 562,
+        "organism_name": "Escherichia coli"
+       }
+      },
+      "owner": {
+       "name": "South China Sea Institute of Oceanology",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA414689"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "14EC020"
+       },
+       {
+        "name": "isolation_source",
+        "value": "clinical patient"
+       },
+       {
+        "name": "collection_date",
+        "value": "2014"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "China"
+       },
+       {
+        "name": "sample_type",
+        "value": "single cell"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2018-01-04T18:37:30.110"
+      },
+      "collection_date": "2014",
+      "geo_loc_name": "China",
+      "isolation_source": "clinical patient",
+      "strain": "14EC020"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 3,
+     "total_sequence_length": "5145882",
+     "total_ungapped_length": "5145882",
+     "number_of_contigs": 3,
+     "contig_n50": 4914884,
+     "contig_l50": 1,
+     "number_of_scaffolds": 3,
+     "scaffold_n50": 4914884,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 3,
+     "atgc_count": "5145882",
+     "gc_count": "2608983",
+     "gc_percent": 50.5,
+     "genome_coverage": "100"
+    },
+    "annotation_info": {
+     "name": "GCF_002853715.1-RS_2025_06_21",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-21",
+     "stats": {
+      "gene_counts": {
+       "total": 5081,
+       "protein_coding": 4739,
+       "non_coding": 123,
+       "pseudogene": 219
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL_CLADE",
+     "type_display_text": "assembly designated as clade exemplar"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.3",
+     "completeness": 99.43,
+     "contamination": 1.1,
+     "completeness_percentile": 84.852
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli",
+     "submitted_species": "Escherichia coli",
+     "category": "claderef",
+     "submitted_ani_match": {
+      "assembly": "GCA_003697165.2",
+      "organism_name": "Escherichia coli DSM 30083 = JCM 1649 = ATCC 11775",
+      "category": "neotype",
+      "ani": 97.79,
+      "assembly_coverage": 86.89,
+      "type_assembly_coverage": 88.8
+     },
+     "best_ani_match": {
+      "assembly": "GCA_003697165.2",
+      "organism_name": "Escherichia coli",
+      "category": "neotype",
+      "ani": 97.79,
+      "assembly_coverage": 86.89,
+      "type_assembly_coverage": 88.8
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_000013265.1",
+    "current_accession": "GCF_000013265.1",
+    "paired_accession": "GCA_000013265.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 364106,
+     "organism_name": "Escherichia coli UTI89",
+     "infraspecific_names": {
+      "strain": "UTI89"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000013265.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Washington University (WashU)"
+     },
+     "assembly_name": "ASM1326v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA16259",
+         "title": "Uropathogenic strain"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA16259",
+     "release_date": "2006-04-05",
+     "submitter": "Washington University (WashU)",
+     "biosample": {
+      "accession": "SAMN00000110",
+      "last_updated": "2014-02-25T11:13:59.597",
+      "publication_date": "2008-04-05T00:00:40.770",
+      "submission_date": "2011-10-18T12:07:18.767",
+      "sample_ids": [
+       {
+        "db": "WUGSC",
+        "label": "Sample name",
+        "value": "Escherichia coli"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS000341"
+       }
+      ],
+      "description": {
+       "title": "Escherichia coli UTI89 genomic isolate",
+       "organism": {
+        "tax_id": 364106,
+        "organism_name": "Escherichia coli UTI89"
+       },
+       "comment": "none provided"
+      },
+      "owner": {
+       "name": "Washington University, Genome Sequencing Center",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "UTI89"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2011-10-18T12:07:18.767"
+      },
+      "strain": "UTI89"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "5179971",
+     "total_ungapped_length": "5179971",
+     "number_of_contigs": 2,
+     "contig_n50": 5065741,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 5065741,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "5179971",
+     "gc_count": "2621763",
+     "gc_percent": 50.5
+    },
+    "annotation_info": {
+     "name": "GCF_000013265.1-RS_2025_06_09",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-09",
+     "stats": {
+      "gene_counts": {
+       "total": 5071,
+       "protein_coding": 4756,
+       "non_coding": 117,
+       "pseudogene": 198
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL_CLADE",
+     "type_display_text": "assembly designated as clade exemplar"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.3",
+     "completeness": 99.22,
+     "contamination": 0.21,
+     "completeness_percentile": 68.6497
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli UTI89",
+     "submitted_species": "Escherichia coli",
+     "category": "claderef",
+     "submitted_ani_match": {
+      "assembly": "GCA_003697165.2",
+      "organism_name": "Escherichia coli DSM 30083 = JCM 1649 = ATCC 11775",
+      "category": "neotype",
+      "ani": 99.72,
+      "assembly_coverage": 91.48,
+      "type_assembly_coverage": 94.12
+     },
+     "best_ani_match": {
+      "assembly": "GCA_003697165.2",
+      "organism_name": "Escherichia coli",
+      "category": "neotype",
+      "ani": 99.72,
+      "assembly_coverage": 91.48,
+      "type_assembly_coverage": 94.12
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_003697165.2",
+    "current_accession": "GCF_003697165.2",
+    "paired_accession": "GCA_003697165.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 866789,
+     "organism_name": "Escherichia coli DSM 30083 = JCM 1649 = ATCC 11775",
+     "infraspecific_names": {
+      "strain": "ATCC 11775"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_003697165.2",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM369716v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA472652",
+         "title": "Escherichia coli DSM 30083 = JCM 1649 = ATCC 11775 Genome sequencing and assembly"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA472652",
+     "release_date": "2018-12-20",
+     "submitter": "University of Arkansas for Medical Sciences",
+     "sequencing_tech": "Oxford Nanopore MiniION",
+     "assembly_method": "Unicycler v. v0.4.5",
+     "biosample": {
+      "accession": "SAMN10252913",
+      "last_updated": "2026-08-30T07:55:17.458",
+      "publication_date": "2018-10-17T00:00:00.000",
+      "submission_date": "2018-10-17T13:18:03.363",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "E. coli ATCC 11775 Genome"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS4226974"
+       }
+      ],
+      "description": {
+       "title": "MIGS Cultured Bacterial/Archaeal sample from Escherichia coli DSM 30083 = JCM 1649 = ATCC 11775",
+       "organism": {
+        "tax_id": 866789,
+        "organism_name": "Escherichia coli DSM 30083 = JCM 1649 = ATCC 11775"
+       },
+       "comment": "Keywords: GSC:MIxS;MIGS:6.0"
+      },
+      "owner": {
+       "name": "University of Arkansas for Medical Sciences",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "MIGS.ba"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA472652"
+       }
+      ],
+      "package": "MIGS.ba.6.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "ATCC 11775"
+       },
+       {
+        "name": "collection_date",
+        "value": "2018-03-20"
+       },
+       {
+        "name": "env_broad_scale",
+        "value": "Digestive tract"
+       },
+       {
+        "name": "env_local_scale",
+        "value": "not applicable"
+       },
+       {
+        "name": "env_medium",
+        "value": "not applicable"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "not applicable"
+       },
+       {
+        "name": "isol_growth_condt",
+        "value": "https://www.atcc.org/products/all/11775.aspx#culturemethod"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not applicable"
+       },
+       {
+        "name": "num_replicons",
+        "value": "1"
+       },
+       {
+        "name": "ref_biomaterial",
+        "value": "not applicable"
+       },
+       {
+        "name": "type-material",
+        "value": "neotype strain of Escherichia coli"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2018-10-17T13:18:03.365"
+      },
+      "collection_date": "2018-03-20",
+      "geo_loc_name": "not applicable",
+      "lat_lon": "not applicable",
+      "strain": "ATCC 11775"
+     },
+     "comments": "Bacteria and source DNA available from Intawat Nookaew. 4301 W Markham St. Little Rock, AR. 72205\nThe annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "5034834",
+     "total_ungapped_length": "5034834",
+     "number_of_contigs": 2,
+     "contig_n50": 4903501,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4903501,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "5034834",
+     "gc_count": "2549864",
+     "gc_percent": 50.5,
+     "genome_coverage": "800"
+    },
+    "annotation_info": {
+     "name": "GCF_003697165.2-RS_2025_02_02",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-02-02",
+     "stats": {
+      "gene_counts": {
+       "total": 4938,
+       "protein_coding": 4621,
+       "non_coding": 115,
+       "pseudogene": 202
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.9"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL_NEOTYPE",
+     "type_display_text": "assembly designated as neotype"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.3",
+     "completeness": 99.09,
+     "contamination": 0.45,
+     "completeness_percentile": 58.6438
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli DSM 30083 = JCM 1649 = ATCC 11775",
+     "submitted_species": "Escherichia coli",
+     "category": "neotype",
+     "submitted_ani_match": {
+      "assembly": "GCA_000690815.1",
+      "organism_name": "Escherichia coli DSM 30083 = JCM 1649 = ATCC 11775",
+      "category": "neotype",
+      "ani": 99.98,
+      "assembly_coverage": 99.94,
+      "type_assembly_coverage": 99.88
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000690815.1",
+      "organism_name": "Escherichia coli",
+      "category": "neotype",
+      "ani": 99.98,
+      "assembly_coverage": 99.94,
+      "type_assembly_coverage": 99.88
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_000210475.1",
+    "current_accession": "GCF_000210475.1",
+    "paired_accession": "GCA_000210475.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 316401,
+     "organism_name": "Escherichia coli ETEC H10407",
+     "infraspecific_names": {
+      "strain": "ETEC H10407"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000210475.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Wellcome Trust Sanger Institute"
+     },
+     "assembly_name": "ASM21047v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJEA42749",
+         "title": "Escherichia coli ETEC H10407 genome sequencing project"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJEA42749",
+     "release_date": "2010-10-21",
+     "submitter": "Wellcome Trust Sanger Institute",
+     "biosample": {
+      "accession": "SAMEA2272237",
+      "last_updated": "2021-08-20T06:56:10.000",
+      "publication_date": "2013-12-19T00:00:00.000",
+      "submission_date": "2013-12-20T12:43:12.380",
+      "sample_ids": [
+       {
+        "db": "SRA",
+        "value": "ERS379683"
+       }
+      ],
+      "description": {
+       "title": "BioSample entry for genome collection GCA_000210475",
+       "organism": {
+        "tax_id": 316401,
+        "organism_name": "Escherichia coli ETEC H10407"
+       }
+      },
+      "owner": {
+       "name": "EBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "ENA-CHECKLIST",
+        "value": "ERC000011"
+       },
+       {
+        "name": "ENA-FIRST-PUBLIC",
+        "value": "2013-12-19"
+       },
+       {
+        "name": "ENA-LAST-UPDATE",
+        "value": "2013-12-09"
+       },
+       {
+        "name": "External Id",
+        "value": "SAMEA2272237"
+       },
+       {
+        "name": "INSDC center alias",
+        "value": "EBI"
+       },
+       {
+        "name": "INSDC center name",
+        "value": "European Bioinformatics Institute"
+       },
+       {
+        "name": "INSDC first public",
+        "value": "2013-12-19T12:09:22Z"
+       },
+       {
+        "name": "INSDC last update",
+        "value": "2013-12-09T15:23:56Z"
+       },
+       {
+        "name": "INSDC status",
+        "value": "public"
+       },
+       {
+        "name": "strain",
+        "value": "ETEC H10407"
+       },
+       {
+        "name": "Submitter Id",
+        "value": "GCA_000210475"
+       },
+       {
+        "name": "broker name",
+        "value": "European Nucleotide Archive"
+       },
+       {
+        "name": "individual_name",
+        "value": "GCA_000210475"
+       },
+       {
+        "name": "sample_name",
+        "value": "GCA_000210475"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2015-03-02T06:56:51.523"
+      },
+      "sample_name": "GCA_000210475",
+      "strain": "ETEC H10407"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 5,
+     "total_sequence_length": "5325888",
+     "total_ungapped_length": "5325888",
+     "number_of_contigs": 5,
+     "contig_n50": 5153435,
+     "contig_l50": 1,
+     "number_of_scaffolds": 5,
+     "scaffold_n50": 5153435,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 5,
+     "atgc_count": "5325888",
+     "gc_count": "2699581",
+     "gc_percent": 50.5
+    },
+    "annotation_info": {
+     "name": "GCF_000210475.1-RS_2025_06_09",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-09",
+     "stats": {
+      "gene_counts": {
+       "total": 5327,
+       "protein_coding": 4915,
+       "non_coding": 126,
+       "pseudogene": 286
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL_CLADE",
+     "type_display_text": "assembly designated as clade exemplar"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.3",
+     "completeness": 99.1,
+     "contamination": 0.19,
+     "completeness_percentile": 59.1629
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli ETEC H10407",
+     "submitted_species": "Escherichia coli",
+     "category": "claderef",
+     "submitted_ani_match": {
+      "assembly": "GCA_000459055.1",
+      "organism_name": "Escherichia coli HVH 200 (4-4449924)",
+      "category": "claderef",
+      "ani": 98.59,
+      "assembly_coverage": 84.31,
+      "type_assembly_coverage": 85.21
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000459055.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 98.59,
+      "assembly_coverage": 84.31,
+      "type_assembly_coverage": 85.21
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_000010385.1",
+    "current_accession": "GCF_000010385.1",
+    "paired_accession": "GCA_000010385.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 409438,
+     "organism_name": "Escherichia coli SE11",
+     "infraspecific_names": {
+      "strain": "SE11"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000010385.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Kitasato Institute for Life Sciences"
+     },
+     "assembly_name": "ASM1038v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA18057",
+         "title": "Reference sequence for Human Microbiome Project",
+         "parent_accessions": [
+          "PRJNA28331"
+         ]
+        },
+        {
+         "accession": "PRJNA28331",
+         "title": "Genomes of microorganisms that have been isolated in and on the human body, to be used as Reference Genomes for the Human Microbiome Project (HMP)",
+         "parent_accessions": [
+          "PRJNA43021"
+         ]
+        },
+        {
+         "accession": "PRJNA43021",
+         "title": "NIH Human Microbiome Project (HMP) Roadmap Project"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA18057",
+     "release_date": "2008-10-22",
+     "submitter": "Kitasato Institute for Life Sciences",
+     "biosample": {
+      "accession": "SAMD00061087",
+      "last_updated": "2016-09-26T20:10:59.000",
+      "publication_date": "2016-09-27T09:10:59.000",
+      "submission_date": "2016-09-28T01:02:39.829",
+      "description": {
+       "title": "Generic sample from Escherichia coli SE11",
+       "organism": {
+        "tax_id": 409438,
+        "organism_name": "Escherichia coli SE11"
+       }
+      },
+      "owner": {
+       "name": "DDBJ"
+      },
+      "models": [
+       "Generic"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA18057"
+       }
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "sample_name",
+        "value": "AP009240-AP009246"
+       },
+       {
+        "name": "strain",
+        "value": "SE11"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2016-09-28T01:02:39.829"
+      },
+      "sample_name": "AP009240-AP009246",
+      "strain": "SE11"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 7,
+     "total_sequence_length": "5155626",
+     "total_ungapped_length": "5155626",
+     "number_of_contigs": 7,
+     "contig_n50": 4887515,
+     "contig_l50": 1,
+     "number_of_scaffolds": 7,
+     "scaffold_n50": 4887515,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 7,
+     "atgc_count": "5155626",
+     "gc_count": "2616202",
+     "gc_percent": 50.5
+    },
+    "annotation_info": {
+     "name": "GCF_000010385.1-RS_2025_06_09",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-09",
+     "stats": {
+      "gene_counts": {
+       "total": 5106,
+       "protein_coding": 4822,
+       "non_coding": 118,
+       "pseudogene": 166
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL_CLADE",
+     "type_display_text": "assembly designated as clade exemplar"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.3",
+     "completeness": 99.52,
+     "contamination": 0.21,
+     "completeness_percentile": 92.8457
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli SE11",
+     "submitted_species": "Escherichia coli",
+     "category": "claderef",
+     "submitted_ani_match": {
+      "assembly": "GCA_000263895.1",
+      "organism_name": "Escherichia coli O103:H25 str. CVM9340",
+      "category": "claderef",
+      "ani": 98.9,
+      "assembly_coverage": 86.71,
+      "type_assembly_coverage": 84.98
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000263895.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 98.9,
+      "assembly_coverage": 86.71,
+      "type_assembly_coverage": 84.98
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_000019645.1",
+    "current_accession": "GCF_000019645.1",
+    "paired_accession": "GCA_000019645.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 439855,
+     "organism_name": "Escherichia coli SMS-3-5",
+     "infraspecific_names": {
+      "strain": "SMS-3-5"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000019645.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by TIGR"
+     },
+     "assembly_name": "ASM1964v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA19469",
+         "title": "Antibiotic resistant strain"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA19469",
+     "release_date": "2008-03-20",
+     "submitter": "TIGR",
+     "biosample": {
+      "accession": "SAMN02604066",
+      "last_updated": "2015-05-18T13:20:03.900",
+      "publication_date": "2014-01-30T14:54:19.850",
+      "submission_date": "2014-01-30T14:54:19.850",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "CP000970"
+       }
+      ],
+      "description": {
+       "title": "Sample from Escherichia coli SMS-3-5",
+       "organism": {
+        "tax_id": 439855,
+        "organism_name": "Escherichia coli SMS-3-5"
+       }
+      },
+      "owner": {
+       "name": "NCBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA19469"
+       }
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "SMS-3-5"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-01-30T14:54:19.850"
+      },
+      "strain": "SMS-3-5"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 5,
+     "total_sequence_length": "5215377",
+     "total_ungapped_length": "5215377",
+     "number_of_contigs": 5,
+     "contig_n50": 5068389,
+     "contig_l50": 1,
+     "number_of_scaffolds": 5,
+     "scaffold_n50": 5068389,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 5,
+     "atgc_count": "5215377",
+     "gc_count": "2633373",
+     "gc_percent": 50.5
+    },
+    "annotation_info": {
+     "name": "GCF_000019645.1-RS_2025_06_09",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-09",
+     "stats": {
+      "gene_counts": {
+       "total": 5039,
+       "protein_coding": 4706,
+       "non_coding": 117,
+       "pseudogene": 216
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL_CLADE",
+     "type_display_text": "assembly designated as clade exemplar"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.3",
+     "completeness": 98.81,
+     "contamination": 1.03,
+     "completeness_percentile": 36.1734
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli SMS-3-5",
+     "submitted_species": "Escherichia coli",
+     "category": "claderef",
+     "submitted_ani_match": {
+      "assembly": "GCA_002853715.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 97.7,
+      "assembly_coverage": 83.95,
+      "type_assembly_coverage": 85.08
+     },
+     "best_ani_match": {
+      "assembly": "GCA_002853715.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 97.7,
+      "assembly_coverage": 83.95,
+      "type_assembly_coverage": 85.08
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_003018455.1",
+    "current_accession": "GCF_003018455.1",
+    "paired_accession": "GCA_003018455.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 562,
+     "organism_name": "Escherichia coli",
+     "infraspecific_names": {
+      "strain": "97-3250"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_003018455.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM301845v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA218110",
+         "title": "PulseNet Escherichia coli and Shigella genome sequencing"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA218110",
+     "release_date": "2018-03-26",
+     "submitter": "CDC",
+     "sequencing_tech": "PacBio",
+     "assembly_method": "HGAP v. 3",
+     "biosample": {
+      "accession": "SAMN08638904",
+      "last_updated": "2021-02-24T10:54:58.917",
+      "publication_date": "2018-03-06T00:00:00.000",
+      "submission_date": "2018-03-06T10:40:04.240",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "97-3250"
+       }
+      ],
+      "description": {
+       "title": "Pathogen: clinical or host-associated sample from Escherichia coli",
+       "organism": {
+        "tax_id": 562,
+        "organism_name": "Escherichia coli"
+       }
+      },
+      "owner": {
+       "name": "CDC",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA218110"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "collection_date",
+        "value": "1997-08"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "USA"
+       },
+       {
+        "name": "isolation_source",
+        "value": "stool"
+       },
+       {
+        "name": "serotype",
+        "value": "O26:H11"
+       },
+       {
+        "name": "isolate",
+        "value": "97-3250"
+       },
+       {
+        "name": "collected_by",
+        "value": "missing"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "missing"
+       },
+       {
+        "name": "lat_lon",
+        "value": "missing"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2018-03-06T10:40:04.241"
+      },
+      "collected_by": "missing",
+      "collection_date": "1997-08",
+      "geo_loc_name": "USA",
+      "host": "Homo sapiens",
+      "host_disease": "missing",
+      "isolate": "97-3250",
+      "isolation_source": "stool",
+      "lat_lon": "missing"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 3,
+     "total_sequence_length": "6156163",
+     "total_ungapped_length": "6156163",
+     "number_of_contigs": 3,
+     "contig_n50": 5942969,
+     "contig_l50": 1,
+     "number_of_scaffolds": 3,
+     "scaffold_n50": 5942969,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 3,
+     "atgc_count": "6156163",
+     "gc_count": "3114038",
+     "gc_percent": 50.5,
+     "genome_coverage": "113.492"
+    },
+    "annotation_info": {
+     "name": "GCF_003018455.1-RS_2025_06_23",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-06-23",
+     "stats": {
+      "gene_counts": {
+       "total": 6412,
+       "protein_coding": 5877,
+       "non_coding": 135,
+       "pseudogene": 400
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.3",
+     "completeness": 99.05,
+     "contamination": 0.77,
+     "completeness_percentile": 55.765
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli",
+     "submitted_species": "Escherichia coli",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000010385.1",
+      "organism_name": "Escherichia coli SE11",
+      "category": "claderef",
+      "ani": 99.01,
+      "assembly_coverage": 73.78,
+      "type_assembly_coverage": 88.1
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000010385.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 99.01,
+      "assembly_coverage": 73.78,
+      "type_assembly_coverage": 88.1
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_053078305.1",
+    "current_accession": "GCF_053078305.1",
+    "paired_accession": "GCA_053078305.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 562,
+     "organism_name": "Escherichia coli",
+     "infraspecific_names": {
+      "strain": "48"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_053078305.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM5307830v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA255298",
+         "title": "Escherichia coli strain:48 Genome sequencing"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA255298",
+     "release_date": "2025-10-15",
+     "submitter": "University of Zurich, Vetsuisse Faculty",
+     "sequencing_tech": "PacBio Sequel; Illumina",
+     "assembly_method": "Hifiasm v. 0.12",
+     "biosample": {
+      "accession": "SAMN02911890",
+      "last_updated": "2014-07-29T11:00:22.697",
+      "publication_date": "2014-07-15T10:57:18.413",
+      "submission_date": "2014-07-15T10:57:18.413",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "E. coli isolate 48"
+       }
+      ],
+      "description": {
+       "title": "Pathogen: environmental/food/other sample from Escherichia coli",
+       "organism": {
+        "tax_id": 562,
+        "organism_name": "Escherichia coli"
+       },
+       "comment": "Shiga toxin (Stx)-producing Escherichia coli (STEC) are important foodborne enteric pathogens that cause gastrointestinal illnesses and potentially fatal sequelae including haemolytic-ureamic syndrome (HUS). Ruminants including cattle are important STEC reservoirs. In addition to shigatoxins, some STEC strains also produce the cytotoxin subtilase (SubAB) . STEC isolate 48 originating from a roe deer although positive in the primary subAB screening yielded negative results upon subtyping the subAB-variants. Our goal in the present study was to determine the draft genome of STEC isolate 48 and define the genetic environment of the subAB gene locus in this strain."
+      },
+      "owner": {
+       "name": "University of Zurich, Vetsuisse Faculty",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.env"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA255298"
+       }
+      ],
+      "package": "Pathogen.env.1.0",
+      "attributes": [
+       {
+        "name": "collected_by",
+        "value": "Evelyne Hofer"
+       },
+       {
+        "name": "collection_date",
+        "value": "2011-06-01"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Switzerland"
+       },
+       {
+        "name": "isolation_source",
+        "value": "Fecal sample from a deer"
+       },
+       {
+        "name": "lat_lon",
+        "value": "missing"
+       },
+       {
+        "name": "strain",
+        "value": "48"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-07-15T10:57:18.413"
+      },
+      "collected_by": "Evelyne Hofer",
+      "collection_date": "2011-06-01",
+      "geo_loc_name": "Switzerland",
+      "isolation_source": "Fecal sample from a deer",
+      "lat_lon": "missing",
+      "strain": "48"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 5,
+     "total_sequence_length": "6250413",
+     "total_ungapped_length": "6250413",
+     "number_of_contigs": 5,
+     "contig_n50": 5941328,
+     "contig_l50": 1,
+     "number_of_scaffolds": 5,
+     "scaffold_n50": 5941328,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 5,
+     "atgc_count": "6250413",
+     "gc_count": "3155939",
+     "gc_percent": 50.5,
+     "genome_coverage": "80"
+    },
+    "annotation_info": {
+     "name": "GCF_053078305.1-RS_2025_11_17",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-11-17",
+     "stats": {
+      "gene_counts": {
+       "total": 6260,
+       "protein_coding": 5865,
+       "non_coding": 130,
+       "pseudogene": 265
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Escherichia coli",
+     "checkm_species_tax_id": 562,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 99.31,
+     "contamination": 1.53,
+     "completeness_percentile": 75.2478
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Escherichia coli",
+     "submitted_species": "Escherichia coli",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_001281725.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 98.36,
+      "assembly_coverage": 74.55,
+      "type_assembly_coverage": 87.93
+     },
+     "best_ani_match": {
+      "assembly": "GCA_001281725.1",
+      "organism_name": "Escherichia coli",
+      "category": "claderef",
+      "ani": 98.36,
+      "assembly_coverage": 74.55,
+      "type_assembly_coverage": 87.93
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 54786,
+  "next_page_token": "eNrjMo1WMnU2jDAwNTC1tDQxMLUwMzc0MDU2MLcwBopYWFoo6SgouTu7xcMF9QyVYgFAbguG"
+ }
+}

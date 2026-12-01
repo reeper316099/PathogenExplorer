@@ -1,0 +1,10 @@
+# Throwaway API experiments (Phase 1 probes, raw downloads)
+scratch/
+# Build output
+build/bin/
+frontend/dist/
+frontend/node_modules/
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

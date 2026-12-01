@@ -1,0 +1,61 @@
+{
+ "name": "ncbi_names_hiv1",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/11676/name_report",
+ "params": {
+  "taxId": "11676"
+ },
+ "recordedAt": "2026-12-01T01:07:18.563627Z",
+ "status": 200,
+ "latencyMs": 120,
+ "bytes": 787,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "11676",
+     "current_scientific_name": {
+      "name": "Human immunodeficiency virus 1",
+      "curator_synonym": "HIV-1",
+      "heterotypic_synonyms": [
+       {
+        "name": "human immunodeficiency virus type 1 HIV-1"
+       },
+       {
+        "name": "Human immunodeficiency virus type 1"
+       }
+      ],
+      "informal_names": [
+       "human immunodeficiency virus 1 HIV-1",
+       "human immunodeficiency virus HIV-1",
+       "human immunodeficiency virus type 1 HIV 1",
+       "human immunodeficiency virus type 1 HIV1",
+       "human immunodeficiency virus type 1, HIV-1",
+       "human immunodeficiency virus type I HIV-1",
+       "human immunodeficiency virus type-1 HIV-1",
+       "human immunodeficiency virus-1 HIV-1"
+      ]
+     },
+     "group_name": "viruses",
+     "other_common_names": [
+      "HIV-1",
+      "HIV",
+      "LAV-1",
+      "HIV1"
+     ],
+     "in_part_names": [
+      {
+       "name": "AIDS virus"
+      }
+     ]
+    },
+    "query": [
+     "11676"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

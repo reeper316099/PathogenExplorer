@@ -1,0 +1,1883 @@
+{
+ "name": "ncbi_genome_refseq_cdifficile",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1496/dataset_report?filters.assembly_source=refseq&page_size=10",
+ "params": {
+  "taxId": "1496"
+ },
+ "recordedAt": "2026-12-01T01:07:00.660906Z",
+ "status": 200,
+ "latencyMs": 586,
+ "bytes": 40313,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_018885085.1",
+    "current_accession": "GCF_018885085.1",
+    "paired_accession": "GCA_018885085.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "strain": "S-0253"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_018885085.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM1888508v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA734443",
+         "title": "Australian C. difficile reference genomes"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA734443",
+     "release_date": "2021-06-15",
+     "submitter": "University of Western Australia",
+     "refseq_category": "reference genome",
+     "sequencing_tech": "MinION Mk1c and Illumina NovaSeq 6000",
+     "assembly_method": "Unicycler v. v0.4.8",
+     "biosample": {
+      "accession": "SAMN19491759",
+      "last_updated": "2021-06-03T23:50:01.747",
+      "publication_date": "2021-06-03T00:00:00.000",
+      "submission_date": "2021-06-02T00:48:05.003",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "S-0253"
+       }
+      ],
+      "description": {
+       "title": "Pathogen: clinical or host-associated sample from Clostridioides difficile",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "University of Western Australia",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA734443"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "S-0253"
+       },
+       {
+        "name": "subsrc_note",
+        "value": "Ribotype 002, Sequence type 8"
+       },
+       {
+        "name": "collected_by",
+        "value": "South Australia Pathology"
+       },
+       {
+        "name": "collection_date",
+        "value": "2014-04-02"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Australia: South Australia"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "Clostridioides difficile infection"
+       },
+       {
+        "name": "isolation_source",
+        "value": "clinical, PCR+ stool swab"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not collected"
+       },
+       {
+        "name": "host_age",
+        "value": "77"
+       },
+       {
+        "name": "host_sex",
+        "value": "female"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2021-06-03T23:50:01.747"
+      },
+      "collected_by": "South Australia Pathology",
+      "collection_date": "2014-04-02",
+      "geo_loc_name": "Australia: South Australia",
+      "host": "Homo sapiens",
+      "host_disease": "Clostridioides difficile infection",
+      "isolation_source": "clinical, PCR+ stool swab",
+      "lat_lon": "not collected",
+      "strain": "S-0253"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4095894",
+     "total_ungapped_length": "4095894",
+     "number_of_contigs": 2,
+     "contig_n50": 4089134,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4089134,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4095894",
+     "gc_count": "1168014",
+     "gc_percent": 28.5
+    },
+    "annotation_info": {
+     "name": "GCF_018885085.1-RS_2025_12_13",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-12-13",
+     "stats": {
+      "gene_counts": {
+       "total": 3740,
+       "protein_coding": 3580,
+       "non_coding": 129,
+       "pseudogene": 31
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 98.91,
+     "contamination": 0.5,
+     "completeness_percentile": 65.9803
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000438845.1",
+      "organism_name": "Clostridioides difficile ATCC 9689 = DSM 1296",
+      "category": "type",
+      "ani": 99.5,
+      "assembly_coverage": 93.93,
+      "type_assembly_coverage": 91.39
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000438845.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.5,
+      "assembly_coverage": 93.93,
+      "type_assembly_coverage": 91.39
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_001077535.1",
+    "current_accession": "GCF_001077535.1",
+    "paired_accession": "GCA_001077535.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1121308,
+     "organism_name": "Clostridioides difficile ATCC 9689 = DSM 1296",
+     "infraspecific_names": {
+      "strain": "DSM 1296T"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_001077535.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Goettingen Genomics Laboratory",
+      "only_genbank": "chromosome ",
+      "refseq_genbank_are_different": true,
+      "differences": "Removed chromosome "
+     },
+     "assembly_name": "ASM107753v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA281308",
+         "title": "Clostridioides difficile ATCC 9689 = DSM 1296 Genome sequencing and assembly"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA281308",
+     "release_date": "2015-07-08",
+     "submitter": "Goettingen Genomics Laboratory",
+     "sequencing_tech": "PacBio; Illumina GAIIx",
+     "assembly_method": "HGAP SMRTPortal v. 2.2.0",
+     "biosample": {
+      "accession": "SAMN03486969",
+      "last_updated": "2023-07-02T02:12:27.236",
+      "publication_date": "2015-04-16T00:00:00.000",
+      "submission_date": "2015-04-16T06:27:17.000",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Clostridium difficile DSM 1296T"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Clostridioides difficile ATCC 9689 = DSM 1296",
+       "organism": {
+        "tax_id": 1121308,
+        "organism_name": "Clostridioides difficile ATCC 9689 = DSM 1296"
+       }
+      },
+      "owner": {
+       "name": "Leibniz Institute DSMZ",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "DSM 1296T"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "collection_date",
+        "value": "1935"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "United Kingdom: England"
+       },
+       {
+        "name": "sample_type",
+        "value": "cell culture"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Clostridium difficile"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2015-07-08T11:35:35"
+      },
+      "collection_date": "1935",
+      "geo_loc_name": "United Kingdom: England",
+      "host": "Homo sapiens",
+      "strain": "DSM 1296T"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4154879",
+     "total_ungapped_length": "4154879",
+     "number_of_contigs": 2,
+     "contig_n50": 4109692,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4109692,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4154879",
+     "gc_count": "1195412",
+     "gc_percent": 29,
+     "genome_coverage": "116"
+    },
+    "annotation_info": {
+     "name": "GCF_001077535.1-RS_2026_02_28",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-02-28",
+     "stats": {
+      "gene_counts": {
+       "total": 3830,
+       "protein_coding": 3663,
+       "non_coding": 129,
+       "pseudogene": 38
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 98.92,
+     "contamination": 0.35,
+     "completeness_percentile": 74.7267
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile ATCC 9689 = DSM 1296",
+     "submitted_species": "Clostridioides difficile",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 99.51
+     },
+     "best_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 99.51
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_060587915.1",
+    "current_accession": "GCF_060587915.1",
+    "paired_accession": "GCA_060587915.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "isolate": "CD111"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_060587915.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM6058791v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA1512160",
+         "title": "Whole-genome sequencing of C. difficile clinical isolates"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA1512160",
+     "release_date": "2026-08-30",
+     "submitter": "Kangdong Sacred Heart Hospital",
+     "sequencing_tech": "Illumina MiSeq; Oxford Nanopore MinION",
+     "assembly_method": "Autocycler v. 0.5.2",
+     "biosample": {
+      "accession": "SAMN62377917",
+      "last_updated": "2026-08-13T04:01:25.013",
+      "publication_date": "2026-08-13T00:00:00.000",
+      "submission_date": "2026-08-13T03:28:02.400",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "CD111"
+       }
+      ],
+      "description": {
+       "title": "Clostridioides difficile isolate CD111",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "Kangdong Sacred Heart Hospital",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA1512160"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "isolate",
+        "value": "CD111"
+       },
+       {
+        "name": "collected_by",
+        "value": "Kangdong Sacred Heart Hospital"
+       },
+       {
+        "name": "collection_date",
+        "value": "2018-08-27"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "South Korea: Seoul"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "not collected"
+       },
+       {
+        "name": "isolation_source",
+        "value": "stool"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not collected"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2026-08-13T03:28:02.399"
+      },
+      "collected_by": "Kangdong Sacred Heart Hospital",
+      "collection_date": "2018-08-27",
+      "geo_loc_name": "South Korea: Seoul",
+      "host": "Homo sapiens",
+      "host_disease": "not collected",
+      "isolate": "CD111",
+      "isolation_source": "stool",
+      "lat_lon": "not collected"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4431866",
+     "total_ungapped_length": "4431866",
+     "number_of_contigs": 1,
+     "contig_n50": 4431866,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4431866,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4431866",
+     "gc_count": "1296741",
+     "gc_percent": 29.5,
+     "genome_coverage": "136.1"
+    },
+    "annotation_info": {
+     "name": "GCF_060587915.1-RS_2026_08_30",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-08-30",
+     "stats": {
+      "gene_counts": {
+       "total": 4186,
+       "protein_coding": 3988,
+       "non_coding": 129,
+       "pseudogene": 69
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.11"
+    },
+    "wgs_info": {
+     "wgs_project_accession": "JCCISD01",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/JCCISD000000000.1",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/JCCISD01"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.56,
+     "contamination": 0.3,
+     "completeness_percentile": 35.6961
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_030035795.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.18,
+      "assembly_coverage": 89.47,
+      "type_assembly_coverage": 90.04
+     },
+     "best_ani_match": {
+      "assembly": "GCA_030035795.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.18,
+      "assembly_coverage": 89.47,
+      "type_assembly_coverage": 90.04
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_057587615.1",
+    "current_accession": "GCF_057587615.1",
+    "paired_accession": "GCA_057587615.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "strain": "NCTC 12727"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_057587615.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM5758761v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA1464271",
+         "title": "Clostridioides difficile NCTC 12727 Genome sequencing and assembly"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA1464271",
+     "release_date": "2026-05-17",
+     "submitter": "The Open University",
+     "sequencing_tech": "Illumina NovaSeq; Oxford Nanopore GridION",
+     "assembly_method": "Unicyler v. 0.4.8; Bandage v. 0.9.0",
+     "biosample": {
+      "accession": "SAMN59701171",
+      "last_updated": "2026-05-11T14:41:58.511",
+      "publication_date": "2026-05-10T00:00:00.000",
+      "submission_date": "2026-05-10T15:54:01.446",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "C. difficile NCTC 12727"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS29105107"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Clostridioides difficile",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       },
+       "comment": "Whole genome sequencing project of C. difficile NCTC 12727"
+      },
+      "owner": {
+       "name": "The Open University",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA1464271"
+       }
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "NCTC 12727"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "isolation_source",
+        "value": "feces"
+       },
+       {
+        "name": "collection_date",
+        "value": "1992"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "United Kingdom: London"
+       },
+       {
+        "name": "sample_type",
+        "value": "culture collection"
+       },
+       {
+        "name": "culture_collection",
+        "value": "NCTC:12727"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2026-05-10T15:54:01.448"
+      },
+      "collection_date": "1992",
+      "geo_loc_name": "United Kingdom: London",
+      "host": "Homo sapiens",
+      "isolation_source": "feces",
+      "strain": "NCTC 12727"
+     },
+     "comments": "Bacteria and source DNA available from NCTC\nThe annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4371963",
+     "total_ungapped_length": "4371963",
+     "number_of_contigs": 1,
+     "contig_n50": 4371963,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4371963,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4371963",
+     "gc_count": "1267355",
+     "gc_percent": 29,
+     "genome_coverage": "135"
+    },
+    "annotation_info": {
+     "name": "GCF_057587615.1-RS_2026_05_19",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-05-19",
+     "stats": {
+      "gene_counts": {
+       "total": 4107,
+       "protein_coding": 3932,
+       "non_coding": 129,
+       "pseudogene": 46
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.11"
+    },
+    "wgs_info": {
+     "wgs_project_accession": "JBYDFQ01",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/JBYDFQ000000000.1",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/JBYDFQ01"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.96,
+     "contamination": 0.35,
+     "completeness_percentile": 77.0773
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.98,
+      "assembly_coverage": 93.96,
+      "type_assembly_coverage": 95.37
+     },
+     "best_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.98,
+      "assembly_coverage": 93.96,
+      "type_assembly_coverage": 95.37
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_060588345.1",
+    "current_accession": "GCF_060588345.1",
+    "paired_accession": "GCA_060588345.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "isolate": "CD76"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_060588345.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM6058834v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA1512160",
+         "title": "Whole-genome sequencing of C. difficile clinical isolates"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA1512160",
+     "release_date": "2026-08-30",
+     "submitter": "Kangdong Sacred Heart Hospital",
+     "sequencing_tech": "Illumina MiSeq; Oxford Nanopore MinION",
+     "assembly_method": "Autocycler v. 0.5.2",
+     "biosample": {
+      "accession": "SAMN62377896",
+      "last_updated": "2026-08-13T04:01:23.520",
+      "publication_date": "2026-08-13T00:00:00.000",
+      "submission_date": "2026-08-13T03:28:01.943",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "CD76"
+       }
+      ],
+      "description": {
+       "title": "Clostridioides difficile isolate CD76",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "Kangdong Sacred Heart Hospital",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA1512160"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "isolate",
+        "value": "CD76"
+       },
+       {
+        "name": "collected_by",
+        "value": "Kangdong Sacred Heart Hospital"
+       },
+       {
+        "name": "collection_date",
+        "value": "2017-04-12"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "South Korea: Seoul"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "not collected"
+       },
+       {
+        "name": "isolation_source",
+        "value": "stool"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not collected"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2026-08-13T03:28:01.942"
+      },
+      "collected_by": "Kangdong Sacred Heart Hospital",
+      "collection_date": "2017-04-12",
+      "geo_loc_name": "South Korea: Seoul",
+      "host": "Homo sapiens",
+      "host_disease": "not collected",
+      "isolate": "CD76",
+      "isolation_source": "stool",
+      "lat_lon": "not collected"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 3,
+     "total_sequence_length": "4399472",
+     "total_ungapped_length": "4399472",
+     "number_of_contigs": 3,
+     "contig_n50": 4357547,
+     "contig_l50": 1,
+     "number_of_scaffolds": 3,
+     "scaffold_n50": 4357547,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 3,
+     "atgc_count": "4399472",
+     "gc_count": "1264867",
+     "gc_percent": 29,
+     "genome_coverage": "315.2"
+    },
+    "annotation_info": {
+     "name": "GCF_060588345.1-RS_2026_08_30",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-08-30",
+     "stats": {
+      "gene_counts": {
+       "total": 4160,
+       "protein_coding": 3982,
+       "non_coding": 129,
+       "pseudogene": 49
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.11"
+    },
+    "wgs_info": {
+     "wgs_project_accession": "JCCISY01",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/JCCISY000000000.1",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/JCCISY01"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.56,
+     "contamination": 0.52,
+     "completeness_percentile": 35.6961
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_001077535.2",
+      "organism_name": "Clostridioides difficile ATCC 9689 = DSM 1296",
+      "category": "type",
+      "ani": 99.31,
+      "assembly_coverage": 90.95,
+      "type_assembly_coverage": 93.35
+     },
+     "best_ani_match": {
+      "assembly": "GCA_001077535.2",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.31,
+      "assembly_coverage": 90.95,
+      "type_assembly_coverage": 93.35
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_060588175.1",
+    "current_accession": "GCF_060588175.1",
+    "paired_accession": "GCA_060588175.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "isolate": "CD85"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_060588175.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM6058817v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA1512160",
+         "title": "Whole-genome sequencing of C. difficile clinical isolates"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA1512160",
+     "release_date": "2026-08-30",
+     "submitter": "Kangdong Sacred Heart Hospital",
+     "sequencing_tech": "Illumina MiSeq; Oxford Nanopore MinION",
+     "assembly_method": "Autocycler v. 0.5.2",
+     "biosample": {
+      "accession": "SAMN62377905",
+      "last_updated": "2026-08-13T04:01:24.237",
+      "publication_date": "2026-08-13T00:00:00.000",
+      "submission_date": "2026-08-13T03:28:02.173",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "CD85"
+       }
+      ],
+      "description": {
+       "title": "Clostridioides difficile isolate CD85",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "Kangdong Sacred Heart Hospital",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA1512160"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "isolate",
+        "value": "CD85"
+       },
+       {
+        "name": "collected_by",
+        "value": "Kangdong Sacred Heart Hospital"
+       },
+       {
+        "name": "collection_date",
+        "value": "2017-10-19"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "South Korea: Seoul"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "not collected"
+       },
+       {
+        "name": "isolation_source",
+        "value": "stool"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not collected"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2026-08-13T03:28:02.173"
+      },
+      "collected_by": "Kangdong Sacred Heart Hospital",
+      "collection_date": "2017-10-19",
+      "geo_loc_name": "South Korea: Seoul",
+      "host": "Homo sapiens",
+      "host_disease": "not collected",
+      "isolate": "CD85",
+      "isolation_source": "stool",
+      "lat_lon": "not collected"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4385859",
+     "total_ungapped_length": "4385859",
+     "number_of_contigs": 2,
+     "contig_n50": 4352377,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4352377,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4385859",
+     "gc_count": "1261400",
+     "gc_percent": 29,
+     "genome_coverage": "133.7"
+    },
+    "annotation_info": {
+     "name": "GCF_060588175.1-RS_2026_08_30",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-08-30",
+     "stats": {
+      "gene_counts": {
+       "total": 4134,
+       "protein_coding": 3955,
+       "non_coding": 127,
+       "pseudogene": 52
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.11"
+    },
+    "wgs_info": {
+     "wgs_project_accession": "JCCISP01",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/JCCISP000000000.1",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/JCCISP01"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.96,
+     "contamination": 0.56,
+     "completeness_percentile": 77.0773
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_001077535.2",
+      "organism_name": "Clostridioides difficile ATCC 9689 = DSM 1296",
+      "category": "type",
+      "ani": 99.36,
+      "assembly_coverage": 91.02,
+      "type_assembly_coverage": 93.14
+     },
+     "best_ani_match": {
+      "assembly": "GCA_001077535.2",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.36,
+      "assembly_coverage": 91.02,
+      "type_assembly_coverage": 93.14
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_049244755.1",
+    "current_accession": "GCF_049244755.1",
+    "paired_accession": "GCA_049244755.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "strain": "DSM 29630"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_049244755.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Norddeutsches Zentrum für Mikrobielle Genomforschung"
+     },
+     "assembly_name": "DSM29630_HGAP3_1SC",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA323782",
+         "title": "Clostridium difficile strain DSM 29630"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA323782",
+     "release_date": "2025-04-02",
+     "submitter": "Norddeutsches Zentrum für Mikrobielle Genomforschung",
+     "sequencing_tech": "PacBio; Illumina GAIIx",
+     "assembly_method": "HGAP SMRTPortal v. 2.3.0",
+     "biosample": {
+      "accession": "SAMN05188773",
+      "last_updated": "2025-04-01T07:56:10.833",
+      "publication_date": "2020-05-31T00:00:00.000",
+      "submission_date": "2016-05-31T05:35:02.666",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Clostridium difficile DSM 29630"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Clostridioides difficile",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "Leibniz Institute DSMZ",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "DSM 29630"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "collection_date",
+        "value": "2014"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Indonesia"
+       },
+       {
+        "name": "sample_type",
+        "value": "cell culture"
+       },
+       {
+        "name": "culture_collection",
+        "value": "DSM:29630"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2020-05-31T00:50:32.867"
+      },
+      "collection_date": "2014",
+      "geo_loc_name": "Indonesia",
+      "host": "Homo sapiens",
+      "strain": "DSM 29630"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4351629",
+     "total_ungapped_length": "4351629",
+     "number_of_contigs": 1,
+     "contig_n50": 4351629,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4351629,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4351629",
+     "gc_count": "1287899",
+     "gc_percent": 29.5,
+     "genome_coverage": "64"
+    },
+    "annotation_info": {
+     "name": "GCF_049244755.1-RS_2025_04_03",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-04-03",
+     "stats": {
+      "gene_counts": {
+       "total": 4018,
+       "protein_coding": 3850,
+       "non_coding": 129,
+       "pseudogene": 39
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.97,
+     "contamination": 0.51,
+     "completeness_percentile": 15.6888
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.4,
+      "assembly_coverage": 90.05,
+      "type_assembly_coverage": 90.98
+     },
+     "best_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.4,
+      "assembly_coverage": 90.05,
+      "type_assembly_coverage": 90.98
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_018884965.1",
+    "current_accession": "GCF_018884965.1",
+    "paired_accession": "GCA_018884965.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "strain": "Cd6"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_018884965.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM1888496v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA524299",
+         "title": "Linking Clostridium difficile genome structure, microbiome composition, and host metabolomic signatures to disease severity  in a pediatric inflammatory bowel disease cohort"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA524299",
+     "release_date": "2021-06-15",
+     "submitter": "University of Pennsylvania",
+     "sequencing_tech": "Illumina and Oxford Nanopore MinION",
+     "assembly_method": "nanoflow v. AUG-2018",
+     "biosample": {
+      "accession": "SAMN11021904",
+      "last_updated": "2021-03-01T00:51:03.593",
+      "publication_date": "2021-03-01T00:51:03.593",
+      "submission_date": "2019-02-26T09:27:05.410",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Cd6"
+       }
+      ],
+      "description": {
+       "title": "run10_barcode05",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "University of Pennsylvania",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA524299"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "collected_by",
+        "value": "Children's Hospital of Philadelphia"
+       },
+       {
+        "name": "collection_date",
+        "value": "2016-04-08"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "USA: Philadelphia, PA"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "Clostridium difficile"
+       },
+       {
+        "name": "isolation_source",
+        "value": "feces"
+       },
+       {
+        "name": "lat_lon",
+        "value": "39.946119 N 75.186082 W"
+       },
+       {
+        "name": "ST",
+        "value": "54"
+       },
+       {
+        "name": "mlst_clade",
+        "value": "1"
+       },
+       {
+        "name": "chromosome#",
+        "value": "1"
+       },
+       {
+        "name": "plasmid#",
+        "value": "0"
+       },
+       {
+        "name": "Completeness",
+        "value": "99.51"
+       },
+       {
+        "name": "Contamination",
+        "value": "0.53"
+       },
+       {
+        "name": "strain",
+        "value": "Cd6"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2021-03-01T00:51:03.593"
+      },
+      "collected_by": "Children's Hospital of Philadelphia",
+      "collection_date": "2016-04-08",
+      "geo_loc_name": "USA: Philadelphia, PA",
+      "host": "Homo sapiens",
+      "host_disease": "Clostridium difficile",
+      "isolation_source": "feces",
+      "lat_lon": "39.946119 N 75.186082 W",
+      "strain": "Cd6"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4321901",
+     "total_ungapped_length": "4321901",
+     "number_of_contigs": 1,
+     "contig_n50": 4321901,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4321901,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4321901",
+     "gc_count": "1266386",
+     "gc_percent": 29.5,
+     "genome_coverage": "305"
+    },
+    "annotation_info": {
+     "name": "GCF_018884965.1-RS_2026_03_03",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-03-03",
+     "stats": {
+      "gene_counts": {
+       "total": 3994,
+       "protein_coding": 3821,
+       "non_coding": 129,
+       "pseudogene": 44
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 98.96,
+     "contamination": 0.5,
+     "completeness_percentile": 77.0773
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.33,
+      "assembly_coverage": 91.08,
+      "type_assembly_coverage": 91.39
+     },
+     "best_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.33,
+      "assembly_coverage": 91.08,
+      "type_assembly_coverage": 91.39
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_060587895.1",
+    "current_accession": "GCF_060587895.1",
+    "paired_accession": "GCA_060587895.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "isolate": "CD114"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_060587895.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM6058789v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA1512160",
+         "title": "Whole-genome sequencing of C. difficile clinical isolates"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA1512160",
+     "release_date": "2026-08-30",
+     "submitter": "Kangdong Sacred Heart Hospital",
+     "sequencing_tech": "Illumina MiSeq; Oxford Nanopore MinION",
+     "assembly_method": "Autocycler v. 0.5.2",
+     "biosample": {
+      "accession": "SAMN62377918",
+      "last_updated": "2026-08-13T04:01:25.077",
+      "publication_date": "2026-08-13T00:00:00.000",
+      "submission_date": "2026-08-13T03:28:02.420",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "CD114"
+       }
+      ],
+      "description": {
+       "title": "Clostridioides difficile isolate CD114",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "Kangdong Sacred Heart Hospital",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA1512160"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "isolate",
+        "value": "CD114"
+       },
+       {
+        "name": "collected_by",
+        "value": "Kangdong Sacred Heart Hospital"
+       },
+       {
+        "name": "collection_date",
+        "value": "2018-09-05"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "South Korea: Seoul"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "not collected"
+       },
+       {
+        "name": "isolation_source",
+        "value": "stool"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not collected"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2026-08-13T03:28:02.420"
+      },
+      "collected_by": "Kangdong Sacred Heart Hospital",
+      "collection_date": "2018-09-05",
+      "geo_loc_name": "South Korea: Seoul",
+      "host": "Homo sapiens",
+      "host_disease": "not collected",
+      "isolate": "CD114",
+      "isolation_source": "stool",
+      "lat_lon": "not collected"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4455419",
+     "total_ungapped_length": "4455419",
+     "number_of_contigs": 2,
+     "contig_n50": 4320743,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4320743,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4455419",
+     "gc_count": "1310359",
+     "gc_percent": 29.5,
+     "genome_coverage": "354.6"
+    },
+    "annotation_info": {
+     "name": "GCF_060587895.1-RS_2026_08_30",
+     "provider": "NCBI RefSeq",
+     "release_date": "2026-08-30",
+     "stats": {
+      "gene_counts": {
+       "total": 4160,
+       "protein_coding": 3972,
+       "non_coding": 131,
+       "pseudogene": 57
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.11"
+    },
+    "wgs_info": {
+     "wgs_project_accession": "JCCISC01",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/JCCISC000000000.1",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/JCCISC01"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 97.89,
+     "contamination": 0.66,
+     "completeness_percentile": 13.8848
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.31,
+      "assembly_coverage": 89.33,
+      "type_assembly_coverage": 92.4
+     },
+     "best_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.31,
+      "assembly_coverage": 89.33,
+      "type_assembly_coverage": 92.4
+     },
+     "comment": "na"
+    }
+   },
+   {
+    "accession": "GCF_049243115.1",
+    "current_accession": "GCF_049243115.1",
+    "paired_accession": "GCA_049243115.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "strain": "DSM 29695"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_049243115.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Norddeutsches Zentrum für Mikrobielle Genomforschung"
+     },
+     "assembly_name": "DSM29695_HGAP3_1SC",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA323983",
+         "title": "Clostridium difficile strain DSM 29695"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA323983",
+     "release_date": "2025-04-02",
+     "submitter": "Norddeutsches Zentrum für Mikrobielle Genomforschung",
+     "sequencing_tech": "PacBio; Illumina",
+     "assembly_method": "HGAP SMRTPortal v. 2.3.0",
+     "biosample": {
+      "accession": "SAMN05193409",
+      "last_updated": "2020-06-01T00:50:13.440",
+      "publication_date": "2020-06-01T00:50:13.440",
+      "submission_date": "2016-06-01T03:19:02.610",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "Clostridium difficile DSM 29695"
+       }
+      ],
+      "description": {
+       "title": "Microbe sample from Clostridioides difficile",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "Leibniz Institute DSMZ",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Microbe, viral or environmental"
+      ],
+      "package": "Microbe.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "DSM 29695"
+       },
+       {
+        "name": "culture_collection",
+        "value": "DSM:29695"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "collection_date",
+        "value": "2014"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Indonesia"
+       },
+       {
+        "name": "sample_type",
+        "value": "cell culture"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2020-06-01T00:50:13.440"
+      },
+      "collection_date": "2014",
+      "geo_loc_name": "Indonesia",
+      "host": "Homo sapiens",
+      "strain": "DSM 29695"
+     }
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4369081",
+     "total_ungapped_length": "4369081",
+     "number_of_contigs": 2,
+     "contig_n50": 4320488,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4320488,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4369081",
+     "gc_count": "1261052",
+     "gc_percent": 29,
+     "genome_coverage": "117"
+    },
+    "annotation_info": {
+     "name": "GCF_049243115.1-RS_2025_04_03",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-04-03",
+     "stats": {
+      "gene_counts": {
+       "total": 4099,
+       "protein_coding": 3922,
+       "non_coding": 130,
+       "pseudogene": 47
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.5",
+     "completeness": 98.81,
+     "contamination": 0.69,
+     "completeness_percentile": 55.5576
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 98.14,
+      "assembly_coverage": 88.63,
+      "type_assembly_coverage": 89.9
+     },
+     "best_ani_match": {
+      "assembly": "GCA_020341515.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 98.14,
+      "assembly_coverage": 88.63,
+      "type_assembly_coverage": 89.9
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 3486,
+  "next_page_token": "eNrjMo1WMnU2jDA2NDaxtDQ1M7c0NTQ0MLE0MjE2NDS1tLC0UNJRUHJ3douHC-oZKsUCAEECC4Y"
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "name": "ncbi_genome_ref_cauris",
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/498019/dataset_report?filters.reference_only=true&page_size=10",
+ "params": {
+  "taxId": "498019"
+ },
+ "recordedAt": "2026-12-01T01:07:42.912146Z",
+ "status": 200,
+ "latencyMs": 184,
+ "bytes": 3987,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_003013715.1",
+    "current_accession": "GCF_003013715.1",
+    "paired_accession": "GCA_003013715.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 498019,
+     "organism_name": "Candidozyma auris",
+     "infraspecific_names": {
+      "strain": "B11220"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_003013715.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Centers for Disease Control and Prevention"
+     },
+     "assembly_name": "ASM301371v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA328792",
+         "title": "Candidozyma auris B8441 Genome sequencing and assembly",
+         "parent_accessions": [
+          "PRJNA642852"
+         ]
+        },
+        {
+         "accession": "PRJNA642852",
+         "title": "Candida auris umbrella project"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA328792",
+     "release_date": "2019-09-10",
+     "submitter": "Centers for Disease Control and Prevention",
+     "refseq_category": "reference genome",
+     "sequencing_tech": "Oxford_Nanopore",
+     "assembly_method": "Flye v. 2.4.2",
+     "biosample": {
+      "accession": "SAMN05379608",
+      "last_updated": "2024-08-28T10:05:49.590",
+      "publication_date": "2016-09-15T00:00:00.000",
+      "submission_date": "2016-07-12T10:34:07.223",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "CDC_B11220"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS1558413"
+       }
+      ],
+      "description": {
+       "title": "Pathogen: clinical or host-associated sample from Candidozyma auris",
+       "organism": {
+        "tax_id": 498019,
+        "organism_name": "Candidozyma auris"
+       }
+      },
+      "owner": {
+       "name": "Centers for Disease Control and Prevention",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA328792"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "B11220"
+       },
+       {
+        "name": "collected_by",
+        "value": "not applicable"
+       },
+       {
+        "name": "collection_date",
+        "value": "2009"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Japan"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "not collected"
+       },
+       {
+        "name": "isolation_source",
+        "value": "auditory canal"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not collected"
+       },
+       {
+        "name": "type-material",
+        "value": "culture from holotype of Candida auris Satoh & Makimura, 2009"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2016-09-15T00:50:30.313"
+      },
+      "collected_by": "not applicable",
+      "collection_date": "2009",
+      "geo_loc_name": "Japan",
+      "host": "Homo sapiens",
+      "host_disease": "not collected",
+      "isolation_source": "auditory canal",
+      "lat_lon": "not collected",
+      "strain": "B11220"
+     },
+     "blast_url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch&PROG_DEF=blastn&BLAST_SPEC=GDH_GCF_003013715.1"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 7,
+     "total_sequence_length": "12249773",
+     "total_ungapped_length": "12249773",
+     "number_of_contigs": 7,
+     "contig_n50": 2336890,
+     "contig_l50": 3,
+     "number_of_scaffolds": 7,
+     "scaffold_n50": 2336890,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 7,
+     "atgc_count": "12249773",
+     "gc_count": "5552683",
+     "gc_percent": 45.5,
+     "genome_coverage": "51"
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by Centers for Disease Control and Prevention",
+     "provider": "Centers for Disease Control and Prevention",
+     "release_date": "2025-12-15",
+     "stats": {
+      "gene_counts": {
+       "total": 5494,
+       "protein_coding": 5327,
+       "non_coding": 163,
+       "pseudogene": 4
+      }
+     },
+     "pipeline": "NCBI Eukaryotic Annotation Propagation Pipeline",
+     "status": "Full annotation"
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Candidozyma auris",
+     "submitted_species": "Candidozyma auris",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_054883665.1",
+      "organism_name": "Candidozyma auris",
+      "category": "type",
+      "ani": 99.73,
+      "assembly_coverage": 98.9,
+      "type_assembly_coverage": 98.7
+     },
+     "best_ani_match": {
+      "assembly": "GCA_054883665.1",
+      "organism_name": "Candidozyma auris",
+      "category": "type",
+      "ani": 99.73,
+      "assembly_coverage": 98.9,
+      "type_assembly_coverage": 98.7
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}
