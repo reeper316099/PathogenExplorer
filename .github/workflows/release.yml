@@ -66,7 +66,8 @@ jobs:
         env:
           TAG: ${{ github.ref_type == 'tag' && github.ref_name || 'dev' }}
         run: |
-          command -v makensis || choco install nsis -y --no-progress
+          # NSIS is not preinstalled on windows-2025 runners; install a pinned version.
+          command -v makensis || choco install nsis --version=3.13.0 -y --no-progress
           export PATH="$PATH:/c/Program Files (x86)/NSIS"
           wails3 task windows:package INSTALL_SCOPE=user
           mkdir -p dist
