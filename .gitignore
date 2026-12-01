@@ -10,3 +10,5 @@ frontend/node_modules/
 .DS_Store
 .idea/
 .vscode/
+# Task runner checksum cache
+.task/
