@@ -25,3 +25,7 @@ Newest last.
 | 18 | 2026-12-01 | Seed list stores **NCBI lineages** (schema v3) | The browse tree is drawn offline from verified data | Seed must be rebuilt when lineages change |
 | 19 | 2026-12-01 | Unlabeled Wikidata items fall back to **taxon name (P225)**, else "Wikidata item Q… (no English label)" | Spot-check found *Homo sapiens* (Q15978631) shown as a bare ID; P225 is language-independent and still sourced | One more optional line in the fixed query |
 | 20 | 2026-12-01 | Genome sizes record and display **organelle exclusion** | NCBI Datasets' total leaves out organelle sequences (T. gondii differs from E-utilities by exactly its apicoplast) | — |
+| 21 | 2026-12-01 | CI and release use **only official `actions/*`**, pinned to commit SHAs; linters installed with `go install` at fixed versions | No third-party code runs with repository access | A little more YAML than the community actions |
+| 22 | 2026-12-01 | Linux builds use Wails 3.1's default **GTK 4 + WebKitGTK 6.0** | GTK 3 support was removed in Wails 3.1 | Needs Ubuntu 24.04+ / Debian 13+ for the .deb |
+| 23 | 2026-12-01 | Windows installer installs **per user** (no admin prompt), plus a portable .exe | Students often lack admin rights on lab or school machines | Not installed for all users of a PC |
+| 24 | 2026-12-01 | macOS release is a **universal** (Intel + Apple Silicon) zipped .app, ad-hoc signed | One download for every Mac; Apple Silicon refuses fully unsigned code | 2× binary size (11 MB zip) |

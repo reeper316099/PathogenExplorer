@@ -22,6 +22,19 @@ recorded once (the "fixtures"). Live checks are separate, manual, and say so.
 On macOS, the Taskfile sets `MACOSX_DEPLOYMENT_TARGET=12.0` for plain `go` commands so the linker
 matches the Wails build.
 
+## Continuous integration (GitHub Actions)
+
+- **`ci.yml`** runs on every pull request and every push to `main`. It never uses the live network.
+  - Lint: golangci-lint, gofmt, go vet, govulncheck, tsc strict, ESLint and Prettier.
+  - Tests: `go test -race` and Vitest on Ubuntu 24.04, Windows Server 2025 and macOS 15.
+  - Playwright flows in headless Chromium on Ubuntu.
+  - A production `wails3 build` on all three OSes.
+- **`release.yml`** runs when you push a `v*` tag, or by hand as a dry run that only builds the
+  packages.
+  - It checks that the tag version matches `build/config.yml` and `frontend/package.json`.
+  - It tests, then packages for each OS, and attaches the packages plus `SHA256SUMS` to the tag's
+    GitHub Release.
+
 ## The fixture pipeline
 
 ```
@@ -58,6 +71,6 @@ live APIs ──(tools/recordfixtures runs the REAL resolver + profile builder)�
   by building it, launching it hidden, and confirming the frontend runtime connects.
 - **The native print and save dialogs.** Go tests stub them. The print layout is rendered to PDF by
   Chromium, not by WebKit or WebView2.
-- **Windows and Linux.** Only built and tested on macOS (Apple Silicon) so far. CI covers the other
-  platforms from Phase 8.
+- **Windows and Linux.** Go and Vitest tests plus a production build run in CI on both. The app
+  window itself has not been opened on either OS: **UNTESTED LOCALLY, verified only by CI**.
 - **Live API behavior over time.** Only the manual smoke test and re-recording check it.

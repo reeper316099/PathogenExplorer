@@ -21,15 +21,19 @@ func TestRecordAppendsJSONLinesAndRotates(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	defer func() { _ = f.Close() }()
 	n := 0
 	sc := bufio.NewScanner(f)
 	for sc.Scan() {
 		var e Entry
 		if err := json.Unmarshal(sc.Bytes(), &e); err != nil || e.Source != "ncbi" || e.Problem == "" {
+			_ = f.Close()
 			t.Fatalf("bad line %q: %v", sc.Text(), err)
 		}
 		n++
+	}
+	// Close before rotating: Windows cannot rename a file that is still open.
+	if err := f.Close(); err != nil {
+		t.Fatal(err)
 	}
 	if n != 3 {
 		t.Fatalf("lines = %d", n)
