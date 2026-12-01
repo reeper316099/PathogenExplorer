@@ -384,17 +384,22 @@ func TestRedirectToNonAllowlistedHostIsBlocked(t *testing.T) {
 }
 
 func TestNetworkDownAndTimeout(t *testing.T) {
-	c, srv, _ := newTestClient(t, func(_ http.ResponseWriter, r *http.Request) {
+	// The handler never answers until released, so the only possible outcome is the client's own
+	// 50 ms timeout. (Returning when the request context ended let a 200 race the timeout on a
+	// loaded CI machine.)
+	release := make(chan struct{})
+	c, srv, _ := newTestClient(t, func(_ http.ResponseWriter, _ *http.Request) {
 		select {
-		case <-time.After(2 * time.Second):
-		case <-r.Context().Done():
+		case <-release:
+		case <-time.After(10 * time.Second):
 		}
 	}, func(_ *Options, p *HostPolicy) { p.Timeout = 50 * time.Millisecond })
 	if _, err := get(context.Background(), c, srv.URL+"/slow"); KindOf(err) != KindTimeout {
 		t.Fatalf("want timeout, got %v", err)
 	}
 	u := srv.URL
-	srv.Close() // nothing listens any more: connection refused
+	close(release) // let the blocked handlers finish so Close does not wait
+	srv.Close()    // nothing listens any more: connection refused
 	if _, err := get(context.Background(), c, u+"/gone"); KindOf(err) != KindNetworkDown {
 		t.Fatalf("want network_down, got %v", err)
 	}
