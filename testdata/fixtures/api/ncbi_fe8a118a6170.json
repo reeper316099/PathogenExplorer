@@ -1,0 +1,242 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/562/name_report",
+ "recordedAt": "2026-12-01T01:50:03.871887Z",
+ "status": 200,
+ "latencyMs": 111,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "562",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Escherichia coli",
+      "authority": "(Migula 1895) Castellani and Chalmers 1919 (Approved Lists 1980)",
+      "type_strains": [
+       {
+        "type_strain_name": "ATCC:11775",
+        "type_strain_id": "ATCC",
+        "bio_collection_id": "4278",
+        "bio_collection_name": "ATCC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "CCUG:24",
+        "type_strain_id": "CCUG",
+        "bio_collection_id": "4296",
+        "bio_collection_name": "CCUG",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "CCUG:29300",
+        "type_strain_id": "CCUG",
+        "bio_collection_id": "4296",
+        "bio_collection_name": "CCUG",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "CIP:54.8",
+        "type_strain_id": "CIP",
+        "bio_collection_id": "1982",
+        "bio_collection_name": "CIP",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "DSM:30083",
+        "type_strain_id": "DSM",
+        "bio_collection_id": "1989",
+        "bio_collection_name": "DSM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "JCM:1649",
+        "type_strain_id": "JCM",
+        "bio_collection_id": "4496",
+        "bio_collection_name": "JCM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "BCCM/LMG:2092",
+        "type_strain_id": "BCCM/LMG",
+        "bio_collection_id": "4410",
+        "bio_collection_name": "BCCM/LMG",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "NBRC:102203",
+        "type_strain_id": "NBRC",
+        "bio_collection_id": "4707",
+        "bio_collection_name": "NBRC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "NCCB:54008",
+        "type_strain_id": "NCCB",
+        "bio_collection_id": "4683",
+        "bio_collection_name": "NCCB",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "NCTC:9001",
+        "type_strain_id": "NCTC",
+        "bio_collection_id": "4372",
+        "bio_collection_name": "NCTC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "IAM:12119",
+        "type_strain_id": "IAM",
+        "bio_collection_id": "4383",
+        "bio_collection_name": "IAM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       },
+       {
+        "type_strain_name": "personal::U5/41",
+        "type_strain_id": "personal",
+        "bio_collection_name": "personal",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "neotype strain"
+       }
+      ],
+      "homotypic_synonyms": [
+       {
+        "name": "Enterococcus coli"
+       },
+       {
+        "name": "\"Bacterium coli\"",
+        "authority": "(Migula 1895) Lehmann and Neumann 1896",
+        "notes": [
+         {
+          "name": "Effective Name",
+          "note": "This is an effectively published name.",
+          "note_classifier": "effective_name"
+         }
+        ]
+       },
+       {
+        "name": "\"Bacillus coli\"",
+        "authority": "Migula 1895",
+        "notes": [
+         {
+          "name": "Effective Name",
+          "note": "This is an effectively published name.",
+          "note_classifier": "effective_name"
+         }
+        ]
+       }
+      ],
+      "heterotypic_synonyms": [
+       {
+        "name": "Bacterium coli commune",
+        "authority": "Escherich 1885",
+        "notes": [
+         {
+          "name": "Effective Name",
+          "note": "This is an effectively published name.",
+          "note_classifier": "effective_name"
+         }
+        ]
+       }
+      ],
+      "informal_names": [
+       "bacterium 10a",
+       "bacterium E3",
+       "Escherichia sp. 3_2_53FAA",
+       "Escherichia sp. MAR",
+       "Escherichia/Shigella coli",
+       "Achromobacter sp. ATCC 35328"
+      ],
+      "publications": [
+       {
+        "name": "Skerman VBD et al. (1980)",
+        "citation": "Skerman, V.B.D., McGowan, V., and Sneath, P.H.A. \"Approved Lists of Bacterial Names.\" Intl. J. Syst. Bacteriol. (1980) 30(1):225-420."
+       }
+      ]
+     },
+     "group_name": "enterobacteria",
+     "other_common_names": [
+      "E. coli"
+     ],
+     "citations": [
+      {
+       "full_citation": "Castellani, A., and Chalmers, A.J. Manual of Tropical Medicine, 3rd ed. (1919). Williams Wood and Co., New York. [No PubMed abstract available.]",
+       "short_citation": "Castellani A \u0026 Chalmers AJ (1919)"
+      },
+      {
+       "full_citation": "Escherich, T. \"Die Darmbakterien des Neugeborenen und Sauglingen\" Fortschr. Med. (1885) 3:515-528,547-554. [No PubMed abstract available.]",
+       "short_citation": "Escherich T (1885)"
+      },
+      {
+       "full_citation": "Lapage, S.P., Sneath, P.H.A., Lessel, E.F., Skerman, V.B.D., Seeliger, H.P.R., and Clark, W.A. \"International Code of Nomenclature of Bacteria (1990 revision).\" American Society for Microbiology, Washington, D.C. (1992). [No PubMed record available.]",
+       "short_citation": "Lapage SP et al. (1992) (reference with type strain information)"
+      },
+      {
+       "full_citation": "Lehman, K.B., and Neumann, R. Atlas und Grundriss der Bakeriologie und Lehrbuch der speziellen bakteriologischen Diagnositk. 1st Ed., (1896) J.F. Lehmann, Munchen. [No PubMed record available.]",
+       "short_citation": "Lehmann KB \u0026 Neumann R (1896)"
+      },
+      {
+       "full_citation": "Martinez-Murcia, A.J., Anton, A.I., Rodriguez-Valera, F. \"Patterns of sequence variation in two regions of the 16S rRNA multigene family of Escherichia coli.\" Int. J. Syst. Bacteriol. (1999) 49:601-610.",
+       "short_citation": "Martinez-Murcia AJ et al. (1999)",
+       "pmid": "10319482"
+      },
+      {
+       "full_citation": "Migula, W. \"Bacteriaceae (Stabchenbacterien).\" In: Engler and Prantl (Editors), Die Naturlichen Pflanzenfamilien. (1895) W. Engelmann, Leipzig, Teil I Abt. 1a, pp.20-30. [No PubMed record available.]",
+       "short_citation": "Migula W (1895)"
+      },
+      {
+       "full_citation": "Skerman, V.B.D., McGowan, V., and Sneath, P.H.A. (editors). \"Approved lists of bacterial names.\" Int. J. Syst. Bacteriol. (1980) 30(1):225-420. [No PubMed record available.]",
+       "short_citation": "Skerman VBD et al. (1980)"
+      },
+      {
+       "full_citation": "Wadley, T.D., Jenjaroenpun, P., Wongsurawat, T., Ussery, D.W., and Nookaew, I. \"Complete genome and plasmid sequences of Escherichia coli type strain ATCC 11775.\" Microbiol. Resour. Announc. (2019) 8:e00046-19.",
+       "short_citation": "Wadley TD et al. (2019)"
+      }
+     ],
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "562"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

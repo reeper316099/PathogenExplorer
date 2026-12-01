@@ -27,11 +27,14 @@ that page uses to name the organism. The generator fetched each page and only ke
 the term was found. Mappings that could not be verified this way were **dropped**, not guessed. They
 are listed in `docs/PHASE1-REPORT.md`.
 
+Regenerate with `go run ./tools/buildseed` (live network). The file also stores NCBI synonyms and
+common names for each organism (NCBI data, used only for local search).
+
 ## Corrections
 
 - WHO 2024 Table 1 prints "Enterovirus deconjucti" and "Protoparvovirus carnivoran". The ICTV/NCBI
   names are "Enterovirus deconjuncti" and "Protoparvovirus carnivoran1". Both entries record a
   `spellingCorrection`.
-- Six list names are no longer NCBI's current names (for example "Candida auris" is now
+- Seven list names are no longer NCBI's current names (for example "Candida auris" is now
   *Candidozyma auris* in NCBI). The seed stores NCBI's current name; the app shows the old one as a
   synonym from NCBI's own name report.

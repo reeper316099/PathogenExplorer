@@ -1,0 +1,34 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/43352/name_report",
+ "recordedAt": "2026-12-01T01:49:59.992071Z",
+ "status": 200,
+ "latencyMs": 227,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "43352",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Dientamoeba fragilis"
+     },
+     "group_name": "eukaryotes",
+     "citations": [
+      {
+       "full_citation": "Jepps and Dobell, 1918\nJ. Parasitol. 10: 352-367, 1918",
+       "short_citation": " "
+      }
+     ],
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "43352"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

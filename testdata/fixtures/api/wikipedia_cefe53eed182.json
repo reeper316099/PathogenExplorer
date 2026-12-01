@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Escherichia_coli",
+ "recordedAt": "2026-12-01T01:50:05.508015Z",
+ "status": 200,
+ "latencyMs": 39,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Escherichia coli",
+  "displaytitle": "\u003ci\u003eEscherichia coli\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q25419",
+  "titles": {
+   "canonical": "Escherichia_coli",
+   "normalized": "Escherichia coli",
+   "display": "\u003ci\u003eEscherichia coli\u003c/i\u003e"
+  },
+  "pageid": 40114,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/E_coli_at_10000x%2C_original.jpg/330px-E_coli_at_10000x%2C_original.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 240
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/E_coli_at_10000x%2C_original.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 2598,
+   "height": 1889
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1384970955",
+  "tid": "5a41263c-dd7f-11f1-9ee1-7a79aa193bed",
+  "timestamp": "2026-11-11T03:24:07Z",
+  "description": "Rod-shaped, gram-negative bacterium",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Escherichia_coli",
+    "revisions": "https://en.wikipedia.org/wiki/Escherichia_coli?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Escherichia_coli?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Escherichia_coli"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Escherichia_coli",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Escherichia_coli",
+    "edit": "https://en.wikipedia.org/wiki/Escherichia_coli?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Escherichia_coli"
+   }
+  },
+  "extract": "Escherichia coli ( ESH-ə-RIK-ee-ə KOH-lye) is a gram-negative, facultative anaerobic, rod-shaped, coliform bacterium of the genus Escherichia that is commonly found in the lower intestine of warm-blooded organisms. Most E. coli strains are part of the normal microbiota of the gut, where they constitute about 0.1%, along with other facultative anaerobes. These bacteria are mostly harmless or even beneficial to humans. For example, some strains of E. coli benefit their hosts by producing vitamin K2 or by preventing the colonization of the intestine by harmful pathogenic bacteria. These mutually beneficial relationships between E. coli and humans are a type of mutualistic biological relationship—where both the humans and the E. coli are benefitting each other. E. coli is expelled into the environment within fecal matter. The bacterium grows massively in fresh fecal matter under aerobic conditions for three days, but its numbers decline slowly afterwards.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eEscherichia coli\u003c/b\u003e\u003c/i\u003e ( \u003cspan\u003e\u003ci title=\"English pronunciation respelling\"\u003e\u003cspan style=\"font-size:90%\"\u003eESH\u003c/span\u003e-ə-\u003cspan style=\"font-size:90%\"\u003eRIK\u003c/span\u003e-ee-ə \u003cspan style=\"font-size:90%\"\u003eKOH\u003c/span\u003e-lye\u003c/i\u003e\u003c/span\u003e) is a gram-negative, facultative anaerobic, rod-shaped, coliform bacterium of the genus \u003ci\u003eEscherichia\u003c/i\u003e that is commonly found in the lower intestine of warm-blooded organisms. Most \u003ci\u003eE. coli\u003c/i\u003e strains are part of the normal microbiota of the gut, where they constitute about 0.1%, along with other facultative anaerobes. These bacteria are mostly harmless or even beneficial to humans. For example, some strains of \u003ci\u003eE. coli\u003c/i\u003e benefit their hosts by producing \u003cspan\u003evitamin K\u003csub\u003e2\u003c/sub\u003e\u003c/span\u003e or by preventing the colonization of the intestine by harmful pathogenic bacteria. These mutually beneficial relationships between \u003ci\u003eE. coli\u003c/i\u003e and humans are a type of mutualistic biological relationship—where both the humans and the \u003ci\u003eE. coli\u003c/i\u003e are benefitting each other. \u003ci\u003eE. coli\u003c/i\u003e is expelled into the environment within fecal matter. The bacterium grows massively in fresh fecal matter under aerobic conditions for three days, but its numbers decline slowly afterwards.\u003c/p\u003e"
+ }
+}

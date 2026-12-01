@@ -1,0 +1,20 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/746128/dataset_report?filters.assembly_level=scaffold\u0026page_size=1\u0026returned_content=ASSM_ACC",
+ "recordedAt": "2026-12-01T01:49:33.011104Z",
+ "status": 200,
+ "latencyMs": 284,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCA_025118165.1",
+    "source_database": "SOURCE_DATABASE_GENBANK"
+   }
+  ],
+  "content_type": "ASSM_ACC",
+  "total_count": 112,
+  "next_page_token": "eNrjMo1WMnU2jTA1MDWytLQ0MjMwtDQyMDI1NLQwNDO1tDAwUNJRUHJ3doyHC-oZKsUCAD8eC3A"
+ }
+}

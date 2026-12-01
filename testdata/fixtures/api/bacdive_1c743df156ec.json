@@ -1,0 +1,17 @@
+{
+ "source": "bacdive",
+ "method": "GET",
+ "url": "https://api.bacdive.dsmz.de/v2/culturecollectionno/DSM%2030083",
+ "recordedAt": "2026-12-01T01:50:03.984597Z",
+ "status": 200,
+ "latencyMs": 585,
+ "live": true,
+ "body": {
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+   4907
+  ]
+ }
+}

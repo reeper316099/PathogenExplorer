@@ -1,0 +1,129 @@
+{
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql",
+ "requestBody": "query=SELECT+%3Ftid+%3Fdisease+%3FdiseaseLabel+%3Fkind+%3Fval+%3FvalLabel+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%22561%22+%22562%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%3Fdisease+wdt%3AP828+%3Fitem+.%0A++%7B+BIND%28%22disease%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP4229+%3Fval+.+BIND%28%22icd10cm%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP927+%3Fval+.+BIND%28%22site%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fval+wdt%3AP1924+%3Fdisease+.+BIND%28%22vaccine%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+2000",
+ "recordedAt": "2026-12-01T01:50:03.87189Z",
+ "status": 200,
+ "latencyMs": 3599,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "tid",
+    "disease",
+    "diseaseLabel",
+    "kind",
+    "val",
+    "valLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "tid": {
+      "type": "literal",
+      "value": "562"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1108800"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "avian colibacillosis"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "562"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3682612"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "colibacillosis"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "562"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16664738"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "type": "literal",
+      "value": "Q16664738"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "562"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q109466005"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "purulent meningitis"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "562"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q109466005"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "site"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "purulent meningitis"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q268930"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "meninges"
+     }
+    }
+   ]
+  }
+ }
+}

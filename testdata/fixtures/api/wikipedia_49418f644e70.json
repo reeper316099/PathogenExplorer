@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Taenia_solium",
+ "recordedAt": "2026-12-01T01:49:55.529223Z",
+ "status": 200,
+ "latencyMs": 122,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Taenia solium",
+  "displaytitle": "\u003ci\u003eTaenia solium\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q565708",
+  "titles": {
+   "canonical": "Taenia_solium",
+   "normalized": "Taenia solium",
+   "display": "\u003ci\u003eTaenia solium\u003c/i\u003e"
+  },
+  "pageid": 1588158,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Taenia_solium_scolex.JPG/330px-Taenia_solium_scolex.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 248
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Taenia_solium_scolex.JPG?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 2304,
+   "height": 1728
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1378890532",
+  "tid": "7324528d-c1bb-11f1-bb95-862c99424d65",
+  "timestamp": "2026-10-06T19:23:46Z",
+  "description": "Species of tapeworm",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Taenia_solium",
+    "revisions": "https://en.wikipedia.org/wiki/Taenia_solium?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Taenia_solium?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Taenia_solium"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Taenia_solium",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Taenia_solium",
+    "edit": "https://en.wikipedia.org/wiki/Taenia_solium?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Taenia_solium"
+   }
+  },
+  "extract": "Taenia solium, the pork tapeworm, belongs to the cyclophyllid cestode family Taeniidae. It is found throughout the world and is most common in countries where pork is eaten. It is a tapeworm that uses humans as its definitive host and pigs and boars as the intermediate or secondary hosts. It is transmitted to pigs through human feces that contain the parasite eggs and contaminate their fodder. Pigs ingest the eggs, which develop into larvae, then into oncospheres, and ultimately into infective tapeworm cysts, called cysticerci. Humans acquire the cysts through consumption of uncooked or undercooked pork and the cysts grow into adult worms in the small intestine.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eTaenia solium\u003c/b\u003e\u003c/i\u003e, the \u003cb\u003epork tapeworm\u003c/b\u003e, belongs to the cyclophyllid cestode family Taeniidae. It is found throughout the world and is most common in countries where pork is eaten. It is a tapeworm that uses humans as its definitive host and pigs and boars as the intermediate or secondary hosts. It is transmitted to pigs through human feces that contain the parasite eggs and contaminate their fodder. Pigs ingest the eggs, which develop into larvae, then into oncospheres, and ultimately into infective tapeworm cysts, called cysticerci. Humans acquire the cysts through consumption of uncooked or undercooked pork and the cysts grow into adult worms in the small intestine.\u003c/p\u003e"
+ }
+}

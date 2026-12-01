@@ -1,0 +1,20 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/10298/dataset_report?filters.assembly_level=chromosome\u0026page_size=1\u0026returned_content=ASSM_ACC",
+ "recordedAt": "2026-12-01T01:49:20.52913Z",
+ "status": 200,
+ "latencyMs": 170,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCA_027937415.1",
+    "source_database": "SOURCE_DATABASE_GENBANK"
+   }
+  ],
+  "content_type": "ASSM_ACC",
+  "total_count": 36,
+  "next_page_token": "eNrjMo1WMnU2inB0czSztLS0MLEwMzMwMDK3NDY3MTS1tDAwUNJRUHJ3doyHC-oZKsUCAErjC70"
+ }
+}

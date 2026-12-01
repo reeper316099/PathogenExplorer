@@ -1,0 +1,26 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/staphylococus%20aureus/dataset_report",
+ "recordedAt": "2026-12-01T01:50:11.407119Z",
+ "status": 200,
+ "latencyMs": 118,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "query": [
+     "staphylococus aureus"
+    ],
+    "errors": [
+     {
+      "reason": "The taxonomy name you specified (staphylococus aureus) is not a recognized NCBI Taxonomy name.",
+      "invalid_identifiers": [
+       "staphylococus aureus"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

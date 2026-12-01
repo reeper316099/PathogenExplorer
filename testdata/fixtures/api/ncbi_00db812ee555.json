@@ -1,0 +1,142 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/746128/dataset_report?filters.reference_only=true\u0026page_size=10",
+ "recordedAt": "2026-12-01T01:49:32.116055Z",
+ "status": 200,
+ "latencyMs": 364,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000002655.1",
+    "current_accession": "GCF_000002655.1",
+    "paired_accession": "GCA_000002655.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 330879,
+     "organism_name": "Aspergillus fumigatus Af293",
+     "infraspecific_names": {
+      "strain": "Af293"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Chromosome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000002655.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by J. Craig Venter Institute"
+     },
+     "assembly_name": "ASM265v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA131",
+         "title": "WGS sequencing of strain Af293"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA131",
+     "release_date": "2005-06-10",
+     "submitter": "J. Craig Venter Institute",
+     "refseq_category": "reference genome",
+     "biosample": {
+      "accession": "SAMN00115746",
+      "last_updated": "2015-02-11T12:57:35.790",
+      "publication_date": "2010-10-14T12:25:03.993",
+      "submission_date": "2010-10-22T14:09:27.390",
+      "sample_ids": [
+       {
+        "db": "JCVI",
+        "label": "Sample name",
+        "value": "1126996174003 A. fumigatus AF293 AF293-F-ILI3-01 Sample"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS117279"
+       }
+      ],
+      "description": {
+       "title": "Community resources for Aspergillus fumigatus",
+       "organism": {
+        "tax_id": 330879,
+        "organism_name": "Aspergillus fumigatus Af293"
+       },
+       "comment": "\"Strain AF293 (NCPF 7367; CBS 101355) was isolated from lung tissue of a patient in Shrewsbury, UK, in 1993. Obtained from Dr. Denning collection at the U. Manchester, UK.\""
+      },
+      "owner": {
+       "name": "J. Craig Venter Institute"
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "Af293"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2010-10-22T14:10:02.063"
+      },
+      "strain": "Af293"
+     },
+     "blast_url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch\u0026PROG_DEF=blastn\u0026BLAST_SPEC=GDH_GCF_000002655.1",
+     "comments": "Structural annotation is propagated from INSDC submissions or other annotation providers and processed to follow RefSeq standards. Functional annotation is provided by RefSeq, and is derived from model organism databases, orthologous species, curation, domain architecture analysis, and submitted information."
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "29384958",
+     "total_ungapped_length": "28809958",
+     "number_of_contigs": 19,
+     "contig_n50": 2460113,
+     "contig_l50": 6,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 3948441,
+     "scaffold_l50": 4,
+     "number_of_component_sequences": 19,
+     "atgc_count": "28809941",
+     "gc_count": "14346892",
+     "gc_percent": 50
+    },
+    "annotation_info": {
+     "name": "GCF_000002655.1-RS_2026_10",
+     "provider": "VEuPathDB_FungiDB-68",
+     "release_date": "2026-10-19",
+     "stats": {
+      "gene_counts": {
+       "total": 10086,
+       "protein_coding": 9823,
+       "non_coding": 262,
+       "pseudogene": 1
+      }
+     },
+     "busco": {
+      "busco_lineage": "eurotiales_odb10",
+      "busco_ver": "5.7.1",
+      "complete": 0.97971845,
+      "single_copy": 0.97709376,
+      "duplicated": 0.002624672,
+      "fragmented": 0.011930327,
+      "missing": 0.008351229,
+      "total_count": "4191"
+     },
+     "pipeline": "NCBI Eukaryotic Annotation Propagation Pipeline",
+     "status": "Full annotation"
+    },
+    "wgs_info": {
+     "wgs_project_accession": "AAHF01",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/AAHF00000000.1",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/AAHF01"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

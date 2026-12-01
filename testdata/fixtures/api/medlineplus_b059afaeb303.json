@@ -1,0 +1,80 @@
+{
+ "source": "medlineplus",
+ "method": "GET",
+ "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=K14.2\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
+ "recordedAt": "2026-12-01T01:49:29.671364Z",
+ "status": 200,
+ "latencyMs": 32,
+ "live": true,
+ "body": {
+  "feed": {
+   "base": "https://medlineplus.gov/",
+   "lang": "en",
+   "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+   "title": {
+    "type": "text",
+    "_value": "MedlinePlus Connect"
+   },
+   "updated": {
+    "_value": "2026-12-01T01:49:29Z"
+   },
+   "id": {
+    "_value": ""
+   },
+   "author": {
+    "name": {
+     "_value": "U.S. National Library of Medicine"
+    },
+    "uri": {
+     "_value": "https://www.nlm.nih.gov"
+    }
+   },
+   "subtitle": {
+    "type": "text",
+    "_value": "MedlinePlus Connect results for ICD-10-CM K14.2"
+   },
+   "category": [
+    {
+     "scheme": "mainSearchCriteria.v.c",
+     "term": "K14.2"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.cs",
+     "term": "ICD10CM"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.dn",
+     "term": ""
+    },
+    {
+     "scheme": "informationRecipient",
+     "term": "PAT"
+    }
+   ],
+   "entry": [
+    {
+     "title": {
+      "_value": "Tongue Disorders",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/tonguedisorders.html?utm_source=mplusconnect\u0026utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/tonguedisorders.html?utm_source=mplusconnect\u0026utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "\u003cp\u003eYour tongue helps you taste, swallow, and chew. You also use it to speak.  Your tongue is made up of many muscles. The upper surface contains your taste buds. \u003c/p\u003e\n\n\u003cp\u003eProblems with the tongue include:\u003c/p\u003e\u003cul\u003e\n\u003cli\u003e\tPain \u003c/li\u003e\n\u003cli\u003e\tSwelling\u003c/li\u003e\n\u003cli\u003e\tChanges in color or texture\u003c/li\u003e\n\u003cli\u003e Abnormal movement or difficulty moving the tongue\u003c/li\u003e\n\u003cli\u003e\t\u003ca href=\"https://medlineplus.gov/tasteandsmelldisorders.html?utm_source=mplusconnect\"\u003eTaste\u003c/a\u003e problems\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eThese problems can have many different causes. Treatment depends on the underlying problem.\u003c/p\u003e"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:49:29Z"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/plasmodium%20falciparum",
+ "recordedAt": "2026-12-01T01:50:13.82848Z",
+ "status": 200,
+ "latencyMs": 155,
+ "live": true,
+ "body": {
+  "sci_name_and_ids": [
+   {
+    "sci_name": "Plasmodium falciparum",
+    "tax_id": "5833",
+    "common_name": "malaria parasite P. falciparum",
+    "matched_term": "Plasmodium falciparum",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium falciparum 3D7",
+    "tax_id": "36329",
+    "matched_term": "Plasmodium falciparum 3D7",
+    "rank": "ISOLATE",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium yoelii",
+    "tax_id": "5861",
+    "matched_term": "Plasmodium yoelli",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium vivax",
+    "tax_id": "5855",
+    "common_name": "malaria parasite P. vivax",
+    "matched_term": "Plasmodium vivax",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium coatneyi",
+    "tax_id": "208452",
+    "matched_term": "Plasmodium coatneyi",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium malariae",
+    "tax_id": "5858",
+    "matched_term": "Plasmodium malariae",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium fragile",
+    "tax_id": "5857",
+    "matched_term": "Plasmodium fragile",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium relictum",
+    "tax_id": "85471",
+    "matched_term": "Plasmodium relictum",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium berghei",
+    "tax_id": "5821",
+    "matched_term": "Plasmodium berghei",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium knowlesi",
+    "tax_id": "5850",
+    "matched_term": "Plasmodium knowlesi",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium gallinaceum",
+    "tax_id": "5849",
+    "matched_term": "Plasmodium gallinaceum",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium simium",
+    "tax_id": "5859",
+    "matched_term": "Plasmodium simium",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium brasilianum",
+    "tax_id": "5824",
+    "matched_term": "Plasmodium brasilianum",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium gaboni",
+    "tax_id": "647221",
+    "matched_term": "Plasmodium gaboni",
+    "rank": "SPECIES",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium cynomolgi strain B",
+    "tax_id": "1120755",
+    "matched_term": "Plasmodium cynomolgi B",
+    "rank": "STRAIN",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Plasmodium knowlesi strain H",
+    "tax_id": "5851",
+    "matched_term": "Plasmodium knowlesi H",
+    "rank": "STRAIN",
+    "group_name": "apicomplexans"
+   }
+  ]
+ }
+}

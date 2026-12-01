@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Bacillus_subtilis",
+ "recordedAt": "2026-12-01T01:49:59.540426Z",
+ "status": 200,
+ "latencyMs": 49,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Bacillus subtilis",
+  "displaytitle": "\u003ci\u003eBacillus subtilis\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q131238",
+  "titles": {
+   "canonical": "Bacillus_subtilis",
+   "normalized": "Bacillus subtilis",
+   "display": "\u003ci\u003eBacillus subtilis\u003c/i\u003e"
+  },
+  "pageid": 866377,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bacillus_subtilis.jpg/330px-Bacillus_subtilis.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 248
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bacillus_subtilis.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 1376,
+   "height": 1032
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1380905002",
+  "tid": "eadb6bce-cb1b-11f1-ae55-32c113eb62a7",
+  "timestamp": "2026-10-18T17:46:59Z",
+  "description": "Catalase-positive bacterium",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Bacillus_subtilis",
+    "revisions": "https://en.wikipedia.org/wiki/Bacillus_subtilis?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Bacillus_subtilis?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Bacillus_subtilis"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Bacillus_subtilis",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Bacillus_subtilis",
+    "edit": "https://en.wikipedia.org/wiki/Bacillus_subtilis?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Bacillus_subtilis"
+   }
+  },
+  "extract": "Bacillus subtilis, known also as the hay bacillus or grass bacillus, is a Gram-positive, catalase-positive bacterium, found in soil and the gastrointestinal tract of ruminants, humans, and marine sponges.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eBacillus subtilis\u003c/b\u003e\u003c/i\u003e, known also as the \u003cb\u003ehay bacillus\u003c/b\u003e or \u003cb\u003egrass bacillus\u003c/b\u003e, is a Gram-positive, catalase-positive bacterium, found in soil and the gastrointestinal tract of ruminants, humans, and marine sponges.\u003c/p\u003e"
+ }
+}

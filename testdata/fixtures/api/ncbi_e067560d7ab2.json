@@ -1,0 +1,146 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/746128/dataset_report",
+ "recordedAt": "2026-12-01T01:49:31.728874Z",
+ "status": 200,
+ "latencyMs": 386,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 746128,
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Aspergillus fumigatus",
+      "authority": "Fresen., 1863"
+     },
+     "group_name": "ascomycete fungi",
+     "has_type_material": true,
+     "classification": {
+      "kingdom": {
+       "name": "Fungi",
+       "id": 4751
+      },
+      "phylum": {
+       "name": "Ascomycota",
+       "id": 4890
+      },
+      "class": {
+       "name": "Eurotiomycetes",
+       "id": 147545
+      },
+      "order": {
+       "name": "Eurotiales",
+       "id": 5042
+      },
+      "family": {
+       "name": "Aspergillaceae",
+       "id": 1131492
+      },
+      "genus": {
+       "name": "Aspergillus",
+       "id": 5052
+      },
+      "species": {
+       "name": "Aspergillus fumigatus",
+       "id": 746128
+      },
+      "domain": {
+       "name": "Eukaryota",
+       "id": 2759
+      }
+     },
+     "parents": [
+      1,
+      131567,
+      2759,
+      33154,
+      4751,
+      451864,
+      4890,
+      716545,
+      147538,
+      716546,
+      147545,
+      451871,
+      5042,
+      1131492,
+      5052,
+      2720872
+     ],
+     "children": [
+      1437362,
+      2082105,
+      41122,
+      91481,
+      1127031,
+      1127033,
+      1456795,
+      1456794,
+      1266464,
+      505235,
+      330879,
+      888744,
+      1035095,
+      451804
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 423
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 10138
+      },
+      {
+       "type": "COUNT_TYPE_tRNA",
+       "count": 209
+      },
+      {
+       "type": "COUNT_TYPE_rRNA",
+       "count": 36
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 9842
+      },
+      {
+       "type": "COUNT_TYPE_miscRNA",
+       "count": 1
+      },
+      {
+       "type": "COUNT_TYPE_ncRNA",
+       "count": 50
+      }
+     ],
+     "genomic_moltype": "dsDNA",
+     "current_scientific_name_is_formal": true,
+     "secondary_tax_ids": [
+      1476192,
+      945814,
+      91482,
+      41121,
+      5085
+     ],
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      },
+      "mitochondrial": {
+       "id": 4,
+       "name": "Mold Mitochondrial; Protozoan Mitochondrial; Coelenterate Mitochondrial; Mycoplasma; Spiroplasma"
+      }
+     }
+    },
+    "query": [
+     "746128"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

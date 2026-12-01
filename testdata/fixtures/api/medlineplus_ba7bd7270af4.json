@@ -1,0 +1,102 @@
+{
+ "source": "medlineplus",
+ "method": "GET",
+ "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=K52.9\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
+ "recordedAt": "2026-12-01T01:49:25.491201Z",
+ "status": 200,
+ "latencyMs": 35,
+ "live": true,
+ "body": {
+  "feed": {
+   "base": "https://medlineplus.gov/",
+   "lang": "en",
+   "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+   "title": {
+    "type": "text",
+    "_value": "MedlinePlus Connect"
+   },
+   "updated": {
+    "_value": "2026-12-01T01:49:25Z"
+   },
+   "id": {
+    "_value": ""
+   },
+   "author": {
+    "name": {
+     "_value": "U.S. National Library of Medicine"
+    },
+    "uri": {
+     "_value": "https://www.nlm.nih.gov"
+    }
+   },
+   "subtitle": {
+    "type": "text",
+    "_value": "MedlinePlus Connect results for ICD-10-CM K52.9"
+   },
+   "category": [
+    {
+     "scheme": "mainSearchCriteria.v.c",
+     "term": "K52.9"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.cs",
+     "term": "ICD10CM"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.dn",
+     "term": ""
+    },
+    {
+     "scheme": "informationRecipient",
+     "term": "PAT"
+    }
+   ],
+   "entry": [
+    {
+     "title": {
+      "_value": "Colonic Diseases",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/colonicdiseases.html?utm_source=mplusconnect\u0026utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/colonicdiseases.html?utm_source=mplusconnect\u0026utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "\u003cp\u003eYour colon, also known as the large intestine, is part of your digestive system. It's a long, hollow tube at the end of your digestive tract where your body makes and stores stool. Many disorders affect the colon's ability to work properly. Some of these include:\u003c/p\u003e\u003cul\u003e\n\u003cli\u003e\u003ca href=\"https://medlineplus.gov/colorectalcancer.html?utm_source=mplusconnect\"\u003eColorectal cancer\u003c/a\u003e \u003c/li\u003e\n\u003cli\u003e\t\u003ca href=\"https://medlineplus.gov/colonicpolyps.html?utm_source=mplusconnect\"\u003eColonic polyps\u003c/a\u003e - extra tissue growing in the colon that can become cancerous\u003c/li\u003e\n\u003cli\u003e\t\u003ca href=\"https://medlineplus.gov/ulcerativecolitis.html?utm_source=mplusconnect\"\u003eUlcerative colitis\u003c/a\u003e - ulcers of the colon and rectum\u003c/li\u003e\n\u003cli\u003e\t\u003ca href=\"https://medlineplus.gov/diverticulosisanddiverticulitis.html?utm_source=mplusconnect\"\u003eDiverticulitis\u003c/a\u003e - inflammation or infection of pouches in the colon\u003c/li\u003e\n\u003cli\u003e\t\u003ca href=\"https://medlineplus.gov/irritablebowelsyndrome.html?utm_source=mplusconnect\"\u003eIrritable bowel syndrome\u003c/a\u003e  -  an uncomfortable condition causing abdominal cramping and other symptoms\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eTreatment for colonic diseases varies greatly depending on the disease and its severity. Treatment may involve diet, medicines and in some cases, surgery.\u003c/p\u003e\n\n\u003cp class=\"NLMattribution\"\u003e  NIH: National Institute of Diabetes and Digestive and Kidney Diseases\u003c/p\u003e"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:49:25Z"
+     }
+    },
+    {
+     "title": {
+      "_value": "Digestive Diseases",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/digestivediseases.html?utm_source=mplusconnect\u0026utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/digestivediseases.html?utm_source=mplusconnect\u0026utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "\u003cp\u003eWhen you eat, your body breaks food down to a form it can use to build and nourish cells and provide energy. This process is called digestion. \n\u003c/p\u003e\n\u003cp\u003e\nYour digestive system is a series of hollow organs joined in a long, twisting tube. It runs from your mouth to your anus and includes your esophagus, stomach, and small and large intestines.  Your liver, gallbladder and pancreas are also involved.  They produce juices to help digestion. \n\u003c/p\u003e\n\u003cp\u003e\nThere are many types of digestive disorders. The symptoms vary widely depending on the problem. In general, you should see your doctor if you have:\u003c/p\u003e\u003cul\u003e\n\u003cli\u003eBlood in your stool\u003c/li\u003e\n\u003cli\u003eChanges in bowel habits\u003c/li\u003e\n\u003cli\u003eSevere \u003ca href=\"https://medlineplus.gov/abdominalpain.html?utm_source=mplusconnect\"\u003eabdominal pain\u003c/a\u003e\u003c/li\u003e\n\u003cli\u003eUnintentional weight loss\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://medlineplus.gov/heartburn.html?utm_source=mplusconnect\"\u003eHeartburn\u003c/a\u003e not relieved by antacids\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp class=\"NLMattribution\"\u003e  NIH: National Institute of Diabetes and Digestive and Kidney Diseases\n\u003c/p\u003e"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:49:25Z"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/Escherichia%20coli",
+ "recordedAt": "2026-12-01T01:50:11.25006Z",
+ "status": 200,
+ "latencyMs": 153,
+ "live": true,
+ "body": {
+  "sci_name_and_ids": [
+   {
+    "sci_name": "Escherichia coli str. K-12 substr. MG1655",
+    "tax_id": "511145",
+    "matched_term": "Escherichia coli MG1655",
+    "group_name": "enterobacteria"
+   },
+   {
+    "sci_name": "Escherichia phage V5",
+    "tax_id": "399183",
+    "matched_term": "Escherichia coli bacteriophage rv5",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia coli B7A",
+    "tax_id": "340184",
+    "matched_term": "Escherichia coli strain B7A",
+    "rank": "STRAIN",
+    "group_name": "enterobacteria"
+   },
+   {
+    "sci_name": "Escherichia phage wV7",
+    "tax_id": "1054480",
+    "matched_term": "Escherichia coli bacteriophage wV7",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage phiAPCEc03",
+    "tax_id": "1655307",
+    "matched_term": "Escherichia coli bacteriophage APCEc03",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage vB_EcoS_AHP42",
+    "tax_id": "1416028",
+    "matched_term": "Escherichia coli phage bV_EcoS_AHP42",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage JH2",
+    "tax_id": "1340750",
+    "matched_term": "Escherichia coli phage JH2",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage vB_EcoP_G7C",
+    "tax_id": "1054461",
+    "matched_term": "Escherichia coli bacteriophage vB_EcoP_G7C",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage LL11",
+    "tax_id": "2315628",
+    "matched_term": "Escherichia coli podophage LL11",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage APCEc01",
+    "tax_id": "1655305",
+    "matched_term": "Escherichia coli bacteriophage APCEc01",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage APECc02",
+    "tax_id": "1655314",
+    "matched_term": "Escherichia coli phage APCEc02",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage vB_EcoS_AHS24",
+    "tax_id": "1416030",
+    "matched_term": "Escherichia coli phage bV_EcoS_AHS24",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage vB_EcoS_AKS96",
+    "tax_id": "1416031",
+    "matched_term": "Escherichia coli phage bV_EcoS_AKS96",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage 121Q",
+    "tax_id": "1555202",
+    "matched_term": "Escherichia coli phage 121Q",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage EcS1",
+    "tax_id": "2083276",
+    "matched_term": "Escherichia coli phage EcS1",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Escherichia phage K30",
+    "tax_id": "1041524",
+    "matched_term": "Escherichia coli bacteriophage K30",
+    "group_name": "viruses"
+   }
+  ]
+ }
+}

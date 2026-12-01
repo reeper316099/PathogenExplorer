@@ -19,6 +19,7 @@ var AllowedHosts = map[string]bool{
 	"en.wikipedia.org":        true,
 	"medlineplus.gov":         true,
 	"www.cdc.gov":             true,
+	"search.cdc.gov":          true,
 	"www.who.int":             true,
 	"bacdive.dsmz.de":         true,
 	"viralzone.expasy.org":    true,

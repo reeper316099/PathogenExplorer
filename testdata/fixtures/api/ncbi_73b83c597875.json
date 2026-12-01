@@ -1,0 +1,153 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/Candida%20auris",
+ "recordedAt": "2026-12-01T01:50:08.150269Z",
+ "status": 200,
+ "latencyMs": 285,
+ "live": true,
+ "body": {
+  "sci_name_and_ids": [
+   {
+    "sci_name": "Candidozyma auris",
+    "tax_id": "498019",
+    "matched_term": "Candida auris",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Folsomia candida",
+    "tax_id": "158441",
+    "matched_term": "Folsomia candida",
+    "rank": "SPECIES",
+    "group_name": "springtails"
+   },
+   {
+    "sci_name": "Candidozyma haemuli",
+    "tax_id": "45357",
+    "matched_term": "Candida haemulonii",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Williopsis jadinii",
+    "tax_id": "4903",
+    "matched_term": "Candida utilis",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Nakaseomyces glabratus",
+    "tax_id": "5478",
+    "matched_term": "Candida glabrata",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Pichia kudriavzevii",
+    "tax_id": "4909",
+    "matched_term": "Candida krusei",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Lodderomyces parapsilosis",
+    "tax_id": "5480",
+    "matched_term": "Candida parapsilosis",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Debaryomyces hansenii",
+    "tax_id": "4959",
+    "matched_term": "Candida famata",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Lodderomyces orthopsilosis",
+    "tax_id": "273371",
+    "matched_term": "Candida orthopsilosis",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Candidozyma duobushaemuli",
+    "tax_id": "1231522",
+    "matched_term": "Candida duobushaemulonii",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Lodderomyces metapsilosis",
+    "tax_id": "273372",
+    "matched_term": "Candida metapsilosis",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Yarrowia lipolytica",
+    "tax_id": "4952",
+    "matched_term": "Candida lipolytica",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Sungouiella intermedia",
+    "tax_id": "45354",
+    "matched_term": "Candida intermedia",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Meyerozyma guilliermondii",
+    "tax_id": "4929",
+    "matched_term": "Candida guilliermondii",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Clavispora lusitaniae",
+    "tax_id": "36911",
+    "matched_term": "Candida lusitaniae",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Kluyveromyces marxianus",
+    "tax_id": "4911",
+    "matched_term": "Candida kefyr",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Lysimachia candida",
+    "tax_id": "213406",
+    "matched_term": "Lysimachia candida",
+    "rank": "SPECIES",
+    "group_name": "eudicots"
+   },
+   {
+    "sci_name": "Fermentozyma sake",
+    "tax_id": "39397",
+    "matched_term": "Candida sake",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Hansenula anomala",
+    "tax_id": "4927",
+    "matched_term": "Candida pelliculosa",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   },
+   {
+    "sci_name": "Diutina rugosa",
+    "tax_id": "5481",
+    "matched_term": "Candida rugosa",
+    "rank": "SPECIES",
+    "group_name": "budding yeasts \u0026 allies"
+   }
+  ]
+ }
+}

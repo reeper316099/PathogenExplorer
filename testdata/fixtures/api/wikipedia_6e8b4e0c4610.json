@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/SARS-CoV-2",
+ "recordedAt": "2026-12-01T01:49:11.562503Z",
+ "status": 200,
+ "latencyMs": 50,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "SARS-CoV-2",
+  "displaytitle": "\u003cspan lang=\"en\" dir=\"ltr\"\u003e\u003cspan class=\"mw-page-title-main\"\u003eSARS-CoV-2\u003c/span\u003e\u003c/span\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q82069695",
+  "titles": {
+   "canonical": "SARS-CoV-2",
+   "normalized": "SARS-CoV-2",
+   "display": "\u003cspan lang=\"en\" dir=\"ltr\"\u003e\u003cspan class=\"mw-page-title-main\"\u003eSARS-CoV-2\u003c/span\u003e\u003c/span\u003e"
+  },
+  "pageid": 62786585,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Novel_Coronavirus_SARS-CoV-2.jpg/330px-Novel_Coronavirus_SARS-CoV-2.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 258
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/7/76/Novel_Coronavirus_SARS-CoV-2.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 3060,
+   "height": 2390
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1388063752",
+  "tid": "9210b5e5-e99a-11f1-a26b-f8f66a1d00e2",
+  "timestamp": "2026-11-26T13:09:11Z",
+  "description": "Virus that causes COVID-19",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/SARS-CoV-2",
+    "revisions": "https://en.wikipedia.org/wiki/SARS-CoV-2?action=history",
+    "edit": "https://en.wikipedia.org/wiki/SARS-CoV-2?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:SARS-CoV-2"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/SARS-CoV-2",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/SARS-CoV-2",
+    "edit": "https://en.wikipedia.org/wiki/SARS-CoV-2?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:SARS-CoV-2"
+   }
+  },
+  "extract": "Severe acute respiratory syndrome coronavirus 2 (SARS‑CoV‑2) is a coronavirus that causes COVID-19, the respiratory illness responsible for the COVID-19 pandemic that began in late 2019. SARS‑CoV‑2 is a positive-sense single-stranded RNA virus that is contagious in humans. First identified in the city of Wuhan, Hubei, China, the World Health Organization designated the outbreak a public health emergency of international concern from January 30, 2020, to May 5, 2023.",
+  "extract_html": "\u003cp\u003e\u003cb\u003eSevere acute respiratory syndrome coronavirus 2\u003c/b\u003e (\u003cb\u003eSARS‑CoV‑2\u003c/b\u003e) is a coronavirus that causes COVID-19, the respiratory illness responsible for the COVID-19 pandemic that began in late 2019. SARS‑CoV‑2 is a positive-sense single-stranded RNA virus that is contagious in humans. First identified in the city of Wuhan, Hubei, China, the World Health Organization designated the outbreak a public health emergency of international concern from January 30, 2020, to May 5, 2023.\u003c/p\u003e"
+ }
+}

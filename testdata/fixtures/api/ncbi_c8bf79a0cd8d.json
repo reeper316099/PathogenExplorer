@@ -1,0 +1,27 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/toxoplasma",
+ "recordedAt": "2026-12-01T01:50:12.194081Z",
+ "status": 200,
+ "latencyMs": 179,
+ "live": true,
+ "body": {
+  "sci_name_and_ids": [
+   {
+    "sci_name": "Toxoplasma gondii ME49",
+    "tax_id": "508771",
+    "matched_term": "Toxoplasma gondii ME49",
+    "rank": "STRAIN",
+    "group_name": "apicomplexans"
+   },
+   {
+    "sci_name": "Toxoplasma gondii RH",
+    "tax_id": "383379",
+    "matched_term": "Toxoplasma gondii RH",
+    "rank": "STRAIN",
+    "group_name": "apicomplexans"
+   }
+  ]
+ }
+}

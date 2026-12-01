@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Influenza_A_virus",
+ "recordedAt": "2026-12-01T01:49:15.952811Z",
+ "status": 200,
+ "latencyMs": 109,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Influenza A virus",
+  "displaytitle": "\u003cspan lang=\"en\" dir=\"ltr\"\u003e\u003cspan class=\"mw-page-title-main\"\u003eInfluenza A virus\u003c/span\u003e\u003c/span\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q834390",
+  "titles": {
+   "canonical": "Influenza_A_virus",
+   "normalized": "Influenza A virus",
+   "display": "\u003cspan lang=\"en\" dir=\"ltr\"\u003e\u003cspan class=\"mw-page-title-main\"\u003eInfluenza A virus\u003c/span\u003e\u003c/span\u003e"
+  },
+  "pageid": 440479,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Viruses-12-00504-g001.webp/330px-Viruses-12-00504-g001.webp?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 221
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/Viruses-12-00504-g001.webp?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 2550,
+   "height": 1705
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1388340778",
+  "tid": "548f5461-ea92-11f1-bff0-aa313bfec1e6",
+  "timestamp": "2026-11-27T18:42:43Z",
+  "description": "Species of virus",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Influenza_A_virus",
+    "revisions": "https://en.wikipedia.org/wiki/Influenza_A_virus?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Influenza_A_virus?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Influenza_A_virus"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Influenza_A_virus",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Influenza_A_virus",
+    "edit": "https://en.wikipedia.org/wiki/Influenza_A_virus?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Influenza_A_virus"
+   }
+  },
+  "extract": "Influenza A virus, or IAV, is a pathogen with strains that cause seasonal flu in humans; it can also infect birds and some mammals. Strains of IAV circulate constantly in bats, pigs, horses, and dogs, while other mammals may be infected occasionally. It has also been the cause of a number of pandemics, most notably the Spanish Flu pandemic from 1918–1920.",
+  "extract_html": "\u003cp\u003e\u003cb\u003eInfluenza A virus\u003c/b\u003e, or \u003cb\u003eIAV\u003c/b\u003e, is a pathogen with strains that cause seasonal flu in humans; it can also infect birds and some mammals. Strains of IAV circulate constantly in bats, pigs, horses, and dogs, while other mammals may be infected occasionally. It has also been the cause of a number of pandemics, most notably the Spanish Flu pandemic from 1918–1920.\u003c/p\u003e"
+ }
+}

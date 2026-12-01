@@ -1,0 +1,176 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/5476/dataset_report?filters.reference_only=true\u0026page_size=10",
+ "recordedAt": "2026-12-01T01:49:28.019298Z",
+ "status": 200,
+ "latencyMs": 185,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000182965.3",
+    "current_accession": "GCF_000182965.3",
+    "paired_accession": "GCA_000182965.3",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 237561,
+     "organism_name": "Candida albicans SC5314",
+     "infraspecific_names": {
+      "strain": "SC5314"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Chromosome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000182965.3",
+      "status": "current",
+      "annotation_name": "CGD A22-s07-m01-r01"
+     },
+     "assembly_name": "ASM18296v3",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA10701",
+         "title": "WGS sequencing, assembly and annotation"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA10701",
+     "release_date": "2016-10-12",
+     "submitter": "Stanford University",
+     "refseq_category": "reference genome",
+     "sequencing_tech": "Illumina GAIIx",
+     "assembly_method": "Bowtie v. 1.0",
+     "biosample": {
+      "accession": "SAMN02953594",
+      "last_updated": "2017-02-13T11:36:00.513",
+      "publication_date": "2014-08-06T15:31:22.213",
+      "submission_date": "2014-08-06T15:31:22.213",
+      "sample_ids": [
+       {
+        "db": "GenBank",
+        "value": "gb|AACQ00000000.1"
+       }
+      ],
+      "description": {
+       "title": "Sample from Candida albicans SC5314",
+       "organism": {
+        "tax_id": 237561,
+        "organism_name": "Candida albicans SC5314"
+       }
+      },
+      "owner": {
+       "name": "Stanford University"
+      },
+      "models": [
+       "Generic"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA10701"
+       }
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "SC5314"
+       },
+       {
+        "name": "culture_collection",
+        "value": "ATCC:MYA-2876"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "USA: New York"
+       },
+       {
+        "name": "collected_by",
+        "value": "Margarita Silva-Hutner"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-08-06T15:31:22.213"
+      },
+      "collected_by": "Margarita Silva-Hutner",
+      "geo_loc_name": "USA: New York",
+      "strain": "SC5314"
+     },
+     "blast_url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch\u0026PROG_DEF=blastn\u0026BLAST_SPEC=GDH_GCF_000182965.3",
+     "comments": "Structural annotation is propagated from INSDC submissions or other annotation providers and processed to follow RefSeq standards. Functional annotation is provided by RefSeq, and is derived from model organism databases, orthologous species, curation, domain architecture analysis, and submitted information."
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 8,
+     "total_sequence_length": "14282666",
+     "total_ungapped_length": "14276407",
+     "number_of_contigs": 88,
+     "contig_n50": 334280,
+     "contig_l50": 12,
+     "number_of_scaffolds": 8,
+     "scaffold_n50": 2231883,
+     "scaffold_l50": 3,
+     "number_of_component_sequences": 8,
+     "atgc_count": "14274480",
+     "gc_count": "4775607",
+     "gc_percent": 33.5,
+     "genome_coverage": "700"
+    },
+    "annotation_info": {
+     "name": "CGD A22-s07-m01-r01",
+     "provider": "CGD",
+     "release_date": "2025-12-05",
+     "stats": {
+      "gene_counts": {
+       "total": 6263,
+       "protein_coding": 6030,
+       "non_coding": 215,
+       "pseudogene": 18
+      }
+     },
+     "busco": {
+      "busco_lineage": "ascomycota_odb10",
+      "busco_ver": "5.7.1",
+      "complete": 0.9566237,
+      "single_copy": 0.9460727,
+      "duplicated": 0.010550996,
+      "fragmented": 0.014654161,
+      "missing": 0.028722158,
+      "total_count": "1706"
+     },
+     "status": "Full annotation"
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Candida albicans SC5314",
+     "submitted_species": "Candida albicans",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_030582515.1",
+      "organism_name": "Candida albicans",
+      "category": "neotype",
+      "ani": 98.79,
+      "assembly_coverage": 98.14,
+      "type_assembly_coverage": 94.34
+     },
+     "best_ani_match": {
+      "assembly": "GCA_030582515.1",
+      "organism_name": "Candida albicans",
+      "category": "neotype",
+      "ani": 98.79,
+      "assembly_coverage": 98.14,
+      "type_assembly_coverage": 94.34
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

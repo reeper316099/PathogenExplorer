@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Staphylococcus_aureus",
+ "recordedAt": "2026-12-01T01:48:58.652472Z",
+ "status": 200,
+ "latencyMs": 49,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Staphylococcus aureus",
+  "displaytitle": "\u003ci\u003eStaphylococcus aureus\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q188121",
+  "titles": {
+   "canonical": "Staphylococcus_aureus",
+   "normalized": "Staphylococcus aureus",
+   "display": "\u003ci\u003eStaphylococcus aureus\u003c/i\u003e"
+  },
+  "pageid": 118212,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Staphylococcus_aureus_VISA_2.jpg/330px-Staphylococcus_aureus_VISA_2.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 254
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Staphylococcus_aureus_VISA_2.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 1420,
+   "height": 1091
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1387713274",
+  "tid": "23930291-e88f-11f1-bb6a-3682d6f9cec0",
+  "timestamp": "2026-11-25T05:14:50Z",
+  "description": "Species of Gram-positive bacterium",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Staphylococcus_aureus",
+    "revisions": "https://en.wikipedia.org/wiki/Staphylococcus_aureus?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Staphylococcus_aureus?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Staphylococcus_aureus"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Staphylococcus_aureus",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Staphylococcus_aureus",
+    "edit": "https://en.wikipedia.org/wiki/Staphylococcus_aureus?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Staphylococcus_aureus"
+   }
+  },
+  "extract": "Staphylococcus aureus is a gram-positive spherically shaped bacterium, a member of the Bacillota, and is a usual member of the microbiota of the body, frequently found in the upper respiratory tract and on the skin. It is often positive for catalase and nitrate reduction and is a facultative anaerobe, meaning that it can grow without oxygen. Although S. aureus usually acts as a commensal of the human microbiota, it can also become an opportunistic pathogen, being a common cause of skin infections including abscesses, respiratory infections such as sinusitis, and food poisoning. Pathogenic strains often promote infections by producing virulence factors such as potent protein toxins, and the expression of a cell-surface protein that binds and inactivates antibodies. S. aureus is one of the leading pathogens for deaths associated with antimicrobial resistance and the emergence of antibiotic-resistant strains, such as methicillin-resistant S. aureus (MRSA). The bacterium is a worldwide problem in clinical medicine. Despite much research and development, no vaccine for S. aureus has been approved.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eStaphylococcus aureus\u003c/b\u003e\u003c/i\u003e is a gram-positive spherically shaped bacterium, a member of the Bacillota, and is a usual member of the microbiota of the body, frequently found in the upper respiratory tract and on the skin. It is often positive for catalase and nitrate reduction and is a facultative anaerobe, meaning that it can grow without oxygen. Although \u003ci\u003eS. aureus\u003c/i\u003e usually acts as a commensal of the human microbiota, it can also become an opportunistic pathogen, being a common cause of skin infections including abscesses, respiratory infections such as sinusitis, and food poisoning. Pathogenic strains often promote infections by producing virulence factors such as potent protein toxins, and the expression of a cell-surface protein that binds and inactivates antibodies. \u003ci\u003eS. aureus\u003c/i\u003e is one of the leading pathogens for deaths associated with antimicrobial resistance and the emergence of antibiotic-resistant strains, such as \u003cspan\u003emethicillin-resistant \u003ci\u003eS. aureus\u003c/i\u003e\u003c/span\u003e (MRSA). The bacterium is a worldwide problem in clinical medicine. Despite much research and development, no vaccine for \u003ci\u003eS. aureus\u003c/i\u003e has been approved.\u003c/p\u003e"
+ }
+}

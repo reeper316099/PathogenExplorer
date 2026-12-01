@@ -1,0 +1,240 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/746128/name_report",
+ "recordedAt": "2026-12-01T01:49:32.116059Z",
+ "status": 200,
+ "latencyMs": 206,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "746128",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Aspergillus fumigatus",
+      "authority": "Fresen., 1863",
+      "type_strains": [
+       {
+        "type_strain_name": "ATCC:1022",
+        "type_strain_id": "ATCC",
+        "bio_collection_id": "4278",
+        "bio_collection_name": "ATCC",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "CBS:133.61",
+        "type_strain_id": "CBS",
+        "bio_collection_id": "4361",
+        "bio_collection_name": "CBS",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "IMI:016152",
+        "type_strain_id": "IMI",
+        "bio_collection_id": "4392",
+        "bio_collection_name": "IMI",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "personal:Thom:118",
+        "type_strain_id": "personal",
+        "bio_collection_id": "unresolved",
+        "bio_collection_name": "personal",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "QM:1981",
+        "type_strain_id": "QM",
+        "bio_collection_id": "1757",
+        "bio_collection_name": "QM",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "WB:163",
+        "type_strain_id": "WB",
+        "bio_collection_id": "unresolved",
+        "bio_collection_name": "WB",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "NRRL:163",
+        "type_strain_id": "NRRL",
+        "bio_collection_id": "4332",
+        "bio_collection_name": "NRRL",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "LSHB Ac71",
+        "type_strain_id": "LSHB",
+        "bio_collection_id": "unresolved",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "NCTC:982",
+        "type_strain_id": "NCTC",
+        "bio_collection_id": "4372",
+        "bio_collection_name": "NCTC",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       },
+       {
+        "type_strain_name": "KACC:41143",
+        "type_strain_id": "KACC",
+        "bio_collection_id": "4691",
+        "bio_collection_name": "KACC",
+        "collection_type": [
+         "specimen_voucher"
+        ],
+        "type_class": "culture from type material"
+       }
+      ],
+      "homotypic_synonyms": [
+       {
+        "name": "Sartorya fumigata",
+        "authority": "(Fresen.) Vuill., 1927"
+       }
+      ],
+      "heterotypic_synonyms": [
+       {
+        "name": "Aspergillus neoellipticus",
+        "authority": "Kozak., 1989",
+        "basionym": {
+         "name": "Aspergillus fumigatus var. ellipticus",
+         "authority": "Raper \u0026 Fennell, 1965",
+         "type_strains": [
+          {
+           "type_strain_name": "ATCC:16903",
+           "type_strain_id": "ATCC",
+           "bio_collection_id": "4278",
+           "bio_collection_name": "ATCC",
+           "collection_type": [
+            "specimen_voucher"
+           ],
+           "type_class": "type material"
+          },
+          {
+           "type_strain_name": "CBS:487.65",
+           "type_strain_id": "CBS",
+           "bio_collection_id": "4361",
+           "bio_collection_name": "CBS",
+           "collection_type": [
+            "specimen_voucher"
+           ],
+           "type_class": "type material"
+          },
+          {
+           "type_strain_name": "IMI:172286",
+           "type_strain_id": "IMI",
+           "bio_collection_id": "4392",
+           "bio_collection_name": "IMI",
+           "collection_type": [
+            "specimen_voucher"
+           ],
+           "type_class": "type material"
+          },
+          {
+           "type_strain_name": "NRRL:MOLD:A-12321",
+           "type_strain_id": "NRRL",
+           "bio_collection_id": "4334",
+           "bio_collection_name": "NRRL:MOLD",
+           "collection_type": [
+            "specimen_voucher"
+           ],
+           "type_class": "type material"
+          },
+          {
+           "type_strain_name": "WB:5109",
+           "type_strain_id": "WB",
+           "bio_collection_id": "unresolved",
+           "bio_collection_name": "WB",
+           "collection_type": [
+            "specimen_voucher"
+           ],
+           "type_class": "type material"
+          },
+          {
+           "type_strain_name": "NRRL:5109",
+           "type_strain_id": "NRRL",
+           "bio_collection_id": "4332",
+           "bio_collection_name": "NRRL",
+           "collection_type": [
+            "collection_culture_collection"
+           ],
+           "type_class": "lectotype"
+          },
+          {
+           "type_strain_name": "QM:8893",
+           "type_strain_id": "QM",
+           "bio_collection_id": "1757",
+           "bio_collection_name": "QM",
+           "collection_type": [
+            "specimen_voucher"
+           ],
+           "type_class": "lectotype"
+          }
+         ]
+        },
+        "notes": [
+         {
+          "name": "nom. nov.",
+          "note": "'Nom. nov.' (= nomen novum, = replacement name, = avowed substitute) refers to a new name based on a legitimate or illegitimate, previously published name, which is its replaced synonym and which, when legitimate, does not provide the final species epithet, name, or stem of the replacement name."
+         }
+        ]
+       },
+       {
+        "name": "Neosartorya fumigata",
+        "authority": "O'Gorman, Fuller \u0026 Dyer, 2008"
+       }
+      ]
+     },
+     "group_name": "ascomycete fungi",
+     "citations": [
+      {
+       "full_citation": "Houbraken J, Visagie CM, Frisvad JC. 2021. Recommendations To Prevent Taxonomic Misidentification of Genome-Sequenced Fungal Strains. Microbiol Resour Announc 10(48):e0107420.",
+       "short_citation": "Houbraken J et al. (2021)",
+       "pmid": "34854710"
+      },
+      {
+       "full_citation": "Li L, Yu Z. 2021. Changing the Taxonomic Classification of Strain NRRL5109 to Aspergillus fumigatus. Microbiol Resour Announc 10(48):e0047521.",
+       "short_citation": "Li L \u0026 Yu Z (2021)",
+       "pmid": "34854717"
+      }
+     ],
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "746128"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

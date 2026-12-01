@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Ascaris_lumbricoides",
+ "recordedAt": "2026-12-01T01:49:51.496699Z",
+ "status": 200,
+ "latencyMs": 121,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Ascaris lumbricoides",
+  "displaytitle": "\u003ci\u003eAscaris lumbricoides\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q468771",
+  "titles": {
+   "canonical": "Ascaris_lumbricoides",
+   "normalized": "Ascaris lumbricoides",
+   "display": "\u003ci\u003eAscaris lumbricoides\u003c/i\u003e"
+  },
+  "pageid": 60209,
+  "thumbnail": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ascaris_lumbricoides.jpeg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 300,
+   "height": 300
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ascaris_lumbricoides.jpeg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 300,
+   "height": 300
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1379091601",
+  "tid": "ddf989c2-c29c-11f1-b621-92e95ed256b4",
+  "timestamp": "2026-10-07T22:17:22Z",
+  "description": "One of several species of Ascaris",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Ascaris_lumbricoides",
+    "revisions": "https://en.wikipedia.org/wiki/Ascaris_lumbricoides?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Ascaris_lumbricoides?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Ascaris_lumbricoides"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Ascaris_lumbricoides",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Ascaris_lumbricoides",
+    "edit": "https://en.wikipedia.org/wiki/Ascaris_lumbricoides?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Ascaris_lumbricoides"
+   }
+  },
+  "extract": "Ascaris lumbricoides is a large parasitic roundworm of the genus Ascaris. It is the most common parasitic worm in humans. An estimated 807 million–1.2 billion people are infected with Ascaris lumbricoides worldwide. People living in tropical and subtropical countries are at greater risk of infection. Infection by Ascaris lumbricoides is known as ascariasis.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eAscaris lumbricoides\u003c/b\u003e\u003c/i\u003e is a large parasitic roundworm of the genus \u003ci\u003eAscaris.\u003c/i\u003e It is the most common parasitic worm in humans. An estimated 807 million–1.2 billion people are infected with \u003ci\u003eAscaris lumbricoides\u003c/i\u003e worldwide. People living in tropical and subtropical countries are at greater risk of infection. Infection by \u003ci\u003eAscaris lumbricoides\u003c/i\u003e is known as ascariasis.\u003c/p\u003e"
+ }
+}

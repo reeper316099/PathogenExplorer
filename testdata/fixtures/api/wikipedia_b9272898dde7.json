@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Aspergillus_fumigatus",
+ "recordedAt": "2026-12-01T01:49:35.618445Z",
+ "status": 200,
+ "latencyMs": 50,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Aspergillus fumigatus",
+  "displaytitle": "\u003ci\u003eAspergillus fumigatus\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q134359",
+  "titles": {
+   "canonical": "Aspergillus_fumigatus",
+   "normalized": "Aspergillus fumigatus",
+   "display": "\u003ci\u003eAspergillus fumigatus\u003c/i\u003e"
+  },
+  "pageid": 1391326,
+  "thumbnail": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Aspergillus.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 250,
+   "height": 167
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Aspergillus.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 250,
+   "height": 167
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1376707081",
+  "tid": "e952c86b-b91a-11f1-852f-bec24539f5a5",
+  "timestamp": "2026-09-25T19:54:26Z",
+  "description": "Species of fungus",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Aspergillus_fumigatus",
+    "revisions": "https://en.wikipedia.org/wiki/Aspergillus_fumigatus?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Aspergillus_fumigatus?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Aspergillus_fumigatus"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Aspergillus_fumigatus",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Aspergillus_fumigatus",
+    "edit": "https://en.wikipedia.org/wiki/Aspergillus_fumigatus?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Aspergillus_fumigatus"
+   }
+  },
+  "extract": "Aspergillus fumigatus is a species of fungus in the genus Aspergillus, and is one of the most common Aspergillus species to cause disease in individuals with an immunodeficiency.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eAspergillus fumigatus\u003c/b\u003e\u003c/i\u003e is a species of fungus in the genus \u003ci\u003eAspergillus\u003c/i\u003e, and is one of the most common \u003ci\u003eAspergillus\u003c/i\u003e species to cause disease in individuals with an immunodeficiency.\u003c/p\u003e"
+ }
+}

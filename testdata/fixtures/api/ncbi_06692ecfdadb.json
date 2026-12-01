@@ -1,0 +1,342 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/1280/name_report",
+ "recordedAt": "2026-12-01T01:48:55.158577Z",
+ "status": 200,
+ "latencyMs": 130,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "1280",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Staphylococcus aureus",
+      "authority": "Rosenbach 1884 (Approved Lists 1980)",
+      "type_strains": [
+       {
+        "type_strain_name": "ATCC:12600",
+        "type_strain_id": "ATCC",
+        "bio_collection_id": "4278",
+        "bio_collection_name": "ATCC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "ATCC:12600-U",
+        "type_strain_id": "ATCC",
+        "bio_collection_id": "4278",
+        "bio_collection_name": "ATCC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "CCM:885",
+        "type_strain_id": "CCM",
+        "bio_collection_id": "4318",
+        "bio_collection_name": "CCM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "CCUG:1800",
+        "type_strain_id": "CCUG",
+        "bio_collection_id": "4296",
+        "bio_collection_name": "CCUG",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "CIP:65.8",
+        "type_strain_id": "CIP",
+        "bio_collection_id": "1982",
+        "bio_collection_name": "CIP",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "DSM:20231",
+        "type_strain_id": "DSM",
+        "bio_collection_id": "1989",
+        "bio_collection_name": "DSM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "HAMBI:66",
+        "type_strain_id": "HAMBI",
+        "bio_collection_id": "4666",
+        "bio_collection_name": "HAMBI",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "JCM:20624",
+        "type_strain_id": "JCM",
+        "bio_collection_id": "4496",
+        "bio_collection_name": "JCM",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NBRC:100910",
+        "type_strain_id": "NBRC",
+        "bio_collection_id": "4707",
+        "bio_collection_name": "NBRC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCAIM B.01065",
+        "type_strain_id": "NCAIM",
+        "bio_collection_id": "unresolved",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCCB:72047",
+        "type_strain_id": "NCCB",
+        "bio_collection_id": "4683",
+        "bio_collection_name": "NCCB",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCTC:8532",
+        "type_strain_id": "NCTC",
+        "bio_collection_id": "4372",
+        "bio_collection_name": "NCTC",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       },
+       {
+        "type_strain_name": "NCDO:949",
+        "type_strain_id": "NCDO",
+        "bio_collection_name": "NCDO",
+        "collection_type": [
+         "collection_culture_collection"
+        ],
+        "type_class": "type strain"
+       }
+      ],
+      "homotypic_synonyms": [
+       {
+        "name": "\"Micrococcus aureus\"",
+        "authority": "(Rosenbach 1884) Zopf 1885",
+        "notes": [
+         {
+          "name": "Effective Name",
+          "note": "This is an effectively published name.",
+          "note_classifier": "effective_name"
+         }
+        ]
+       },
+       {
+        "name": "\"Staphylococcus pyogenes aureus\"",
+        "authority": "Rosenbach 1884",
+        "notes": [
+         {
+          "name": "Effective Name",
+          "note": "This is an effectively published name.",
+          "note_classifier": "effective_name"
+         }
+        ]
+       },
+       {
+        "name": "Staphylococcus aureus",
+        "authority": "Rosenbach 1884 (Approved Lists 1980) emend. Madhaiyan et al. 2020",
+        "publications": [
+         {
+          "name": "Madhaiyan M et al. (2020b)",
+          "citation": "Madhaiyan, M., Wirth, J.S., and Saravanan, V.S. \"Phylogenomic analyses of the Staphylococcaceae family suggest the reclassification of five species within the genus Staphylococcus as heterotypic synonyms, the promotion of five subspecies to novel species, the taxonomic reassignment of five Staphylococcus species to Mammaliicoccus gen. nov., and the formal assignment of Nosocomiicoccus to the family Staphylococcaceae.\" Int. J. Syst. Evol. Microbiol. (2020) 70(11):5926-5936.",
+          "pmid": "33052802"
+         }
+        ],
+        "notes": [
+         {
+          "name": "emended name",
+          "note": "emend. (emendavit): Used when the alteration of the diagnostic characters or of the circumscription of a taxon modifies the nature of the taxon."
+         }
+        ]
+       }
+      ],
+      "heterotypic_synonyms": [
+       {
+        "name": "Staphylococcus pyogenes citreus",
+        "authority": "Passet 1985",
+        "homotypic_synonyms": [
+         {
+          "name": "\"Staphlococcus (sic) pyogenes citreus\"",
+          "authority": "Passet 1885",
+          "notes": [
+           {
+            "name": "orth. var.",
+            "note": "'Orth. var.' (= orthographic variant) refers to a name not following standard rules of orthography, such as gender disagreement between genus and species, either when originally published or mistakenly corrected in later publications; includes names which are \"incorrect original spellings\" and \"incorrect subsequent spellings\" in zoological parlance."
+           },
+           {
+            "name": "Effective Name",
+            "note": "This is an effectively published name.",
+            "note_classifier": "effective_name"
+           }
+          ]
+         }
+        ],
+        "publications": [
+         {
+          "name": "Passet J (1885)",
+          "citation": "Passet, J. \"Ueber Mikroorganismen der eiterigen Zellgewebsentzündung des Menschen.\" Fortschritte der Medizin [Fortschr. Med.] (1885) 3:33-43"
+         }
+        ],
+        "notes": [
+         {
+          "name": "Effective Name",
+          "note": "This is an effectively published name.",
+          "note_classifier": "effective_name"
+         }
+        ]
+       },
+       {
+        "name": "Micrococcus pyogenes",
+        "authority": "Lehmann and Neumann 1896",
+        "notes": [
+         {
+          "name": "Effective Name",
+          "note": "This is an effectively published name.",
+          "note_classifier": "effective_name"
+         }
+        ]
+       },
+       {
+        "name": "Staphylococcus aureus subsp. anaerobius",
+        "authority": "De La Fuente et al. 1985",
+        "type_strains": [
+         {
+          "type_strain_name": "ATCC:35844",
+          "type_strain_id": "ATCC",
+          "bio_collection_id": "4278",
+          "bio_collection_name": "ATCC",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "CCUG:37246",
+          "type_strain_id": "CCUG",
+          "bio_collection_id": "4296",
+          "bio_collection_name": "CCUG",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "CIP:103780",
+          "type_strain_id": "CIP",
+          "bio_collection_id": "1982",
+          "bio_collection_name": "CIP",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "DSM:20714",
+          "type_strain_id": "DSM",
+          "bio_collection_id": "1989",
+          "bio_collection_name": "DSM",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         },
+         {
+          "type_strain_name": "personal::MVF-7",
+          "type_strain_id": "personal",
+          "bio_collection_id": "unresolved",
+          "bio_collection_name": "personal",
+          "collection_type": [
+           "collection_culture_collection"
+          ],
+          "type_class": "type strain"
+         }
+        ],
+        "informal_names": [
+         "Staphylococcus sp. Fddn_Aq4"
+        ]
+       }
+      ],
+      "informal_names": [
+       "Staphylococcus aureus subsp. aureus (Rosenbach 1884) De La Fuente et al. 1985",
+       "Staphylococcus sp. CCUG 17621"
+      ]
+     },
+     "group_name": "firmicutes",
+     "citations": [
+      {
+       "full_citation": "Lapage, S.P., Sneath, P.H.A., Lessel, E.F., Skerman, V.B.D., Seeliger, H.P.R., and Clark, W.A. \"International Code of Nomenclature of Bacteria (1990 revision).\" American Society for Microbiology, Washington, D.C. (1992). [No PubMed record available.]",
+       "short_citation": "Lapage SP et al. (1992) (reference with type strain information)"
+      },
+      {
+       "full_citation": "Rosenbach, F.J. \"Microorganismen bei den Wund-Infections-Krankheiten des Menschen.\" J.F. Bergmann, Wiesbaden (1884) pp. 1-122. [No PubMed record available.]",
+       "short_citation": "Rosenbach FJ (1884)"
+      },
+      {
+       "full_citation": "Pantucek, R., Gotz, F., Doskar, J., and Rosypal, S. \"Genomic variability of Staphylococcus aureus and the other coagulase-positive Staphylococcus species estimated by macrorestriction analysis using pulsed-field gel electrophoresis.\" Int. J. Syst. Bacteriol. (1996) 46:216-222.",
+       "short_citation": "Pantucek R et al. (1996)",
+       "pmid": "8573498"
+      },
+      {
+       "full_citation": "Skerman, V.B.D., McGowan, V., and Sneath, P.H.A. (editors). \"Approved lists of bacterial names.\" Int. J. Syst. Bacteriol. (1980) 30(1):225-420. [No PubMed record available.]",
+       "short_citation": "Skerman VBD et al. (1980)"
+      },
+      {
+       "full_citation": "Cole, K., Foster, D., Russell, J.E., Golubchik, T., Llewelyn, M., Wilson, D.J., Crook, D., and Paul, J., Modernising Medical Microbiology Consortium. \"Draft genome sequences of 64 type strains of 50 species and 25 subspecies of the genus Staphylococcus Rosenbach 1884.\" Microbiol. Resour. Announc. (2019) 8:e00062-19.",
+       "short_citation": "Cole K et al. (2019)",
+       "pmid": "31023808"
+      },
+      {
+       "full_citation": "De La Fuente, R., Suarez, G., and Schleifer, K.H. \"Staphylococcus aureus subsp. anaerobius subsp. nov., the causal agent of abscess disease of sheep.\" Int. J. Syst. Bacteriol. (1985) 35:99-102. [No PubMed record available.]",
+       "short_citation": "De La Fuente R et al. (1985)"
+      },
+      {
+       "full_citation": "Howey, R.T., Lock, C.M., and Moore, L.V.H. \"Subspecies names automatically created by Rule 46.\" Int. J. Syst. Bacteriol. (1990) 40:317-319. [No PubMed record available.]",
+       "short_citation": "Howey RT et al. (1990)"
+      }
+     ],
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "1280"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

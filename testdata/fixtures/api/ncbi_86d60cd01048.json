@@ -1,0 +1,211 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1496/dataset_report?filters.reference_only=true\u0026page_size=10",
+ "recordedAt": "2026-12-01T01:49:04.689866Z",
+ "status": 200,
+ "latencyMs": 500,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_018885085.1",
+    "current_accession": "GCF_018885085.1",
+    "paired_accession": "GCA_018885085.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1496,
+     "organism_name": "Clostridioides difficile",
+     "infraspecific_names": {
+      "strain": "S-0253"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_018885085.1",
+      "status": "current",
+      "annotation_name": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)"
+     },
+     "assembly_name": "ASM1888508v1",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA734443",
+         "title": "Australian C. difficile reference genomes"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA734443",
+     "release_date": "2021-06-15",
+     "submitter": "University of Western Australia",
+     "refseq_category": "reference genome",
+     "sequencing_tech": "MinION Mk1c and Illumina NovaSeq 6000",
+     "assembly_method": "Unicycler v. v0.4.8",
+     "biosample": {
+      "accession": "SAMN19491759",
+      "last_updated": "2021-06-03T23:50:01.747",
+      "publication_date": "2021-06-03T00:00:00.000",
+      "submission_date": "2021-06-02T00:48:05.003",
+      "sample_ids": [
+       {
+        "label": "Sample name",
+        "value": "S-0253"
+       }
+      ],
+      "description": {
+       "title": "Pathogen: clinical or host-associated sample from Clostridioides difficile",
+       "organism": {
+        "tax_id": 1496,
+        "organism_name": "Clostridioides difficile"
+       }
+      },
+      "owner": {
+       "name": "University of Western Australia",
+       "contacts": [
+        {}
+       ]
+      },
+      "models": [
+       "Pathogen.cl"
+      ],
+      "bioprojects": [
+       {
+        "accession": "PRJNA734443"
+       }
+      ],
+      "package": "Pathogen.cl.1.0",
+      "attributes": [
+       {
+        "name": "strain",
+        "value": "S-0253"
+       },
+       {
+        "name": "subsrc_note",
+        "value": "Ribotype 002, Sequence type 8"
+       },
+       {
+        "name": "collected_by",
+        "value": "South Australia Pathology"
+       },
+       {
+        "name": "collection_date",
+        "value": "2014-04-02"
+       },
+       {
+        "name": "geo_loc_name",
+        "value": "Australia: South Australia"
+       },
+       {
+        "name": "host",
+        "value": "Homo sapiens"
+       },
+       {
+        "name": "host_disease",
+        "value": "Clostridioides difficile infection"
+       },
+       {
+        "name": "isolation_source",
+        "value": "clinical, PCR+ stool swab"
+       },
+       {
+        "name": "lat_lon",
+        "value": "not collected"
+       },
+       {
+        "name": "host_age",
+        "value": "77"
+       },
+       {
+        "name": "host_sex",
+        "value": "female"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2021-06-03T23:50:01.747"
+      },
+      "collected_by": "South Australia Pathology",
+      "collection_date": "2014-04-02",
+      "geo_loc_name": "Australia: South Australia",
+      "host": "Homo sapiens",
+      "host_disease": "Clostridioides difficile infection",
+      "isolation_source": "clinical, PCR+ stool swab",
+      "lat_lon": "not collected",
+      "strain": "S-0253"
+     },
+     "comments": "The annotation was added by the NCBI Prokaryotic Genome Annotation Pipeline (PGAP). Information about PGAP can be found here: https://www.ncbi.nlm.nih.gov/genome/annotation_prok/"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 2,
+     "total_sequence_length": "4095894",
+     "total_ungapped_length": "4095894",
+     "number_of_contigs": 2,
+     "contig_n50": 4089134,
+     "contig_l50": 1,
+     "number_of_scaffolds": 2,
+     "scaffold_n50": 4089134,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 2,
+     "atgc_count": "4095894",
+     "gc_count": "1168014",
+     "gc_percent": 28.5
+    },
+    "annotation_info": {
+     "name": "GCF_018885085.1-RS_2025_12_13",
+     "provider": "NCBI RefSeq",
+     "release_date": "2025-12-13",
+     "stats": {
+      "gene_counts": {
+       "total": 3740,
+       "protein_coding": 3580,
+       "non_coding": 129,
+       "pseudogene": 31
+      }
+     },
+     "method": "Best-placed reference protein set; GeneMarkS-2+",
+     "pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+     "software_version": "6.10"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Clostridium difficile",
+     "checkm_species_tax_id": 1496,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 98.91,
+     "contamination": 0.5,
+     "completeness_percentile": 65.9803
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Clostridioides difficile",
+     "submitted_species": "Clostridioides difficile",
+     "category": "category_na",
+     "submitted_ani_match": {
+      "assembly": "GCA_000438845.1",
+      "organism_name": "Clostridioides difficile ATCC 9689 = DSM 1296",
+      "category": "type",
+      "ani": 99.5,
+      "assembly_coverage": 93.93,
+      "type_assembly_coverage": 91.39
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000438845.1",
+      "organism_name": "Clostridioides difficile",
+      "category": "type",
+      "ani": 99.5,
+      "assembly_coverage": 93.93,
+      "type_assembly_coverage": 91.39
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

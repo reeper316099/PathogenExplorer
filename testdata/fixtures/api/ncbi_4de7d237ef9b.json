@@ -1,0 +1,205 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/1773/dataset_report?filters.reference_only=true\u0026page_size=10",
+ "recordedAt": "2026-12-01T01:49:01.407968Z",
+ "status": 200,
+ "latencyMs": 525,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000195955.2",
+    "current_accession": "GCF_000195955.2",
+    "paired_accession": "GCA_000195955.2",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 83332,
+     "organism_name": "Mycobacterium tuberculosis H37Rv",
+     "infraspecific_names": {
+      "strain": "H37Rv"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000195955.2",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Sanger Institute"
+     },
+     "assembly_name": "ASM19595v2",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA224",
+         "title": "Causative agent of tuberculosis."
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA224",
+     "release_date": "2013-02-01",
+     "submitter": "Sanger Institute",
+     "refseq_category": "reference genome",
+     "biosample": {
+      "accession": "SAMEA3138326",
+      "last_updated": "2019-04-18T11:07:32.727",
+      "publication_date": "2014-11-20T00:00:00.000",
+      "submission_date": "2014-11-21T08:58:35.217",
+      "sample_ids": [
+       {
+        "db": "SRA",
+        "value": "ERS610261"
+       }
+      ],
+      "description": {
+       "title": "GCA_000195955",
+       "organism": {
+        "tax_id": 83332,
+        "organism_name": "Mycobacterium tuberculosis H37Rv"
+       }
+      },
+      "owner": {
+       "name": "EBI"
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "Alias",
+        "value": "GCA_000195955"
+       },
+       {
+        "name": "Broker name",
+        "value": "European Nucleotide Archive"
+       },
+       {
+        "name": "ENA checklist",
+        "value": "ERC000011"
+       },
+       {
+        "name": "INSDC center alias",
+        "value": "EBI"
+       },
+       {
+        "name": "INSDC center name",
+        "value": "European Bioinformatics Institute"
+       },
+       {
+        "name": "INSDC first public",
+        "value": "2014-11-20T12:20:15Z"
+       },
+       {
+        "name": "INSDC last update",
+        "value": "2014-11-20T11:47:21Z"
+       },
+       {
+        "name": "INSDC status",
+        "value": "public"
+       },
+       {
+        "name": "SRA accession",
+        "value": "ERS610261"
+       },
+       {
+        "name": "sample_name",
+        "value": "ERS610261"
+       },
+       {
+        "name": "Title",
+        "value": "BioSample entry for genome collection GCA_000195955"
+       },
+       {
+        "name": "strain",
+        "value": "H37Rv"
+       },
+       {
+        "name": "type-material",
+        "value": "type strain of Mycobacterium tuberculosis"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-11-21T08:58:35.217"
+      },
+      "sample_name": "ERS610261",
+      "strain": "H37Rv"
+     },
+     "comments": "Note:\nThis annotation is from the TubercuList website, Release 26, Dec 2012 (URL: http://tuberculist.epfl.ch) (email: tuberculist@epfl.ch)"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "4411532",
+     "total_ungapped_length": "4411532",
+     "number_of_contigs": 1,
+     "contig_n50": 4411532,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 4411532,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "4411532",
+     "gc_count": "2894612",
+     "gc_percent": 65.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2017-12-14",
+     "stats": {
+      "gene_counts": {
+       "total": 4008,
+       "protein_coding": 3906,
+       "non_coding": 70,
+       "pseudogene": 30,
+       "other": 2
+      }
+     }
+    },
+    "type_material": {
+     "type_label": "TYPE_MATERIAL",
+     "type_display_text": "assembly from type material"
+    },
+    "checkm_info": {
+     "checkm_marker_set": "Mycobacterium tuberculosis",
+     "checkm_species_tax_id": 1773,
+     "checkm_marker_set_rank": "species",
+     "checkm_version": "v1.2.4",
+     "completeness": 97.78,
+     "contamination": 0.37,
+     "completeness_percentile": 94.0513
+    },
+    "average_nucleotide_identity": {
+     "taxonomy_check_status": "OK",
+     "match_status": "species_match",
+     "submitted_organism": "Mycobacterium tuberculosis H37Rv",
+     "submitted_species": "Mycobacterium tuberculosis",
+     "category": "type",
+     "submitted_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis H37Rv",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "best_ani_match": {
+      "assembly": "GCA_000277735.2",
+      "organism_name": "Mycobacterium tuberculosis",
+      "category": "type",
+      "ani": 99.99,
+      "assembly_coverage": 100,
+      "type_assembly_coverage": 100
+     },
+     "comment": "na"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

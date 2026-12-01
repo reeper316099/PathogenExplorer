@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Norovirus",
+ "recordedAt": "2026-12-01T01:49:27.560638Z",
+ "status": 200,
+ "latencyMs": 47,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Norovirus",
+  "displaytitle": "\u003cspan lang=\"en\" dir=\"ltr\"\u003e\u003cspan class=\"mw-page-title-main\"\u003eNorovirus\u003c/span\u003e\u003c/span\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q1142751",
+  "titles": {
+   "canonical": "Norovirus",
+   "normalized": "Norovirus",
+   "display": "\u003cspan lang=\"en\" dir=\"ltr\"\u003e\u003cspan class=\"mw-page-title-main\"\u003eNorovirus\u003c/span\u003e\u003c/span\u003e"
+  },
+  "pageid": 164924,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Norovirus_Structure_at_Atomic_Resolution.tif/lossy-page1-330px-Norovirus_Structure_at_Atomic_Resolution.tif.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 185
+  },
+  "originalimage": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Norovirus_Structure_at_Atomic_Resolution.tif/lossy-page1-3840px-Norovirus_Structure_at_Atomic_Resolution.tif.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 8689,
+   "height": 4884
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1388931135",
+  "tid": "296a65f4-ed19-11f1-bd49-550d670fc6a8",
+  "timestamp": "2026-11-30T23:52:55Z",
+  "description": "Type of viruses that cause gastroenteritis",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Norovirus",
+    "revisions": "https://en.wikipedia.org/wiki/Norovirus?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Norovirus?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Norovirus"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Norovirus",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Norovirus",
+    "edit": "https://en.wikipedia.org/wiki/Norovirus?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Norovirus"
+   }
+  },
+  "extract": "Norovirus, also known as Norwalk virus, is the most common cause of gastroenteritis. The infection, sometimes referred to informally as the winter vomiting disease or the stomach flu, is characterized by non-bloody diarrhea, vomiting, and stomach pain. Fever or headaches may also occur. Symptoms usually develop 24 hours after being exposed, and recovery typically occurs within one to three days. Complications are uncommon, but may include dehydration, especially in the young, the old, and those with other health problems.",
+  "extract_html": "\u003cp\u003e\u003cb\u003eNorovirus\u003c/b\u003e, also known as \u003cb\u003eNorwalk virus\u003c/b\u003e, is the most common cause of gastroenteritis. The infection, sometimes referred to informally as the \u003cb\u003ewinter vomiting disease\u003c/b\u003e or the \u003cb\u003estomach flu\u003c/b\u003e, is characterized by non-bloody diarrhea, vomiting, and stomach pain. Fever or headaches may also occur. Symptoms usually develop 24 hours after being exposed, and recovery typically occurs within one to three days. Complications are uncommon, but may include dehydration, especially in the young, the old, and those with other health problems.\u003c/p\u003e"
+ }
+}

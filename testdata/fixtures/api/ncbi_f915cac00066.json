@@ -1,0 +1,134 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/6204/dataset_report?filters.reference_only=true\u0026page_size=10",
+ "recordedAt": "2026-12-01T01:49:51.891946Z",
+ "status": 200,
+ "latencyMs": 525,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCA_001870725.1",
+    "current_accession": "GCA_001870725.1",
+    "source_database": "SOURCE_DATABASE_GENBANK",
+    "organism": {
+     "tax_id": 6204,
+     "organism_name": "Taenia solium",
+     "common_name": "pork tapeworm",
+     "infraspecific_names": {
+      "isolate": "TsM"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Scaffold",
+     "assembly_status": "current",
+     "assembly_name": "MEX_genome_complete.1-6-13",
+     "assembly_type": "haploid",
+     "bioproject_lineage": [
+      {
+       "bioprojects": [
+        {
+         "accession": "PRJNA170813",
+         "title": "Taenia solium isolate:TsM Genome sequencing and assembly"
+        }
+       ]
+      }
+     ],
+     "bioproject_accession": "PRJNA170813",
+     "release_date": "2016-11-07",
+     "submitter": "Taenia solium Genome Consortium",
+     "refseq_category": "reference genome",
+     "sequencing_tech": "454; Illumina GAIIx",
+     "assembly_method": "CLC NGS Cell v. v. JAN-2013",
+     "biosample": {
+      "accession": "SAMN01090682",
+      "last_updated": "2016-09-06T09:00:24.881",
+      "publication_date": "2012-10-10T09:07:05.617",
+      "submission_date": "2012-07-17T14:13:49.483",
+      "sample_ids": [
+       {
+        "db": "National University of Mexico (UNAM)",
+        "label": "Sample name",
+        "value": "TsUNAM cysticerci"
+       },
+       {
+        "db": "SRA",
+        "value": "SRS350624"
+       }
+      ],
+      "description": {
+       "title": "Taenia solium cysticerci from mexican pig",
+       "organism": {
+        "tax_id": 6204,
+        "organism_name": "Taenia solium"
+       },
+       "comment": "Taenia solium cysticerci from a single infected pig from rural Mexico"
+      },
+      "owner": {
+       "name": "National University of Mexico (UNAM)",
+       "contacts": [
+        {
+         "lab": "Instituto de Biotecnologia"
+        }
+       ]
+      },
+      "models": [
+       "Generic"
+      ],
+      "package": "Generic.1.0",
+      "attributes": [
+       {
+        "name": "dev_stage",
+        "value": "cysticerci"
+       },
+       {
+        "name": "isolate",
+        "value": "TsM"
+       }
+      ],
+      "status": {
+       "status": "live",
+       "when": "2014-03-29T07:34:25"
+      },
+      "dev_stage": "cysticerci",
+      "isolate": "TsM"
+     },
+     "blast_url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastSearch\u0026PROG_DEF=blastn\u0026BLAST_SPEC=GDH_GCA_001870725.1"
+    },
+    "assembly_stats": {
+     "total_sequence_length": "129810970",
+     "total_ungapped_length": "129809576",
+     "number_of_contigs": 13166,
+     "contig_n50": 165332,
+     "contig_l50": 194,
+     "number_of_scaffolds": 13131,
+     "scaffold_n50": 165960,
+     "scaffold_l50": 192,
+     "number_of_component_sequences": 13131,
+     "atgc_count": "129764172",
+     "gc_count": "55797520",
+     "gc_percent": 43,
+     "genome_coverage": "110"
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by Taenia solium Genome Consortium",
+     "provider": "Taenia solium Genome Consortium",
+     "release_date": "2025-04-10",
+     "stats": {
+      "gene_counts": {
+       "total": 11854,
+       "protein_coding": 11854
+      }
+     }
+    },
+    "wgs_info": {
+     "wgs_project_accession": "MIEF01",
+     "master_wgs_url": "https://www.ncbi.nlm.nih.gov/nuccore/MIEF00000000.1",
+     "wgs_contigs_url": "https://www.ncbi.nlm.nih.gov/Traces/wgs/MIEF01"
+    }
+   }
+  ],
+  "total_count": 1
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/498019/name_report",
+ "recordedAt": "2026-12-01T01:49:36.053778Z",
+ "status": 200,
+ "latencyMs": 95,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "498019",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Candidozyma auris",
+      "authority": "(Satoh \u0026 Makimura) Q.M. Wang, Yurkov, Boekhout \u0026 F.Y. Bai, 2024",
+      "curator_synonym": "Candida auris",
+      "homotypic_synonyms": [
+       {
+        "name": "Candida auris",
+        "authority": "Satoh and Makimura ex F. Hagen, 2023",
+        "publications": [
+         {
+          "name": "de Jong AW et al. (2023)",
+          "citation": "de Jong AW, Al-Obaid K, Mohd Tap R, Gerrits van den Ende B, Groenewald M, Joseph L, Ahmad S, Hagen F. 2023. Candida khanbhaisp. nov., a new clinically relevant yeast within theCandida haemuloniispecies complex. Medical Mycology 61(2)",
+          "pmid": "36694950"
+         }
+        ],
+        "notes": [
+         {
+          "name": "nom. illeg.",
+          "note": "'Nom. illeg.' (= nomen illegitimum, = illegitimate name) refers to a validly published name that is not in accordance with the particular rules of its relevant Code of Nomenclature."
+         }
+        ]
+       }
+      ],
+      "informal_names": [
+       "Candida sp. KM-143",
+       "Candida sp. JHS-2008"
+      ],
+      "basionym": {
+       "name": "Candida auris",
+       "authority": "Satoh \u0026 Makimura, 2009",
+       "type_strains": [
+        {
+         "type_strain_name": "JCM:15448",
+         "type_strain_id": "JCM",
+         "bio_collection_id": "4496",
+         "bio_collection_name": "JCM",
+         "collection_type": [
+          "collection_culture_collection"
+         ],
+         "type_class": "culture from holotype"
+        },
+        {
+         "type_strain_name": "CBS:10913",
+         "type_strain_id": "CBS",
+         "bio_collection_id": "4361",
+         "bio_collection_name": "CBS",
+         "collection_type": [
+          "collection_culture_collection"
+         ],
+         "type_class": "culture from holotype"
+        },
+        {
+         "type_strain_name": "DSM:21092",
+         "type_strain_id": "DSM",
+         "bio_collection_id": "1989",
+         "bio_collection_name": "DSM",
+         "collection_type": [
+          "collection_culture_collection"
+         ],
+         "type_class": "culture from holotype"
+        },
+        {
+         "type_strain_name": "CDC:B11220",
+         "type_strain_id": "CDC",
+         "bio_collection_id": "1981",
+         "bio_collection_name": "CDC",
+         "collection_type": [
+          "collection_culture_collection"
+         ],
+         "type_class": "culture from holotype"
+        }
+       ],
+       "publications": [
+        {
+         "name": "Satoh K et al. (2009)",
+         "citation": "Satoh K, Makimura K, Hasumi Y, Nishiyama Y, Uchida K, Yamaguchi H. 2009. Candida auris sp. nov., a novel ascomycetous yeast isolated from the external ear canal of an inpatient in a Japanese hospital. Microbiology and Immunology 53(1):41-44."
+        }
+       ]
+      },
+      "publications": [
+       {
+        "name": "Liu F et al. (2024)",
+        "citation": "Liu F, Hu ZD, Zhao XM, Zhao WN, Feng ZX, Yurkov A, Alwasel S, Boekhout T, Bensch K, Hui FL, Bai FY, Wang QM. 2024. Phylogenomic analysis of the Candida auris-Candida haemuli clade and related taxa in the Metschnikowiaceae, and proposal of thirteen new genera, fifty-five new combinations and nine new species. Persoonia 52:22-43.",
+        "pmid": "39161632"
+       }
+      ]
+     },
+     "group_name": "budding yeasts \u0026 allies",
+     "citations": [
+      {
+       "full_citation": "Lee WG, Shin JH, Uh Y, Kang MG, Kim SH, Park KH, Jang H. 2011. First Three Reported Cases of Nosocomial Fungemia Caused by Candida auris. J Clin Microbiol 49(9):3139-3142.",
+       "short_citation": "Lee WG et al. (2011)"
+      },
+      {
+       "full_citation": "Satoh, S., Makimura, K. Hasumi, Y. Nishiyama, Y. Uchida, K., Yamaguchi, H. 2009. Candida auris sp. nov., a novel ascomycetous yeast isolated from the external ear canal of an inpatient in a Japanese hospital. Microbiology and Immunology 53: 41-44.",
+       "short_citation": "Satoh et al. (2009)"
+      }
+     ],
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "498019"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

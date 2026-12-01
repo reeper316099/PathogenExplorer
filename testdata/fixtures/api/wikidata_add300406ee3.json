@@ -1,0 +1,193 @@
+{
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql",
+ "requestBody": "query=SELECT+%3Ftid+%3Fdisease+%3FdiseaseLabel+%3Fkind+%3Fval+%3FvalLabel+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%225475%22+%225476%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%3Fdisease+wdt%3AP828+%3Fitem+.%0A++%7B+BIND%28%22disease%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP4229+%3Fval+.+BIND%28%22icd10cm%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP927+%3Fval+.+BIND%28%22site%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fval+wdt%3AP1924+%3Fdisease+.+BIND%28%22vaccine%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+2000",
+ "recordedAt": "2026-12-01T01:49:28.017673Z",
+ "status": 200,
+ "latencyMs": 1652,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "tid",
+    "disease",
+    "diseaseLabel",
+    "kind",
+    "val",
+    "valLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "tid": {
+      "type": "literal",
+      "value": "5475"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q574891"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "antibiotic-associated diarrhea"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "5476"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q644364"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "median rhomboid glossitis"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "5476"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q10913009"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "type": "literal",
+      "value": "Q10913009"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "5476"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q11734922"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "candidiasis"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "5476"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q12027943"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "candidiasis in birds"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "5476"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q133827819"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bronchomoniliasis"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "5476"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q10913009"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "site"
+     },
+     "diseaseLabel": {
+      "type": "literal",
+      "value": "Q10913009"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q9635"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mouth"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "5476"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q644364"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "icd10cm"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "median rhomboid glossitis"
+     },
+     "val": {
+      "type": "literal",
+      "value": "K14.2"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "K14.2"
+     }
+    }
+   ]
+  }
+ }
+}

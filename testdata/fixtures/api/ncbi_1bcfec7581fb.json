@@ -1,0 +1,552 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/142786/dataset_report?filters.assembly_source=refseq\u0026page_size=10",
+ "recordedAt": "2026-12-01T01:49:23.930011Z",
+ "status": 200,
+ "latencyMs": 656,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "accession": "GCF_000864005.1",
+    "current_accession": "GCF_000864005.1",
+    "paired_accession": "GCA_000864005.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 122928,
+     "organism_name": "Norovirus GI"
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_000864005.1",
+      "status": "current"
+     },
+     "assembly_name": "ViralProj15520",
+     "assembly_type": "haploid",
+     "release_date": "2006-06-01",
+     "submitter": "Department of Molecular Virology and Microbiology, Baylor College of Medicine"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7654",
+     "total_ungapped_length": "7654",
+     "number_of_contigs": 1,
+     "contig_n50": 7654,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7654,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7654",
+     "gc_count": "3675",
+     "gc_percent": 48
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2018-08-13",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    },
+    "type_material": {
+     "type_label": "TYPE_ICTV",
+     "type_display_text": "ICTV species exemplar"
+    }
+   },
+   {
+    "accession": "GCF_007609015.1",
+    "current_accession": "GCF_007609015.1",
+    "paired_accession": "GCA_007609015.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 673457,
+     "organism_name": "Norovirus dog/GVI.1/HKU_Ca026F/2007/HKG",
+     "infraspecific_names": {
+      "strain": "dog/GVI.1/HKU_Ca026F/2007/HKG"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_007609015.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM760901v1",
+     "assembly_type": "haploid",
+     "release_date": "2012-05-08",
+     "submitter": "Microbiology, The University of Hong Kong"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7637",
+     "total_ungapped_length": "7637",
+     "number_of_contigs": 1,
+     "contig_n50": 7637,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7637,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7637",
+     "gc_count": "4309",
+     "gc_percent": 56.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2019-08-09",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    },
+    "type_material": {
+     "type_label": "TYPE_ICTV_ADDITIONAL",
+     "type_display_text": "ICTV additional isolate"
+    }
+   },
+   {
+    "accession": "GCF_007608995.1",
+    "current_accession": "GCF_007608995.1",
+    "paired_accession": "GCA_007608995.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1529918,
+     "organism_name": "Norovirus GII/Hu/JP/2007/GII.P15_GII.15/Sapporo/HK299",
+     "infraspecific_names": {
+      "isolate": "Sapporo/HK299"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_007608995.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Department of Virology II, National Institute of Infectious Diseases"
+     },
+     "assembly_name": "ASM760899v1",
+     "assembly_type": "haploid",
+     "release_date": "2014-08-05",
+     "submitter": "Department of Virology II, National Institute of Infectious Diseases",
+     "sequencing_tech": "Sanger dideoxy sequencing"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7551",
+     "total_ungapped_length": "7551",
+     "number_of_contigs": 1,
+     "contig_n50": 7551,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7551,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7551",
+     "gc_count": "3718",
+     "gc_percent": 49
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2019-07-31",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    },
+    "type_material": {
+     "type_label": "TYPE_ICTV_ADDITIONAL",
+     "type_display_text": "ICTV additional isolate"
+    }
+   },
+   {
+    "accession": "GCF_003638685.1",
+    "current_accession": "GCF_003638685.1",
+    "paired_accession": "GCA_003638685.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 122929,
+     "organism_name": "Norovirus GII",
+     "infraspecific_names": {
+      "isolate": "NORO_226_06_01_2016"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_003638685.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Division of Infection and Immunity, University College London"
+     },
+     "assembly_name": "ASM363868v1",
+     "assembly_type": "haploid",
+     "release_date": "2018-06-06",
+     "submitter": "Division of Infection and Immunity, University College London",
+     "sequencing_tech": "Illumina",
+     "assembly_method": "CLC Genomics Workbench v. 10.1"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7567",
+     "total_ungapped_length": "7567",
+     "number_of_contigs": 1,
+     "contig_n50": 7567,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7567,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7567",
+     "gc_count": "3677",
+     "gc_percent": 48.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2019-08-19",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_008711635.1",
+    "current_accession": "GCF_008711635.1",
+    "paired_accession": "GCA_008711635.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 122929,
+     "organism_name": "Norovirus GII",
+     "infraspecific_names": {
+      "isolate": "Hu/GII.PNA4-GII.NA4/PNV06929/2008/PER"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_008711635.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM871163v1",
+     "assembly_type": "haploid",
+     "release_date": "2018-02-02",
+     "submitter": "CBER/OVRR/DVP/LHV, U.S. Food and Drug Administration",
+     "sequencing_tech": "Illumina; Sanger dideoxy sequencing",
+     "assembly_method": "High-performance Integrated Virtual Environment (HIVE) v. July 2017"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7525",
+     "total_ungapped_length": "7525",
+     "number_of_contigs": 1,
+     "contig_n50": 7525,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7525,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7525",
+     "gc_count": "3589",
+     "gc_percent": 47.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2019-09-27",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_004193815.1",
+    "current_accession": "GCF_004193815.1",
+    "paired_accession": "GCA_004193815.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 122929,
+     "organism_name": "Norovirus GII",
+     "infraspecific_names": {
+      "isolate": "NORO_176-1_17_12_2015"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_004193815.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Division of Infection and Immunity, University College London"
+     },
+     "assembly_name": "ASM419381v1",
+     "assembly_type": "haploid",
+     "release_date": "2018-06-06",
+     "submitter": "Division of Infection and Immunity, University College London",
+     "sequencing_tech": "Illumina",
+     "assembly_method": "CLC Genomics Workbench v. 10.1"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7521",
+     "total_ungapped_length": "7521",
+     "number_of_contigs": 1,
+     "contig_n50": 7521,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7521,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7521",
+     "gc_count": "3783",
+     "gc_percent": 50.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2019-08-19",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_010478905.1",
+    "current_accession": "GCF_010478905.1",
+    "paired_accession": "GCA_010478905.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 262897,
+     "organism_name": "Norovirus GIV",
+     "infraspecific_names": {
+      "strain": "CU081210E/USA/2010"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_010478905.1",
+      "status": "current"
+     },
+     "assembly_name": "ASM1047890v1",
+     "assembly_type": "haploid",
+     "release_date": "2012-03-13",
+     "submitter": "Food Animal Health Research Program, OARDC, The Ohio State University"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7839",
+     "total_ungapped_length": "7839",
+     "number_of_contigs": 1,
+     "contig_n50": 7839,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7839,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7839",
+     "gc_count": "4588",
+     "gc_percent": 58.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2020-02-12",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_001755385.1",
+    "current_accession": "GCF_001755385.1",
+    "paired_accession": "GCA_001755385.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1903318,
+     "organism_name": "Primate norovirus",
+     "infraspecific_names": {
+      "strain": "SimianNoV-nj"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_001755385.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Department of Pathogenic Biology, School of Medical Science, Jiangsu University"
+     },
+     "assembly_name": "ViralProj345050",
+     "assembly_type": "haploid",
+     "release_date": "2016-09-21",
+     "submitter": "Department of Pathogenic Biology, School of Medical Science, Jiangsu University",
+     "sequencing_tech": "Sanger dideoxy sequencing",
+     "assembly_method": "Genious v. 4.7"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7753",
+     "total_ungapped_length": "7753",
+     "number_of_contigs": 1,
+     "contig_n50": 7753,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7753,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7752",
+     "gc_count": "3763",
+     "gc_percent": 48.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2019-07-11",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_003813225.1",
+    "current_accession": "GCF_003813225.1",
+    "paired_accession": "GCA_003813225.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 1529909,
+     "organism_name": "Norovirus GI/Hu/JP/2007/GI.P3_GI.3/Shimizu/KK2866",
+     "infraspecific_names": {
+      "isolate": "Shimizu/KK2866"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_003813225.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Department of Virology II, National Institute of Infectious Diseases"
+     },
+     "assembly_name": "ASM381322v1",
+     "assembly_type": "haploid",
+     "release_date": "2014-08-05",
+     "submitter": "Department of Virology II, National Institute of Infectious Diseases",
+     "sequencing_tech": "Sanger dideoxy sequencing"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7745",
+     "total_ungapped_length": "7745",
+     "number_of_contigs": 1,
+     "contig_n50": 7745,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7745,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7743",
+     "gc_count": "3761",
+     "gc_percent": 48.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2019-07-31",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    }
+   },
+   {
+    "accession": "GCF_008704025.1",
+    "current_accession": "GCF_008704025.1",
+    "paired_accession": "GCA_008704025.1",
+    "source_database": "SOURCE_DATABASE_REFSEQ",
+    "organism": {
+     "tax_id": 122928,
+     "organism_name": "Norovirus GI",
+     "infraspecific_names": {
+      "strain": "Hu/BD/2011/GI.7[PNA2]/Dhaka1882"
+     }
+    },
+    "assembly_info": {
+     "assembly_level": "Complete Genome",
+     "assembly_status": "current",
+     "paired_assembly": {
+      "accession": "GCA_008704025.1",
+      "status": "current",
+      "annotation_name": "Annotation submitted by Division of Viral Diseases, Centers for Disease Control and Prevention"
+     },
+     "assembly_name": "ASM870402v1",
+     "assembly_type": "haploid",
+     "release_date": "2018-04-03",
+     "submitter": "Division of Viral Diseases, Centers for Disease Control and Prevention",
+     "sequencing_tech": "Illumina",
+     "assembly_method": "Geneious v. 8"
+    },
+    "assembly_stats": {
+     "total_number_of_chromosomes": 1,
+     "total_sequence_length": "7734",
+     "total_ungapped_length": "7734",
+     "number_of_contigs": 1,
+     "contig_n50": 7734,
+     "contig_l50": 1,
+     "number_of_scaffolds": 1,
+     "scaffold_n50": 7734,
+     "scaffold_l50": 1,
+     "number_of_component_sequences": 1,
+     "atgc_count": "7734",
+     "gc_count": "3746",
+     "gc_percent": 48.5
+    },
+    "annotation_info": {
+     "name": "Annotation submitted by NCBI RefSeq",
+     "provider": "NCBI RefSeq",
+     "release_date": "2019-09-27",
+     "stats": {
+      "gene_counts": {
+       "total": 3,
+       "protein_coding": 3
+      }
+     }
+    }
+   }
+  ],
+  "total_count": 21,
+  "next_page_token": "eNrjMo1WMnU2jHAyc3OzBAEjIzNTAwMLcwMTAyNTSwtLCyUdBSV3Z7d4uKCeoVIsAEu-C8E"
+ }
+}

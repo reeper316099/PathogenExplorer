@@ -1,0 +1,80 @@
+{
+ "source": "medlineplus",
+ "method": "GET",
+ "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=B00\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
+ "recordedAt": "2026-12-01T01:49:21.722155Z",
+ "status": 200,
+ "latencyMs": 31,
+ "live": true,
+ "body": {
+  "feed": {
+   "base": "https://medlineplus.gov/",
+   "lang": "en",
+   "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+   "title": {
+    "type": "text",
+    "_value": "MedlinePlus Connect"
+   },
+   "updated": {
+    "_value": "2026-12-01T01:49:21Z"
+   },
+   "id": {
+    "_value": ""
+   },
+   "author": {
+    "name": {
+     "_value": "U.S. National Library of Medicine"
+    },
+    "uri": {
+     "_value": "https://www.nlm.nih.gov"
+    }
+   },
+   "subtitle": {
+    "type": "text",
+    "_value": "MedlinePlus Connect results for ICD-10-CM B00"
+   },
+   "category": [
+    {
+     "scheme": "mainSearchCriteria.v.c",
+     "term": "B00"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.cs",
+     "term": "ICD10CM"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.dn",
+     "term": ""
+    },
+    {
+     "scheme": "informationRecipient",
+     "term": "PAT"
+    }
+   ],
+   "entry": [
+    {
+     "title": {
+      "_value": "Herpes Simplex",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/herpessimplex.html?utm_source=mplusconnect\u0026utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/herpessimplex.html?utm_source=mplusconnect\u0026utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "\u003cp\u003eHerpes is an infection that is caused by a herpes simplex virus (HSV). Oral herpes causes \u003ca href=\"https://medlineplus.gov/coldsores.html?utm_source=mplusconnect\"\u003ecold sores\u003c/a\u003e around the mouth or face.  \u003ca href=\"https://medlineplus.gov/genitalherpes.html?utm_source=mplusconnect\"\u003eGenital herpes\u003c/a\u003e affects the genitals, buttocks or anal area.  Genital herpes is a \u003ca href=\"https://medlineplus.gov/sexuallytransmittedinfections.html?utm_source=mplusconnect\"\u003esexually transmitted infection\u003c/a\u003e (STI). It affects the genitals, buttocks or anal area. Other herpes infections can affect the eyes, skin, or other parts of the body. The virus can be dangerous in newborn babies or in people with weak immune systems.\u003c/p\u003e\n\n\u003cp\u003e There are two types of HSV:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003eHSV type 1 most commonly causes cold sores. It can also cause genital herpes.\u003c/li\u003e\n\u003cli\u003eHSV type 2 is the usual cause of genital herpes, but it also can infect the mouth.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eHSV spreads through direct contact. Some people have no symptoms. Others get sores near the area where the virus has entered the body. They turn into blisters, become itchy and painful, and then heal.\u003c/p\u003e\n\n\u003cp\u003eMost people have outbreaks several times a year. Over time, you get them less often. Medicines to help your body fight the virus can help lessen symptoms and decrease outbreaks.\u003c/p\u003e"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:49:21Z"
+     }
+    }
+   ]
+  }
+ }
+}

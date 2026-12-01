@@ -1,0 +1,104 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/142786/dataset_report",
+ "recordedAt": "2026-12-01T01:49:23.530972Z",
+ "status": 200,
+ "latencyMs": 397,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 142786,
+     "rank": "GENUS",
+     "current_scientific_name": {
+      "name": "Norovirus",
+      "notes": [
+       {
+        "name": "ICTV Status",
+        "note": "Name is currently accepted by the International Committee on Taxonomy of Viruses.",
+        "note_classifier": "ictv_accepted"
+       }
+      ]
+     },
+     "group_name": "viruses",
+     "classification": {
+      "kingdom": {
+       "name": "Orthornavirae",
+       "id": 2732396
+      },
+      "phylum": {
+       "name": "Pisuviricota",
+       "id": 2732408
+      },
+      "class": {
+       "name": "Pisoniviricetes",
+       "id": 2732506
+      },
+      "order": {
+       "name": "Picornavirales",
+       "id": 464095
+      },
+      "family": {
+       "name": "Caliciviridae",
+       "id": 11974
+      },
+      "genus": {
+       "name": "Norovirus",
+       "id": 142786
+      },
+      "realm": {
+       "name": "Riboviria",
+       "id": 2559587
+      },
+      "acellular_root": {
+       "name": "Viruses",
+       "id": 10239
+      }
+     },
+     "parents": [
+      1,
+      10239,
+      2559587,
+      2732396,
+      2732408,
+      2732506,
+      464095,
+      11974
+     ],
+     "children": [
+      329861,
+      3431196
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 918
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 62
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 62
+      }
+     ],
+     "genomic_moltype": "ssRNA(+)",
+     "current_scientific_name_is_formal": true,
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      }
+     }
+    },
+    "query": [
+     "142786"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Plasmodium_falciparum",
+ "recordedAt": "2026-12-01T01:49:41.814468Z",
+ "status": 200,
+ "latencyMs": 40,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Plasmodium falciparum",
+  "displaytitle": "\u003ci\u003ePlasmodium falciparum\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q311383",
+  "titles": {
+   "canonical": "Plasmodium_falciparum",
+   "normalized": "Plasmodium falciparum",
+   "display": "\u003ci\u003ePlasmodium falciparum\u003c/i\u003e"
+  },
+  "pageid": 544177,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Plasmodium_falciparum_01.png/330px-Plasmodium_falciparum_01.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 221
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Plasmodium_falciparum_01.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 710,
+   "height": 476
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1388532587",
+  "tid": "f032ca62-eb4f-11f1-a7c5-3e690f645b56",
+  "timestamp": "2026-11-28T17:19:59Z",
+  "description": "Protozoan species of malaria parasite",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Plasmodium_falciparum",
+    "revisions": "https://en.wikipedia.org/wiki/Plasmodium_falciparum?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Plasmodium_falciparum?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Plasmodium_falciparum"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Plasmodium_falciparum",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Plasmodium_falciparum",
+    "edit": "https://en.wikipedia.org/wiki/Plasmodium_falciparum?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Plasmodium_falciparum"
+   }
+  },
+  "extract": "Plasmodium falciparum is a unicellular protozoan parasite of humans and is the deadliest species of Plasmodium that causes malaria in humans. The parasite is transmitted through the bite of a female Anopheles mosquito and causes the disease's most dangerous form, falciparum malaria. P. falciparum is therefore regarded as the deadliest parasite in humans. It is also associated with the development of blood cancer and is classified as a Group 2A (probable) carcinogen.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003ePlasmodium falciparum\u003c/b\u003e\u003c/i\u003e is a unicellular protozoan parasite of humans and is the deadliest species of \u003ci\u003ePlasmodium\u003c/i\u003e that causes malaria in humans. The parasite is transmitted through the bite of a female \u003ci\u003eAnopheles\u003c/i\u003e mosquito and causes the disease's most dangerous form, falciparum malaria. \u003ci\u003eP. falciparum\u003c/i\u003e is therefore regarded as the deadliest parasite in humans. It is also associated with the development of blood cancer and is classified as a Group 2A (probable) carcinogen.\u003c/p\u003e"
+ }
+}

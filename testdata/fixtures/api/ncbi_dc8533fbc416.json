@@ -1,0 +1,42 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/142786/name_report",
+ "recordedAt": "2026-12-01T01:49:23.929967Z",
+ "status": 200,
+ "latencyMs": 240,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "142786",
+     "rank": "GENUS",
+     "current_scientific_name": {
+      "name": "Norovirus",
+      "informal_names": [
+       "Norwalk-like viruses"
+      ],
+      "notes": [
+       {
+        "name": "ICTV accepted",
+        "note": "Name is currently accepted by the International Committee on Taxonomy of Viruses"
+       },
+       {
+        "name": "ICTV Status",
+        "note": "Name is currently accepted by the International Committee on Taxonomy of Viruses.",
+        "note_classifier": "ictv_accepted"
+       }
+      ]
+     },
+     "group_name": "viruses",
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "142786"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

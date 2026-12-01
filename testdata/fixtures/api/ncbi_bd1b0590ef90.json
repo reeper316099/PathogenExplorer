@@ -1,0 +1,30 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/6252/name_report",
+ "recordedAt": "2026-12-01T01:49:47.93736Z",
+ "status": 200,
+ "latencyMs": 94,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "6252",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Ascaris lumbricoides",
+      "authority": "Linnaeus, 1758"
+     },
+     "group_name": "nematodes",
+     "curator_common_name": "common roundworm",
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "6252"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

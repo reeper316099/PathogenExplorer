@@ -1,0 +1,72 @@
+{
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql",
+ "requestBody": "query=SELECT+%3Ftid+%3Fitem+%3FitemLabel+%3Fkind+%3Fval+%3FvalLabel+%3Famount+%3Funit+%3FunitLabel+%3Fenwiki+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%22498019%22+%223303203%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%7B+BIND%28%22item%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fenwiki+schema%3Aabout+%3Fitem+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+.+BIND%28%22enwiki%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP2975+%3Fval+.+BIND%28%22host%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP2597+%3Fval+.+BIND%28%22gram%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+p%3AP2386%2Fpsv%3AP2386+%5B+wikibase%3AquantityAmount+%3Famount+%3B+wikibase%3AquantityUnit+%3Funit+%5D+.+BIND%28%22diameter%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fitem+p%3AP2043%2Fpsv%3AP2043+%5B+wikibase%3AquantityAmount+%3Famount+%3B+wikibase%3AquantityUnit+%3Funit+%5D+.+BIND%28%22length%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+1000",
+ "recordedAt": "2026-12-01T01:49:36.053804Z",
+ "status": 200,
+ "latencyMs": 3493,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "tid",
+    "item",
+    "itemLabel",
+    "kind",
+    "val",
+    "valLabel",
+    "amount",
+    "unit",
+    "unitLabel",
+    "enwiki"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "tid": {
+      "type": "literal",
+      "value": "498019"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q26816853"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "item"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Candida auris"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "498019"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q26816853"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "enwiki"
+     },
+     "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Candida auris"
+     },
+     "enwiki": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Candida_auris"
+     }
+    }
+   ]
+  }
+ }
+}

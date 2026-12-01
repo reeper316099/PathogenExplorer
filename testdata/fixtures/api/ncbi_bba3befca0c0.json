@@ -1,0 +1,35 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/5833/name_report",
+ "recordedAt": "2026-12-01T01:49:40.152097Z",
+ "status": 200,
+ "latencyMs": 226,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": "5833",
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Plasmodium falciparum",
+      "authority": "(Welch, 1897)",
+      "homotypic_synonyms": [
+       {
+        "name": "Plasmodium (Laverania) falciparum"
+       }
+      ]
+     },
+     "group_name": "apicomplexans",
+     "curator_common_name": "malaria parasite P. falciparum",
+     "current_scientific_name_is_formal": true
+    },
+    "query": [
+     "5833"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

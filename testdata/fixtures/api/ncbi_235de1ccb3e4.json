@@ -1,0 +1,10 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/43352/dataset_report?filters.assembly_level=scaffold\u0026page_size=1\u0026returned_content=ASSM_ACC",
+ "recordedAt": "2026-12-01T01:50:00.777682Z",
+ "status": 200,
+ "latencyMs": 144,
+ "live": true,
+ "body": {}
+}

@@ -1,0 +1,80 @@
+{
+ "source": "medlineplus",
+ "method": "GET",
+ "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=B77.9\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
+ "recordedAt": "2026-12-01T01:49:49.827946Z",
+ "status": 200,
+ "latencyMs": 1015,
+ "live": true,
+ "body": {
+  "feed": {
+   "base": "https://medlineplus.gov/",
+   "lang": "en",
+   "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+   "title": {
+    "type": "text",
+    "_value": "MedlinePlus Connect"
+   },
+   "updated": {
+    "_value": "2026-12-01T01:49:50Z"
+   },
+   "id": {
+    "_value": ""
+   },
+   "author": {
+    "name": {
+     "_value": "U.S. National Library of Medicine"
+    },
+    "uri": {
+     "_value": "https://www.nlm.nih.gov"
+    }
+   },
+   "subtitle": {
+    "type": "text",
+    "_value": "MedlinePlus Connect results for ICD-10-CM B77.9"
+   },
+   "category": [
+    {
+     "scheme": "mainSearchCriteria.v.c",
+     "term": "B77.9"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.cs",
+     "term": "ICD10CM"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.dn",
+     "term": ""
+    },
+    {
+     "scheme": "informationRecipient",
+     "term": "PAT"
+    }
+   ],
+   "entry": [
+    {
+     "title": {
+      "_value": "Parasitic Diseases",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/parasiticdiseases.html?utm_source=mplusconnect\u0026utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/parasiticdiseases.html?utm_source=mplusconnect\u0026utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "\u003cp\u003eParasites are living things that use other living things - like your body - for food and a place to live. You can get them from contaminated food or water, a bug bite, or sexual contact. Some parasitic diseases are easily treated and some are not.\u003c/p\u003e\n\n\u003cp\u003eParasites range in size from tiny, one-celled organisms called protozoa to worms that can be seen with the naked eye. Some parasitic diseases occur in the United States. Contaminated water supplies can lead to \u003ca href=\"https://medlineplus.gov/giardiainfections.html?utm_source=mplusconnect\"\u003eGiardia infections\u003c/a\u003e. Cats can transmit \u003ca href=\"https://medlineplus.gov/toxoplasmosis.html?utm_source=mplusconnect\"\u003etoxoplasmosis\u003c/a\u003e, which is dangerous for pregnant women.  Others, like \u003ca href=\"https://medlineplus.gov/malaria.html?utm_source=mplusconnect\"\u003emalaria\u003c/a\u003e, are common in other \nparts of the world. \u003c/p\u003e\n\n\u003cp\u003eIf you are \u003ca href=\"https://medlineplus.gov/travelershealth.html?utm_source=mplusconnect\"\u003etraveling\u003c/a\u003e, it's important to drink only water you know is safe. Prevention is especially important. There are no vaccines for parasitic diseases. Some medicines are available to treat parasitic infections.\u003c/p\u003e"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:49:50Z"
+     }
+    }
+   ]
+  }
+ }
+}

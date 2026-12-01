@@ -1,0 +1,26 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/yeast/dataset_report",
+ "recordedAt": "2026-12-01T01:50:09.099452Z",
+ "status": 200,
+ "latencyMs": 328,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "query": [
+     "yeast"
+    ],
+    "errors": [
+     {
+      "reason": "The taxonomy name you specified (yeast) is not a recognized NCBI Taxonomy name.",
+      "invalid_identifiers": [
+       "yeast"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

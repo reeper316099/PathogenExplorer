@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Clostridioides_difficile",
+ "recordedAt": "2026-12-01T01:49:07.564878Z",
+ "status": 200,
+ "latencyMs": 47,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Clostridioides difficile",
+  "displaytitle": "\u003ci\u003eClostridioides difficile\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q56290719",
+  "titles": {
+   "canonical": "Clostridioides_difficile",
+   "normalized": "Clostridioides difficile",
+   "display": "\u003ci\u003eClostridioides difficile\u003c/i\u003e"
+  },
+  "pageid": 43695865,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clostridium_difficile_colonies.png/330px-Clostridium_difficile_colonies.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 220
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/2/27/Clostridium_difficile_colonies.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 600,
+   "height": 400
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1384717754",
+  "tid": "c9325a5a-dc75-11f1-84aa-099ca383a15b",
+  "timestamp": "2026-11-09T19:43:07Z",
+  "description": "Species of bacteria",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Clostridioides_difficile",
+    "revisions": "https://en.wikipedia.org/wiki/Clostridioides_difficile?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Clostridioides_difficile?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Clostridioides_difficile"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Clostridioides_difficile",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Clostridioides_difficile",
+    "edit": "https://en.wikipedia.org/wiki/Clostridioides_difficile?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Clostridioides_difficile"
+   }
+  },
+  "extract": "Clostridioides difficile is a bacterium known for causing serious diarrheal infections, and may also cause colon cancer. It is known also as C. difficile, or C. diff, and is a Gram-positive species of spore-forming bacteria. Clostridioides spp. are anaerobic, motile bacteria, ubiquitous in nature and especially prevalent in soil. Its vegetative cells are rod-shaped, pleomorphic, and occur in pairs or short chains. Under the microscope, they appear as long, irregular cells with a bulge at their terminal ends. C. difficile cells show optimum growth on blood agar at human body temperatures in the absence of oxygen. C. difficile is catalase- and superoxide dismutase-negative, and produces up to three types of toxins: enterotoxin A, cytotoxin B and Clostridioides difficile transferase. Under stress conditions, the bacteria produce spores that tolerate extreme conditions that the active bacteria cannot tolerate.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eClostridioides difficile\u003c/b\u003e\u003c/i\u003e is a bacterium known for causing serious diarrheal infections, and may also cause colon cancer. It is known also as \u003ci\u003e\u003cb\u003eC. difficile\u003c/b\u003e\u003c/i\u003e, or \u003ci\u003e\u003cb\u003eC. diff\u003c/b\u003e\u003c/i\u003e, and is a Gram-positive species of spore-forming bacteria. \u003ci\u003eClostridioides\u003c/i\u003e spp. are anaerobic, motile bacteria, ubiquitous in nature and especially prevalent in soil. Its vegetative cells are rod-shaped, pleomorphic, and occur in pairs or short chains. Under the microscope, they appear as long, irregular cells with a bulge at their terminal ends. \u003ci\u003eC. difficile\u003c/i\u003e cells show optimum growth on blood agar at human body temperatures in the absence of oxygen. \u003ci\u003eC. difficile\u003c/i\u003e is catalase- and superoxide dismutase-negative, and produces up to three types of toxins: enterotoxin A, cytotoxin B and Clostridioides difficile transferase. Under stress conditions, the bacteria produce spores that tolerate extreme conditions that the active bacteria cannot tolerate.\u003c/p\u003e"
+ }
+}

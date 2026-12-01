@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Herpes_simplex_virus_1",
+ "recordedAt": "2026-12-01T01:49:23.481751Z",
+ "status": 200,
+ "latencyMs": 48,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Herpes simplex virus 1",
+  "displaytitle": "\u003cspan lang=\"en\" dir=\"ltr\"\u003e\u003cspan class=\"mw-page-title-main\"\u003eHerpes simplex virus 1\u003c/span\u003e\u003c/span\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q24808667",
+  "titles": {
+   "canonical": "Herpes_simplex_virus_1",
+   "normalized": "Herpes simplex virus 1",
+   "display": "\u003cspan lang=\"en\" dir=\"ltr\"\u003e\u003cspan class=\"mw-page-title-main\"\u003eHerpes simplex virus 1\u003c/span\u003e\u003c/span\u003e"
+  },
+  "pageid": 61594543,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/HSV-1-EM.png/330px-HSV-1-EM.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 317
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/HSV-1-EM.png?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 1270,
+   "height": 1221
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1335363605",
+  "tid": "46af5084-fc8c-11f0-80b2-57b7ed799264",
+  "timestamp": "2026-01-28T20:59:46Z",
+  "description": "Species of virus",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Herpes_simplex_virus_1",
+    "revisions": "https://en.wikipedia.org/wiki/Herpes_simplex_virus_1?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Herpes_simplex_virus_1?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Herpes_simplex_virus_1"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Herpes_simplex_virus_1",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Herpes_simplex_virus_1",
+    "edit": "https://en.wikipedia.org/wiki/Herpes_simplex_virus_1?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Herpes_simplex_virus_1"
+   }
+  },
+  "extract": "Herpes simplex virus 1 is a species of virus in the genus Simplexvirus, subfamily Alphaherpesvirinae, family Herpesviridae, and order Herpesvirales.",
+  "extract_html": "\u003cp\u003e\u003cb\u003eHerpes simplex virus 1\u003c/b\u003e is a species of virus in the genus \u003ci\u003eSimplexvirus\u003c/i\u003e, subfamily \u003ci\u003eAlphaherpesvirinae\u003c/i\u003e, family \u003ci\u003eHerpesviridae\u003c/i\u003e, and order \u003ci\u003eHerpesvirales\u003c/i\u003e.\u003c/p\u003e"
+ }
+}

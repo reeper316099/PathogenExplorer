@@ -1,0 +1,2690 @@
+{
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql",
+ "requestBody": "query=SELECT+%3Ftid+%3Fdisease+%3FdiseaseLabel+%3Fkind+%3Fval+%3FvalLabel+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%22694002%22+%222697049%22+%223418604%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%3Fdisease+wdt%3AP828+%3Fitem+.%0A++%7B+BIND%28%22disease%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP4229+%3Fval+.+BIND%28%22icd10cm%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP927+%3Fval+.+BIND%28%22site%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fval+wdt%3AP1924+%3Fdisease+.+BIND%28%22vaccine%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+2000",
+ "recordedAt": "2026-12-01T01:49:08.226146Z",
+ "status": 200,
+ "latencyMs": 2547,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "tid",
+    "disease",
+    "diseaseLabel",
+    "kind",
+    "val",
+    "valLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87719492"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87775025"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mRNA-1273 vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q95042269"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "AZD1222"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q96695265"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ad5-nCoV"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q96695266"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "INO-4800"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154000"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ZyCoV-D"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154228"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "GX-19"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154230"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "BBIBP-CorV"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154232"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Institute of Medical Biology COVID-19 vaccine candidate"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154233"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "CoronaVac"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154235"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "NVX-CoV2373"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154236"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Anhui Zhifei Longcom Biopharmaceutical COVID-19 vaccine candidate"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154237"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVAX-19"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154238"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "SCB-2019"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154239"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "zorecimeran"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154240"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Pfizer–BioNTech COVID-19 vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154241"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "LNP-nCoVsaRNA"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154242"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Arcov"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97154243"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Medicago Inc. COVID-19 vaccine candidate"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98270627"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gam-COVID-Vac"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98652743"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "AG0301-COVID19"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98655215"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ad26.COV2.S"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98703813"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Covaxin / BBV152"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98709202"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Finlay-FR-1"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98710728"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "University of Queensland COVID-19 vaccine candidate"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98713328"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lunar-COV19"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98945351"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "GRAd-COV2"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98947046"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "EpiVacCorona"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q98947639"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "AdimrSC-2f"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q99518269"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "QazCovid-in"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q99518966"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "V591"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100158012"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sanofi/GSK SARS-CoV-2 subunit vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100158046"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "UB-612"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100158616"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "RBD SARS-CoV-2 HBsAg VLP"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100532641"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "Q100532641"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100694835"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "BriLife"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q101246544"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "bacTRL-Spike"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q101246625"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "hAd5-S-Fusion+N-ETSD"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q101246699"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "VXA-CoV2-1"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q101251575"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "MVC COVID-19 Vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q104005526"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "Q104005526"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q105047585"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "SOBERANA 02"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q105217191"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVIran Barekat"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q105597762"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "CoviVac"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106204649"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "CoviVac"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106247790"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Versamune-CoV-2FC"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106309712"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "BBV154"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106350062"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Corbevax"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106390652"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Abdala"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106405764"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "VBI-2902"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106488871"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Walvax COVID-19 vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106514790"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Chinese Academy of Medical Sciences COVID-19 vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106514993"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "AG0302-COVID‑19"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106522065"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "DelNS1-2019-nCoV-RBD-OPT"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106577609"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mambisa"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106672009"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "V-01"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106725976"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Razi Cov Pars"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q106729556"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sputnik Light"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q107366045"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "FAKHRAVAC"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q107860980"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ARCT-154"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q107864269"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVAX-19"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108044254"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "SKYCovione"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108377383"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "IVX-411"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108471697"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ABNCoV2"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108541932"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "202-CoV"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108542111"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Noora"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108688597"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Soberana Plus"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q110263526"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mRNA-1283"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q110291641"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sinopharm CNBG COVID-19 vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112790595"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mRNA-1273.214 vaccine"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q124341960"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ArVac Cecilia Grierson"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q129629284"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mRNA-1083"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131302349"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "vaccine"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kostaive"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q18975243"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q11986959"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "coronavirus disease"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "airborne transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q871752"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "droplet infection"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q11986959"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "airborne transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15304504"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "direct transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15304512"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "contact transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21925570"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "eye infection"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q88103997"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "route"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "fomite transmission"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "val": {
+      "type": "literal",
+      "value": "U07.1"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "icd10cm"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "U07.1"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q18975243"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "coronavirus disease"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q81068910"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q83873577"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in the United States"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q84263196"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q86886544"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Norway"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87070975"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Israel"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87406428"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in the Americas"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87452683"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Basque Country"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87587763"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Peru"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87652010"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Venezuela"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87742107"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Georgia"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87743878"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in North Carolina"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q87746028"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in Arizona"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q88208091"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Galicia"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q92512996"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "COVID-19 pandemic in Guayana Esequiba"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q93629491"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "pediatric multisystem inflammatory syndrome"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q94278105"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in Baltimore County, Maryland"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q94278114"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in Caroline County, Maryland"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q94278721"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2020 COVID-19 pandemic in Howard County, Maryland"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q101235614"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "SARS-CoV-2 Infection"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "2697049"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q110391577"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Flurona"
+     }
+    }
+   ]
+  }
+ }
+}

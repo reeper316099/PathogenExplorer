@@ -1,0 +1,109 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/toxoplasma/dataset_report",
+ "recordedAt": "2026-12-01T01:50:11.736277Z",
+ "status": 200,
+ "latencyMs": 456,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 5810,
+     "rank": "GENUS",
+     "current_scientific_name": {
+      "name": "Toxoplasma",
+      "authority": "Nicolle and Manceaux, 1909"
+     },
+     "group_name": "apicomplexans",
+     "classification": {
+      "phylum": {
+       "name": "Apicomplexa",
+       "id": 5794
+      },
+      "class": {
+       "name": "Conoidasida",
+       "id": 1280412
+      },
+      "order": {
+       "name": "Eucoccidiorida",
+       "id": 75739
+      },
+      "family": {
+       "name": "Sarcocystidae",
+       "id": 5809
+      },
+      "genus": {
+       "name": "Toxoplasma",
+       "id": 5810
+      },
+      "domain": {
+       "name": "Eukaryota",
+       "id": 2759
+      }
+     },
+     "parents": [
+      1,
+      131567,
+      2759,
+      2698737,
+      33630,
+      5794,
+      1280412,
+      5796,
+      75739,
+      423054,
+      5809
+     ],
+     "children": [
+      2634203,
+      5811
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 30
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 8925
+      },
+      {
+       "type": "COUNT_TYPE_tRNA",
+       "count": 183
+      },
+      {
+       "type": "COUNT_TYPE_rRNA",
+       "count": 424
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 8318
+      }
+     ],
+     "genomic_moltype": "dsDNA",
+     "current_scientific_name_is_formal": true,
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      },
+      "mitochondrial": {
+       "id": 4,
+       "name": "Mold Mitochondrial; Protozoan Mitochondrial; Coelenterate Mitochondrial; Mycoplasma; Spiroplasma"
+      },
+      "plastid": {
+       "id": 4,
+       "name": "Mold Mitochondrial; Protozoan Mitochondrial; Coelenterate Mitochondrial; Mycoplasma; Spiroplasma"
+      }
+     }
+    },
+    "query": [
+     "toxoplasma"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

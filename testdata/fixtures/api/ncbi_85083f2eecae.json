@@ -1,0 +1,26 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/strep/dataset_report",
+ "recordedAt": "2026-12-01T01:50:09.700222Z",
+ "status": 200,
+ "latencyMs": 118,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "query": [
+     "strep"
+    ],
+    "errors": [
+     {
+      "reason": "The taxonomy name you specified (strep) is not a recognized NCBI Taxonomy name.",
+      "invalid_identifiers": [
+       "strep"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

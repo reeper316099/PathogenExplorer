@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Dientamoeba_fragilis",
+ "recordedAt": "2026-12-01T01:50:01.564598Z",
+ "status": 200,
+ "latencyMs": 48,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Dientamoeba",
+  "displaytitle": "\u003ci\u003eDientamoeba\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q21587937",
+  "titles": {
+   "canonical": "Dientamoeba",
+   "normalized": "Dientamoeba",
+   "display": "\u003ci\u003eDientamoeba\u003c/i\u003e"
+  },
+  "pageid": 30873042,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Dientamoeba_fragilis_%283027773918%29.jpg/330px-Dientamoeba_fragilis_%283027773918%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 224
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dientamoeba_fragilis_%283027773918%29.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 640,
+   "height": 434
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1380508287",
+  "tid": "7127649c-c918-11f1-8a21-088a41699dde",
+  "timestamp": "2026-10-16T04:17:04Z",
+  "description": "Parasite of humans, pigs and gorillas",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Dientamoeba",
+    "revisions": "https://en.wikipedia.org/wiki/Dientamoeba?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Dientamoeba?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Dientamoeba"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Dientamoeba",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Dientamoeba",
+    "edit": "https://en.wikipedia.org/wiki/Dientamoeba?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Dientamoeba"
+   }
+  },
+  "extract": "Dientamoeba fragilis is a species of single-celled excavates found in the gastrointestinal tract of some humans, pigs and gorillas. It is the only species in the genus Dientamoeba. It causes gastrointestinal upset in some people, but not in others. It is an important cause of traveller's diarrhoea, chronic diarrhoea, fatigue and, in children, failure to thrive. Despite this, its role as a \"commensal, pathobiont, or pathogen\" is still debated. D. fragilis is one of the smaller parasites that are able to live in the human intestine. Dientamoeba fragilis cells are able to survive and move in fresh feces but are sensitive to aerobic environments. They dissociate when in contact or placed in saline, tap water or distilled water.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eDientamoeba fragilis\u003c/b\u003e\u003c/i\u003e is a species of single-celled excavates found in the gastrointestinal tract of some humans, pigs and gorillas. It is the only species in the genus \u003ci\u003e\u003cb\u003eDientamoeba\u003c/b\u003e\u003c/i\u003e. It causes gastrointestinal upset in some people, but not in others. It is an important cause of traveller's diarrhoea, chronic diarrhoea, fatigue and, in children, failure to thrive. Despite this, its role as a \"commensal, pathobiont, or pathogen\" is still debated. \u003ci\u003eD. fragilis\u003c/i\u003e is one of the smaller parasites that are able to live in the human intestine. \u003ci\u003eDientamoeba fragilis\u003c/i\u003e cells are able to survive and move in fresh feces but are sensitive to aerobic environments. They dissociate when in contact or placed in saline, tap water or distilled water.\u003c/p\u003e"
+ }
+}

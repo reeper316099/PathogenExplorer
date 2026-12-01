@@ -1,0 +1,140 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/staphylococus%20aureus",
+ "recordedAt": "2026-12-01T01:50:11.526369Z",
+ "status": 200,
+ "latencyMs": 207,
+ "live": true,
+ "body": {
+  "sci_name_and_ids": [
+   {
+    "sci_name": "Oreochromis aureus",
+    "tax_id": "47969",
+    "matched_term": "Oreochromis aureus",
+    "rank": "SPECIES",
+    "group_name": "ray-finned fishes"
+   },
+   {
+    "sci_name": "Canis aureus",
+    "tax_id": "68724",
+    "common_name": "golden jackal",
+    "matched_term": "Canis aureus",
+    "rank": "SPECIES",
+    "group_name": "carnivores"
+   },
+   {
+    "sci_name": "Streptomyces aureus",
+    "tax_id": "193461",
+    "matched_term": "Streptomyces aureus",
+    "rank": "SPECIES",
+    "group_name": "high G+C Gram-positive bacteria"
+   },
+   {
+    "sci_name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+    "tax_id": "93061",
+    "matched_term": "Staphylococcus aureus NCTC 8325",
+    "rank": "STRAIN",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Teinopalpus aureus",
+    "tax_id": "202796",
+    "common_name": "golden kaiserihind",
+    "matched_term": "Teinopalpus aureus",
+    "rank": "SPECIES",
+    "group_name": "butterflies"
+   },
+   {
+    "sci_name": "Chrysochir aurea",
+    "tax_id": "3353606",
+    "common_name": "Reeve's croaker",
+    "matched_term": "Chrysochir aureus",
+    "rank": "SPECIES",
+    "group_name": "ray-finned fishes"
+   },
+   {
+    "sci_name": "Glossogobius aureus",
+    "tax_id": "443695",
+    "common_name": "golden tank goby",
+    "matched_term": "Glossogobius aureus",
+    "rank": "SPECIES",
+    "group_name": "ray-finned fishes"
+   },
+   {
+    "sci_name": "Cricetulus griseus",
+    "tax_id": "10029",
+    "common_name": "Chinese hamster",
+    "matched_term": "Cricetulus aureus",
+    "rank": "SPECIES",
+    "group_name": "rodents"
+   },
+   {
+    "sci_name": "Oreochromis niloticus x Oreochromis aureus",
+    "tax_id": "1569704",
+    "matched_term": "Oreochromis niloticus x Oreochromis aureus",
+    "rank": "SPECIES",
+    "group_name": "ray-finned fishes"
+   },
+   {
+    "sci_name": "Staphylococcus aureus bacteriophage Sb-1",
+    "tax_id": "1007127",
+    "matched_term": "Staphylococcus aureus bacteriophage Sb-1",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Epipremnum aureum",
+    "tax_id": "78380",
+    "matched_term": "Scindapsus aureus",
+    "rank": "SPECIES",
+    "group_name": "monocots"
+   },
+   {
+    "sci_name": "Canis lupaster",
+    "tax_id": "1707807",
+    "common_name": "African golden wolf",
+    "matched_term": "Canis aureus anthus",
+    "rank": "SPECIES",
+    "group_name": "carnivores"
+   },
+   {
+    "sci_name": "Staphylococcus phage UPMK_2",
+    "tax_id": "2029631",
+    "matched_term": "Staphylococcus aureus phage UPMK_2",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Staphylococcus phage P68",
+    "tax_id": "204090",
+    "matched_term": "Staphylococcus aureus phage P68",
+    "rank": "SPECIES",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Eulalia aurea (in: monocots)",
+    "tax_id": "167339",
+    "matched_term": "Andropogon aureus",
+    "rank": "SPECIES",
+    "group_name": "monocots"
+   },
+   {
+    "sci_name": "Staphylococcus phage IME-SA119",
+    "tax_id": "1673874",
+    "matched_term": "Staphylococcus aureus phage IME-SA119",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Staphylococcus phage phi2958PVL",
+    "tax_id": "430796",
+    "matched_term": "Staphylococcus aureus bacteriophage phi2958PVL",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Staphylococcus phage phiBU01",
+    "tax_id": "1519999",
+    "matched_term": "Staphylococcus aureus phage phiBU01",
+    "group_name": "viruses"
+   }
+  ]
+ }
+}

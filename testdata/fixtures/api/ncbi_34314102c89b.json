@@ -1,0 +1,12 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/11676/dataset_report?filters.assembly_level=contig\u0026page_size=1\u0026returned_content=ASSM_ACC",
+ "recordedAt": "2026-12-01T01:49:17.84016Z",
+ "status": 200,
+ "latencyMs": 343,
+ "live": true,
+ "body": {
+  "content_type": "ASSM_ACC"
+ }
+}

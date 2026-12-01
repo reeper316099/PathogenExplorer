@@ -1,0 +1,379 @@
+{
+ "source": "wikidata",
+ "method": "POST",
+ "url": "https://query.wikidata.org/sparql",
+ "requestBody": "query=SELECT+%3Ftid+%3Fdisease+%3FdiseaseLabel+%3Fkind+%3Fval+%3FvalLabel+WHERE+%7B%0A++VALUES+%3Ftid+%7B+%221279%22+%221280%22+%7D%0A++%3Fitem+wdt%3AP685+%3Ftid+.%0A++%3Fdisease+wdt%3AP828+%3Fitem+.%0A++%7B+BIND%28%22disease%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP4229+%3Fval+.+BIND%28%22icd10cm%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP927+%3Fval+.+BIND%28%22site%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fdisease+wdt%3AP1060+%3Fval+.+BIND%28%22route%22+AS+%3Fkind%29+%7D%0A++UNION+%7B+%3Fval+wdt%3AP1924+%3Fdisease+.+BIND%28%22vaccine%22+AS+%3Fkind%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D%0A%7D%0ALIMIT+2000",
+ "recordedAt": "2026-12-01T01:48:55.158568Z",
+ "status": 200,
+ "latencyMs": 1698,
+ "live": true,
+ "body": {
+  "head": {
+   "vars": [
+    "tid",
+    "disease",
+    "diseaseLabel",
+    "kind",
+    "val",
+    "valLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28971"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "impetigo"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202173"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "hordeolum"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q574891"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "antibiotic-associated diarrhea"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q616449"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Fournier gangrene"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1128440"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "toxic shock syndrome"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q11663796"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "furuncle of face"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q55009627"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Staphylococcus aureus ecthyma"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1279"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q638344"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "bumblefoot"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1279"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q109466005"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "purulent meningitis"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1279"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130272720"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "disease"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "staphylococcosis"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1279"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q109466005"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "site"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "purulent meningitis"
+     },
+     "val": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q268930"
+     },
+     "valLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "meninges"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28971"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "icd10cm"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "impetigo"
+     },
+     "val": {
+      "type": "literal",
+      "value": "L01"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "L01"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28971"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "icd10cm"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "impetigo"
+     },
+     "val": {
+      "type": "literal",
+      "value": "L01.0"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "L01.0"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28971"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "icd10cm"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "impetigo"
+     },
+     "val": {
+      "type": "literal",
+      "value": "L01.00"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "L01.00"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202173"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "icd10cm"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "hordeolum"
+     },
+     "val": {
+      "type": "literal",
+      "value": "H00.01"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "H00.01"
+     }
+    },
+    {
+     "tid": {
+      "type": "literal",
+      "value": "1280"
+     },
+     "disease": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1128440"
+     },
+     "kind": {
+      "type": "literal",
+      "value": "icd10cm"
+     },
+     "diseaseLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "toxic shock syndrome"
+     },
+     "val": {
+      "type": "literal",
+      "value": "A48.3"
+     },
+     "valLabel": {
+      "type": "literal",
+      "value": "A48.3"
+     }
+    }
+   ]
+  }
+ }
+}

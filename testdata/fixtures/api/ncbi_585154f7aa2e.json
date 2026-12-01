@@ -1,0 +1,26 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/3/dataset_report",
+ "recordedAt": "2026-12-01T01:50:12.968578Z",
+ "status": 200,
+ "latencyMs": 127,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "query": [
+     "3"
+    ],
+    "errors": [
+     {
+      "reason": "The taxonomy name you specified (3) is not a recognized NCBI Taxonomy name.",
+      "invalid_identifiers": [
+       "3"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

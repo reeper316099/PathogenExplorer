@@ -1,0 +1,108 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/6252/dataset_report",
+ "recordedAt": "2026-12-01T01:49:47.684944Z",
+ "status": 200,
+ "latencyMs": 248,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 6252,
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Ascaris lumbricoides",
+      "authority": "Linnaeus, 1758"
+     },
+     "curator_common_name": "common roundworm",
+     "group_name": "nematodes",
+     "classification": {
+      "kingdom": {
+       "name": "Metazoa",
+       "id": 33208
+      },
+      "phylum": {
+       "name": "Nematoda",
+       "id": 6231
+      },
+      "class": {
+       "name": "Chromadorea",
+       "id": 119089
+      },
+      "order": {
+       "name": "Rhabditida",
+       "id": 6236
+      },
+      "family": {
+       "name": "Ascarididae",
+       "id": 6250
+      },
+      "genus": {
+       "name": "Ascaris",
+       "id": 6251
+      },
+      "species": {
+       "name": "Ascaris lumbricoides",
+       "id": 6252
+      },
+      "domain": {
+       "name": "Eukaryota",
+       "id": 2759
+      }
+     },
+     "parents": [
+      1,
+      131567,
+      2759,
+      33154,
+      33208,
+      6072,
+      33213,
+      33317,
+      1206794,
+      6231,
+      119089,
+      6236,
+      6274,
+      6249,
+      33256,
+      6250,
+      6251
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 2
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 12
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 12
+      }
+     ],
+     "genomic_moltype": "dsDNA",
+     "current_scientific_name_is_formal": true,
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      },
+      "mitochondrial": {
+       "id": 5,
+       "name": "Invertebrate Mitochondrial"
+      }
+     }
+    },
+    "query": [
+     "6252"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Mycobacterium_tuberculosis",
+ "recordedAt": "2026-12-01T01:49:03.487475Z",
+ "status": 200,
+ "latencyMs": 40,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Mycobacterium tuberculosis",
+  "displaytitle": "\u003ci\u003eMycobacterium tuberculosis\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q130971",
+  "titles": {
+   "canonical": "Mycobacterium_tuberculosis",
+   "normalized": "Mycobacterium tuberculosis",
+   "display": "\u003ci\u003eMycobacterium tuberculosis\u003c/i\u003e"
+  },
+  "pageid": 392019,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/TB_Culture.jpg/330px-TB_Culture.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 220
+  },
+  "originalimage": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/TB_Culture.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail_unscaled",
+   "width": 700,
+   "height": 466
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1388714355",
+  "tid": "c3e57ee8-ec1d-11f1-9ce7-0f6f6bf2002a",
+  "timestamp": "2026-11-29T17:53:21Z",
+  "description": "Bacterium that causes tuberculosis",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Mycobacterium_tuberculosis",
+    "revisions": "https://en.wikipedia.org/wiki/Mycobacterium_tuberculosis?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Mycobacterium_tuberculosis?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Mycobacterium_tuberculosis"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Mycobacterium_tuberculosis",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Mycobacterium_tuberculosis",
+    "edit": "https://en.wikipedia.org/wiki/Mycobacterium_tuberculosis?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Mycobacterium_tuberculosis"
+   }
+  },
+  "extract": "Mycobacterium tuberculosis, also known as Koch's bacillus, is a species of pathogenic bacteria in the family Mycobacteriaceae and the causative agent of tuberculosis.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eMycobacterium tuberculosis\u003c/b\u003e\u003c/i\u003e, also known as \u003cb\u003eKoch's bacillus\u003c/b\u003e, is a species of pathogenic bacteria in the family Mycobacteriaceae and the causative agent of tuberculosis.\u003c/p\u003e"
+ }
+}

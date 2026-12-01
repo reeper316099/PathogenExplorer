@@ -1,29 +1,8 @@
 {
- "schemaVersion": 1,
- "generatedAt": "2026-11-30",
- "generator": "tools/buildseed (Phase 1 prototype: scratch/seed/verify.py)",
+ "schemaVersion": 2,
+ "generatedAt": "2026-12-01",
+ "generator": "go run ./tools/buildseed",
  "lists": {
-  "who-bppl-2024": {
-   "title": "WHO Bacterial Priority Pathogens List, 2024",
-   "publisher": "World Health Organization",
-   "year": 2024,
-   "url": "https://www.who.int/publications/i/item/9789240093461",
-   "citation": "WHO bacterial priority pathogens list, 2024. Geneva: World Health Organization; 2024. Licence: CC BY-NC-SA 3.0 IGO."
-  },
-  "who-fppl-2022": {
-   "title": "WHO Fungal Priority Pathogens List, 2022",
-   "publisher": "World Health Organization",
-   "year": 2022,
-   "url": "https://www.who.int/publications/i/item/9789240060241",
-   "citation": "WHO fungal priority pathogens list to guide research, development and public health action. Geneva: World Health Organization; 2022. Licence: CC BY-NC-SA 3.0 IGO."
-  },
-  "who-epidemic-2024": {
-   "title": "WHO Pathogens Prioritization for Epidemic and Pandemic Research Preparedness, 2024 (Table 1)",
-   "publisher": "World Health Organization",
-   "year": 2024,
-   "url": "https://www.who.int/publications/m/item/pathogens-prioritization-a-scientific-framework-for-epidemic-and-pandemic-research-preparedness",
-   "citation": "Pathogens prioritization: a scientific framework for epidemic and pandemic research preparedness. Geneva: World Health Organization; 2024."
-  },
   "cdc-ar-threats-2026": {
    "title": "CDC Antimicrobial Resistance Threats Report, 2026 update",
    "publisher": "U.S. Centers for Disease Control and Prevention",
@@ -38,12 +17,33 @@
    "url": "https://ndc.services.cdc.gov/search-results-year/",
    "citation": "CDC National Notifiable Diseases Surveillance System. 2026 National Notifiable Conditions."
   },
+  "who-bppl-2024": {
+   "title": "WHO Bacterial Priority Pathogens List, 2024",
+   "publisher": "World Health Organization",
+   "year": 2024,
+   "url": "https://www.who.int/publications/i/item/9789240093461",
+   "citation": "WHO bacterial priority pathogens list, 2024. Geneva: World Health Organization; 2024. Licence: CC BY-NC-SA 3.0 IGO."
+  },
+  "who-epidemic-2024": {
+   "title": "WHO Pathogens Prioritization for Epidemic and Pandemic Research Preparedness, 2024 (Table 1)",
+   "publisher": "World Health Organization",
+   "year": 2024,
+   "url": "https://www.who.int/publications/m/item/pathogens-prioritization-a-scientific-framework-for-epidemic-and-pandemic-research-preparedness",
+   "citation": "Pathogens prioritization: a scientific framework for epidemic and pandemic research preparedness. Geneva: World Health Organization; 2024."
+  },
+  "who-fppl-2022": {
+   "title": "WHO Fungal Priority Pathogens List, 2022",
+   "publisher": "World Health Organization",
+   "year": 2022,
+   "url": "https://www.who.int/publications/i/item/9789240060241",
+   "citation": "WHO fungal priority pathogens list to guide research, development and public health action. Geneva: World Health Organization; 2022. Licence: CC BY-NC-SA 3.0 IGO."
+  },
   "who-ntd": {
    "title": "WHO list of neglected tropical diseases",
    "publisher": "World Health Organization",
    "year": 2026,
    "url": "https://www.who.int/news-room/questions-and-answers/item/neglected-tropical-diseases",
-   "citation": "World Health Organization. Neglected tropical diseases (Q&A), accessed 2026-11-30."
+   "citation": "World Health Organization. Neglected tropical diseases (Q\u0026A), accessed 2026-11-30."
   }
  },
  "entries": [
@@ -52,6 +52,8 @@
    "scientificName": "Acinetobacter",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-ar-threats-2026",
@@ -65,6 +67,12 @@
    "scientificName": "Acinetobacter baumannii",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Bacterium anitratum",
+    "Acinetobacter genomosp. 2",
+    "Acinetobacter genomospecies 2"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -78,6 +86,8 @@
    "scientificName": "Alphainfluenzavirus influenzae",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -91,6 +101,8 @@
    "scientificName": "Alphavirus chikungunya",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -104,6 +116,8 @@
    "scientificName": "Alphavirus venezuelan",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -117,6 +131,19 @@
    "scientificName": "Anaplasma phagocytophilum",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Cytoecetes phagocytophila",
+    "Ehrlichia sp. 'HGE agent'",
+    "Anaplasma phagocytophila",
+    "human granulocytic Ehrlichia",
+    "Rickettsia phagocytophila ovis",
+    "HGE agent",
+    "Ehrlichia equi",
+    "Cytoecetes bovis"
+   ],
+   "commonNames": [
+    "agent of human granulocytic ehrlichiosis"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -130,6 +157,8 @@
    "scientificName": "Ancylostoma duodenale",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -147,6 +176,10 @@
    "scientificName": "Ascaris lumbricoides",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [
+    "common roundworm"
+   ],
    "lists": [
     {
      "listId": "who-ntd",
@@ -164,6 +197,12 @@
    "scientificName": "Aspergillus fumigatus",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Sartorya fumigata",
+    "Aspergillus neoellipticus",
+    "Neosartorya fumigata"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -182,6 +221,8 @@
    "scientificName": "Babesia",
    "rank": "genus",
    "group": "protozoan",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -199,6 +240,14 @@
    "scientificName": "Bacillus anthracis",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Bacteridium anthracis",
+    "Bacillus cereus var. anthracis",
+    "Bacillus cereus variety anthracis\"  non \"Bacillus cereus var. anthracis\" (Cohn 1872) Smith et al. 1946"
+   ],
+   "commonNames": [
+    "anthrax bacterium"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -216,6 +265,12 @@
    "scientificName": "Bandavirus dabieense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [
+    "Dabie bandavirus"
+   ],
+   "commonNames": [
+    "SFTSV"
+   ],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -229,6 +284,13 @@
    "scientificName": "Bordetella pertussis",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Haemophilus pertussis",
+    "Hemophilus pertussis",
+    "Microbe de la coqueluche",
+    "Bacterium tussis-convulsivae"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-ar-threats-2026",
@@ -242,6 +304,12 @@
    "scientificName": "Borreliella burgdorferi",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Borreliella burgdorferi"
+   ],
+   "commonNames": [
+    "Lyme disease spirochete"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -259,6 +327,8 @@
    "scientificName": "Brucella",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -276,6 +346,10 @@
    "scientificName": "Brugia malayi",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [
+    "agent of lymphatic filariasis"
+   ],
    "lists": [
     {
      "listId": "who-ntd",
@@ -293,6 +367,14 @@
    "scientificName": "Burkholderia pseudomallei",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Malleomyces pseudomallei",
+    "Pseudomonas pseudomallei",
+    "Loefflerella pseudomallei",
+    "Bacillus pseudomallei",
+    "Bacterium whitmori"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -310,6 +392,11 @@
    "scientificName": "Campylobacter",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [
+    "Campylobacter",
+    "Campylobacter"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-ar-threats-2026",
@@ -332,6 +419,10 @@
    "scientificName": "Candida",
    "rank": "genus",
    "group": "fungus",
+   "synonyms": [
+    "Torulopsis"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-ar-threats-2026",
@@ -345,6 +436,19 @@
    "scientificName": "Candida albicans",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Dematium albicans",
+    "Monilia albicans",
+    "Myceloblastanon albicans",
+    "Mycotorula albicans",
+    "Parasaccharomyces albicans",
+    "Procandida albicans",
+    "Saccharomyces albicans",
+    "Syringospora albicans",
+    "Candida stellatoidea",
+    "Endomyces albicans"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -358,6 +462,17 @@
    "scientificName": "Candida tropicalis",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Atelosaccharomyces tropicalis",
+    "Monilia tropicalis",
+    "Castellania tropicalis",
+    "Endomyces tropicalis",
+    "Mycotorula tropicalis",
+    "Procandida tropicalis",
+    "Candida albicans var. tropicalis",
+    "Myceloblastanon tropicale"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -371,6 +486,10 @@
    "scientificName": "Candidozyma auris",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Candida auris"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -392,8 +511,10 @@
   {
    "taxId": 37124,
    "scientificName": "Chikungunya virus",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -416,6 +537,12 @@
    "scientificName": "Chlamydia trachomatis",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Rickettsia trachomatis",
+    "Chlamydozoon trachomatis",
+    "Rickettsia trachomae"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -438,6 +565,11 @@
    "scientificName": "Clostridioides difficile",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Peptoclostridium difficile",
+    "Clostridium difficile"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-ar-threats-2026",
@@ -451,6 +583,14 @@
    "scientificName": "Clostridium botulinum",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Ermengemillus botulinus",
+    "Botulobacillus botulinus",
+    "Clostridium botulinum subsp. botulinum",
+    "Pacinia putrifica",
+    "Clostridium putrificum"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -468,6 +608,10 @@
    "scientificName": "Clostridium tetani",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Bacillus tetani"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -485,6 +629,8 @@
    "scientificName": "Coccidioides",
    "rank": "genus",
    "group": "fungus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -507,6 +653,16 @@
    "scientificName": "Corynebacterium diphtheriae",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Bacillus diphtheriae",
+    "Bacterium diphtheriae",
+    "Mycobacterium diphtheriae",
+    "Corynebacterium diphtheriae",
+    "Pacinia loeffleri",
+    "Microsporon diphtheriticum",
+    "Microsporon diphthericum"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -524,6 +680,11 @@
    "scientificName": "Coxiella burnetii",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Coxiella burneti",
+    "Rickettsia diaporica"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -541,6 +702,11 @@
    "scientificName": "Cronobacter",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [
+    "Cronobacter",
+    "Cronobacter"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -554,6 +720,11 @@
    "scientificName": "Cryptococcus gattii",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Cryptococcus gattii var. gattii",
+    "Cryptococcus neoformans var. shanghaiensis (nom. inval.)"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -567,6 +738,18 @@
    "scientificName": "Cryptococcus neoformans",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Blastomyces neoformans",
+    "Debaryomyces neoformans",
+    "Lipomyces neoformans",
+    "Torula neoformans",
+    "Torulopsis neoformans",
+    "Filobasidiella neoformans",
+    "Cryptococcus neoformans var. grubii"
+   ],
+   "commonNames": [
+    "Cryptococcus neoformans serotype A"
+   ],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -580,6 +763,8 @@
    "scientificName": "Cryptosporidium",
    "rank": "genus",
    "group": "protozoan",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -597,6 +782,8 @@
    "scientificName": "Cyclospora cayetanensis",
    "rank": "species",
    "group": "protozoan",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -614,6 +801,12 @@
    "scientificName": "Dracunculus medinensis",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [
+    "Guinea worm",
+    "Guinea worm disease nematode",
+    "dracunculiasis worm"
+   ],
    "lists": [
     {
      "listId": "who-ntd",
@@ -629,8 +822,10 @@
   {
    "taxId": 11021,
    "scientificName": "Eastern equine encephalitis virus",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -644,6 +839,17 @@
    "scientificName": "Echinococcus granulosus",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [
+    "Echinococcus granulosus sensu stricto",
+    "Echinococcus granulosus s. s.",
+    "Echinococcus granulosus sheep strain",
+    "Echinococcus granulosus buffalo strain",
+    "Echinococcus granulosus G1 strain",
+    "Echinococcus granulosus G2 strain",
+    "Echinococcus granulosus G3 strain",
+    "Echinococcus granulosus Tasmanian sheep strain"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -661,6 +867,8 @@
    "scientificName": "Echinococcus multilocularis",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -678,6 +886,8 @@
    "scientificName": "Ehrlichia chaffeensis",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -691,6 +901,8 @@
    "scientificName": "Ehrlichia ewingii",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -704,6 +916,12 @@
    "scientificName": "Enterobacterales",
    "rank": "order",
    "group": "bacteria",
+   "synonyms": [
+    "Enterobacteriales",
+    "Enterobacteriaceae group",
+    "Enterobacteriaceae and related endosymbionts"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -727,6 +945,10 @@
    "scientificName": "Enterococcus",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [
+    "Enterococcus"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-ar-threats-2026",
@@ -740,6 +962,8 @@
    "scientificName": "Enterococcus faecium",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -753,6 +977,8 @@
    "scientificName": "Enterovirus alphacoxsackie",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -766,6 +992,8 @@
    "scientificName": "Enterovirus coxsackiepol",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -788,6 +1016,8 @@
    "scientificName": "Enterovirus deconjuncti",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -805,6 +1035,15 @@
    "scientificName": "Escherichia coli",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Enterococcus coli",
+    "Bacterium coli",
+    "Bacillus coli",
+    "Bacterium coli commune"
+   ],
+   "commonNames": [
+    "E. coli"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -818,6 +1057,13 @@
    "scientificName": "Francisella tularensis",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Brucella tularensis",
+    "Pasteurella tularensis",
+    "Bacterium tularense",
+    "Francisella tularense"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -835,6 +1081,21 @@
    "scientificName": "Fusarium",
    "rank": "genus",
    "group": "fungus",
+   "synonyms": [
+    "Cyanonectria",
+    "Rectifusarium",
+    "Geejayessia",
+    "Bisifusarium",
+    "Luteonectria",
+    "Nothofusarium",
+    "Setofusarium",
+    "Fusisporium",
+    "Albonectria",
+    "Gibberella",
+    "Haematonectria",
+    "Neocosmospora"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -848,6 +1109,11 @@
    "scientificName": "Giardia duodenalis",
    "rank": "species",
    "group": "protozoan",
+   "synonyms": [
+    "Giardia intestinalis",
+    "Giardia lamblia"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -865,6 +1131,14 @@
    "scientificName": "Haemophilus influenzae",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Mycobacterium influenzae",
+    "Bacterium influenzae",
+    "Influenza-bacillus",
+    "Haemophilus meningitidis",
+    "Coccobacillus pfeifferi"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -888,6 +1162,8 @@
    "scientificName": "Henipavirus nipahense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -901,6 +1177,8 @@
    "scientificName": "Hepatovirus ahepa",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -918,6 +1196,10 @@
    "scientificName": "Histoplasma",
    "rank": "genus",
    "group": "fungus",
+   "synonyms": [
+    "Emmonsiella"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -929,8 +1211,14 @@
   {
    "taxId": 10335,
    "scientificName": "Human alphaherpesvirus 3",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [
+    "Varicella-zoster virus",
+    "HHV-3",
+    "VZV"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -946,8 +1234,18 @@
   {
    "taxId": 11676,
    "scientificName": "Human immunodeficiency virus 1",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [
+    "human immunodeficiency virus type 1 HIV-1",
+    "Human immunodeficiency virus type 1"
+   ],
+   "commonNames": [
+    "HIV-1",
+    "HIV",
+    "LAV-1",
+    "HIV1"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -963,8 +1261,12 @@
   {
    "taxId": 11320,
    "scientificName": "Influenza A virus",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [
+    "FLUAV"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -978,6 +1280,14 @@
    "scientificName": "Klebsiella pneumoniae",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Hyalococcus pneumoniae",
+    "Bacillus pneumoniae",
+    "Bacterium pneumoniae crouposae",
+    "'Klebsiella aerogenes' (Kruse) Taylor et al. 1956",
+    "Klebsiella pneumoniae aerogenes"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -991,6 +1301,11 @@
    "scientificName": "Legionella",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [
+    "Legionella",
+    "Sarcobium"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1008,6 +1323,8 @@
    "scientificName": "Leishmania",
    "rank": "genus",
    "group": "protozoan",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -1025,6 +1342,8 @@
    "scientificName": "Lentivirus humimdef1",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1038,6 +1357,10 @@
    "scientificName": "Leptospira",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [
+    "Leptospira"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1055,6 +1378,14 @@
    "scientificName": "Listeria monocytogenes",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Erysipelothrix monocytogenes",
+    "Listerella hepatolytica",
+    "Corynebacterium parvulum",
+    "Corynebacterium infantisepticum",
+    "Bacterium monocytogenes hominis"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1072,6 +1403,12 @@
    "scientificName": "Lodderomyces parapsilosis",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Candida parapsilosis",
+    "Mycocandida parapsilosis",
+    "Mycotorula parapsilopsis"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -1085,6 +1422,11 @@
    "scientificName": "Lomentospora prolificans",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Scedosporium prolificans",
+    "Scedosporium inflatum"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -1098,6 +1440,8 @@
    "scientificName": "Lyssavirus rabies",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1124,6 +1468,8 @@
    "scientificName": "Mamastrovirus virginiaense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1137,6 +1483,8 @@
    "scientificName": "Mammarenavirus juninense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1155,6 +1503,8 @@
    "scientificName": "Mammarenavirus lassaense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1177,6 +1527,8 @@
    "scientificName": "Mammarenavirus lujoense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1195,6 +1547,8 @@
    "scientificName": "Mammarenavirus machupoense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1208,6 +1562,8 @@
    "scientificName": "Mastadenovirus blackbeardi",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1221,6 +1577,8 @@
    "scientificName": "Merbecovirus",
    "rank": "subgenus",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1234,6 +1592,8 @@
    "scientificName": "Metapneumovirus hominis",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1247,6 +1607,10 @@
    "scientificName": "Mucorales",
    "rank": "order",
    "group": "fungus",
+   "synonyms": [],
+   "commonNames": [
+    "pin molds"
+   ],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -1260,6 +1624,10 @@
    "scientificName": "Mycobacterium leprae",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Bacillus leprae"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1286,6 +1654,13 @@
    "scientificName": "Mycobacterium tuberculosis",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Bacillus tuberculosis",
+    "Mycobacterium tuberculosis",
+    "Mycobacterium tuberculosis var. hominis",
+    "Mycobacterium tuberculosis typus humanus"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -1313,6 +1688,8 @@
    "scientificName": "Mycobacterium ulcerans",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -1330,6 +1707,8 @@
    "scientificName": "Mycoplasmoides genitalium",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-ar-threats-2026",
@@ -1343,6 +1722,11 @@
    "scientificName": "Nakaseomyces glabratus",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Torulopsis glabrata",
+    "Candida glabrata"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -1356,6 +1740,10 @@
    "scientificName": "Necator americanus",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [
+    "New World hookworm"
+   ],
    "lists": [
     {
      "listId": "who-ntd",
@@ -1373,6 +1761,15 @@
    "scientificName": "Neisseria gonorrhoeae",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Micrococcus gonorrhoeae",
+    "Merismopedia gonorrhoeae",
+    "Diplococcus gonorrhoeae",
+    "Micrococcus gonococcus",
+    "Micrococcus der gonorrhoe",
+    "Gonococcus neisseri"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -1400,6 +1797,14 @@
    "scientificName": "Neisseria meningitidis",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Micrococcus meningitidis",
+    "Diplokokkus intracellularis meningitidis",
+    "Neisseria weichselbaumii",
+    "Micrococcus meningitidis cerebrospinalis",
+    "Micrococcus intracellularis"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-ar-threats-2026",
@@ -1422,6 +1827,8 @@
    "scientificName": "Onchocerca volvulus",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -1439,6 +1846,8 @@
    "scientificName": "Orthobornavirus bornaense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1452,6 +1861,8 @@
    "scientificName": "Orthobunyavirus oropoucheense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1470,6 +1881,8 @@
    "scientificName": "Orthoebolavirus sudanense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1483,6 +1896,8 @@
    "scientificName": "Orthoebolavirus zairense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1496,6 +1911,8 @@
    "scientificName": "Orthoflavivirus denguei",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1527,6 +1944,8 @@
    "scientificName": "Orthoflavivirus encephalitidis",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1540,6 +1959,8 @@
    "scientificName": "Orthoflavivirus flavi",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1553,6 +1974,8 @@
    "scientificName": "Orthoflavivirus nilense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1566,6 +1989,8 @@
    "scientificName": "Orthoflavivirus zikaense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1584,6 +2009,8 @@
    "scientificName": "Orthohantavirus hantanense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1597,6 +2024,8 @@
    "scientificName": "Orthohantavirus sinnombreense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1610,6 +2039,10 @@
    "scientificName": "Orthohepacivirus hominis",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [
+    "HCV"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1627,6 +2060,8 @@
    "scientificName": "Orthohepadnavirus hominoidei",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1649,6 +2084,10 @@
    "scientificName": "Orthomarburgvirus marburgense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [
+    "MBG"
+   ],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1671,6 +2110,12 @@
    "scientificName": "Orthonairovirus haemorrhagiae",
    "rank": "species",
    "group": "virus",
+   "synonyms": [
+    "Crimean-Congo hemorrhagic fever virus"
+   ],
+   "commonNames": [
+    "CCHFV"
+   ],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1693,6 +2138,8 @@
    "scientificName": "Orthopicobirnavirus hominis",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1706,6 +2153,8 @@
    "scientificName": "Orthopoxvirus monkeypox",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1724,6 +2173,8 @@
    "scientificName": "Orthopoxvirus vaccinia",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1737,6 +2188,8 @@
    "scientificName": "Orthopoxvirus variola",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1759,6 +2212,8 @@
    "scientificName": "Orthoreovirus mammalis",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1772,6 +2227,8 @@
    "scientificName": "Orthorubulavirus parotitidis",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1789,6 +2246,10 @@
    "scientificName": "Paracoccidioides",
    "rank": "genus",
    "group": "fungus",
+   "synonyms": [
+    "Lacazia"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -1802,6 +2263,10 @@
    "scientificName": "Paslahepevirus balayani",
    "rank": "species",
    "group": "virus",
+   "synonyms": [
+    "Orthohepevirus A"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1815,6 +2280,8 @@
    "scientificName": "Phlebovirus riftense",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1837,6 +2304,13 @@
    "scientificName": "Pichia kudriavzevii",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [
+    "Issatchenkia orientalis",
+    "Candida krusei",
+    "'Candida glycerinogenes'",
+    "Candida acidothermophilum"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -1850,6 +2324,10 @@
    "scientificName": "Plasmodium",
    "rank": "genus",
    "group": "protozoan",
+   "synonyms": [
+    "Saurocytozoon"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1867,6 +2345,12 @@
    "scientificName": "Plasmodium falciparum",
    "rank": "species",
    "group": "protozoan",
+   "synonyms": [
+    "Plasmodium (Laverania) falciparum"
+   ],
+   "commonNames": [
+    "malaria parasite P. falciparum"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1884,6 +2368,8 @@
    "scientificName": "Pneumocystis jirovecii",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -1895,8 +2381,10 @@
   {
    "taxId": 11083,
    "scientificName": "Powassan virus",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1910,6 +2398,8 @@
    "scientificName": "Protoparvovirus carnivoran1",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1927,6 +2417,18 @@
    "scientificName": "Pseudomonas aeruginosa",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "probable synonym or variety: \"Pseudomonas polycolor\" Clara 1930",
+    "Bacillus aeruginosus",
+    "Bacterium aeruginosum",
+    "Pseudomonas aeruginosa",
+    "Pseudomonas pyocyanea",
+    "Pseudomonas polycolor",
+    "Micrococcus pyocyaneus",
+    "Bacterium pyocyaneum",
+    "Bacillus pyocyaneus"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -1945,6 +2447,8 @@
    "scientificName": "Rickettsia rickettsii",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1962,6 +2466,8 @@
    "scientificName": "Rotavirus",
    "rank": "genus",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -1975,6 +2481,10 @@
    "scientificName": "Rubivirus rubellae",
    "rank": "species",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [
+    "RuV"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -1992,6 +2502,14 @@
    "scientificName": "Salmonella enterica",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Salmonella enterica",
+    "Salmonella choleraesuis",
+    "Salmonella enterica ser. choleraesuis",
+    "Salmonella cholerae-suis",
+    "Bacillus cholerae-suis"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -2022,8 +2540,19 @@
   {
    "taxId": 90370,
    "scientificName": "Salmonella enterica subsp. enterica serovar Typhi",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "bacteria",
+   "synonyms": [
+    "Salmonella enterica serovar Typhi",
+    "Salmonella enterica serotype Typhi",
+    "Salmonella enterica ser. typhi",
+    "Salmonella choleraesuis typhi",
+    "Salmonella choleraesuis serovar Typhi",
+    "Salmonella typhi",
+    "Bacterium (subgen. Eberthella) typhi",
+    "Bacillus typhi"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -2047,6 +2576,8 @@
    "scientificName": "Sarbecovirus",
    "rank": "subgenus",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -2060,6 +2591,22 @@
    "scientificName": "Sarcoptes scabiei",
    "rank": "species",
    "group": "other",
+   "synonyms": [
+    "Sarcoptes scabiei type hominis",
+    "Sarcoptes scabiei var. hominis",
+    "Sarcoptes scabiei type wombati",
+    "Sarcoptes scabiei var. wombati",
+    "Sarcoptes scabiei type canis",
+    "Sarcoptes scabiei type chimp",
+    "Sarcoptes scabiei type wallaby",
+    "Sarcoptes scabiei type suis",
+    "Sarcoptes scabiei var. canis",
+    "Sarcoptes scabiei var. chimp",
+    "Sarcoptes scabiei var. suis",
+    "Sarcoptes scabiei var. wallaby",
+    "Sarcoptes scabiei var. nyctereutis"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -2077,6 +2624,8 @@
    "scientificName": "Scedosporium",
    "rank": "genus",
    "group": "fungus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -2090,6 +2639,8 @@
    "scientificName": "Schistosoma",
    "rank": "genus",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -2107,6 +2658,8 @@
    "scientificName": "Shigella",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -2134,6 +2687,14 @@
    "scientificName": "Shigella dysenteriae",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Shigella dysenteriae",
+    "Bacillus dysenteriae",
+    "Eberthella dysenteriae",
+    "Shigella shigae",
+    "Bacillus dysentericus"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -2145,8 +2706,10 @@
   {
    "taxId": 11080,
    "scientificName": "St. Louis encephalitis virus",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -2160,6 +2723,15 @@
    "scientificName": "Staphylococcus aureus",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Micrococcus aureus",
+    "Staphylococcus pyogenes aureus",
+    "Staphylococcus aureus",
+    "Staphylococcus pyogenes citreus",
+    "Micrococcus pyogenes",
+    "Staphylococcus aureus subsp. anaerobius"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -2183,6 +2755,10 @@
    "scientificName": "Streptococcus pneumoniae",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Diplococcus pneumoniae"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-bppl-2024",
@@ -2201,6 +2777,14 @@
    "scientificName": "Taenia solium",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [
+    "Cysticercus cellulosae",
+    "Taenia cellulosae"
+   ],
+   "commonNames": [
+    "pork tapeworm",
+    "pig tapeworm"
+   ],
    "lists": [
     {
      "listId": "who-ntd",
@@ -2218,6 +2802,8 @@
    "scientificName": "Talaromyces marneffei",
    "rank": "species",
    "group": "fungus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-fppl-2022",
@@ -2231,6 +2817,14 @@
    "scientificName": "Treponema pallidum",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Treponema pallidum",
+    "Treponema pallidum",
+    "Microspironema pallidum",
+    "Spironema pallidum",
+    "Spirillum pallidum"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -2248,6 +2842,14 @@
    "scientificName": "Treponema pallidum subsp. pertenue",
    "rank": "subspecies",
    "group": "bacteria",
+   "synonyms": [
+    "Treponema pertenue",
+    "Treponema pertenue",
+    "Treponema pallidum subsp. pertenue"
+   ],
+   "commonNames": [
+    "yaws treponeme"
+   ],
    "lists": [
     {
      "listId": "who-ntd",
@@ -2265,6 +2867,8 @@
    "scientificName": "Trichinella",
    "rank": "genus",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -2282,6 +2886,10 @@
    "scientificName": "Trichuris trichiura",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [
+    "human whipworm"
+   ],
    "lists": [
     {
      "listId": "who-ntd",
@@ -2299,6 +2907,11 @@
    "scientificName": "Trypanosoma brucei",
    "rank": "species",
    "group": "protozoan",
+   "synonyms": [
+    "Trypanosoma (Trypanozoon) brucei",
+    "Trypanosoma brucei subgroup"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -2316,6 +2929,8 @@
    "scientificName": "Trypanosoma cruzi",
    "rank": "species",
    "group": "protozoan",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-ntd",
@@ -2333,6 +2948,8 @@
    "scientificName": "Vesiculovirus",
    "rank": "genus",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -2346,6 +2963,13 @@
    "scientificName": "Vibrio",
    "rank": "genus",
    "group": "bacteria",
+   "synonyms": [
+    "Pacinia",
+    "Microspira",
+    "Beneckea",
+    "Listonella"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -2363,6 +2987,23 @@
    "scientificName": "Vibrio cholerae",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Spirillum cholerae",
+    "Liquidivibrio cholerae",
+    "Bacillus cholerae",
+    "Vibrio cholera",
+    "Vibrio comma",
+    "Vibrio cholerae-asiaticae",
+    "Spirillum cholerae-asiaticae",
+    "Pacinia cholerae-asiaticae",
+    "Kommabacillus",
+    "Bacillus cholerae-asiaticae",
+    "Bacillo virgola del Koch",
+    "Vibrio cholerae bv. albensis",
+    "Vibrio cholerae biovar albensis",
+    "Vibrio albensis"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",
@@ -2383,8 +3024,12 @@
   {
    "taxId": 11082,
    "scientificName": "West Nile virus",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [],
+   "commonNames": [
+    "WNV"
+   ],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -2396,8 +3041,12 @@
   {
    "taxId": 11039,
    "scientificName": "Western equine encephalitis virus",
-   "rank": "no_rank",
+   "rank": "no rank",
    "group": "virus",
+   "synonyms": [
+    "Western equine encephalomyelitis virus"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "cdc-nndss-2026",
@@ -2411,6 +3060,10 @@
    "scientificName": "Wuchereria bancrofti",
    "rank": "species",
    "group": "helminth",
+   "synonyms": [],
+   "commonNames": [
+    "agent of lymphatic filariasis"
+   ],
    "lists": [
     {
      "listId": "who-ntd",
@@ -2428,6 +3081,13 @@
    "scientificName": "Yersinia pestis",
    "rank": "species",
    "group": "bacteria",
+   "synonyms": [
+    "Pasteurella pestis",
+    "Pestisella pestis",
+    "Yersinia pseudotuberculosis subsp. pestis",
+    "Bacillus pestis"
+   ],
+   "commonNames": [],
    "lists": [
     {
      "listId": "who-epidemic-2024",

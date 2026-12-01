@@ -1,0 +1,151 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon_suggest/Clostridium%20difficile",
+ "recordedAt": "2026-12-01T01:50:08.90837Z",
+ "status": 200,
+ "latencyMs": 189,
+ "live": true,
+ "body": {
+  "sci_name_and_ids": [
+   {
+    "sci_name": "Clostridioides difficile",
+    "tax_id": "1496",
+    "matched_term": "Clostridium difficile",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Clostridium phage phiCD6356",
+    "tax_id": "864178",
+    "matched_term": "Clostridium difficile phage phiCD6356",
+    "rank": "SPECIES",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Clostridioides phage phiC2",
+    "tax_id": "2849703",
+    "matched_term": "Clostridium difficile phage phiC2",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "Clostridium phage phi CD119",
+    "tax_id": "2883936",
+    "matched_term": "Clostridium difficile bacteriophage phi CD119",
+    "group_name": "viruses"
+   },
+   {
+    "sci_name": "[Clostridium] symbiosum",
+    "tax_id": "1512",
+    "matched_term": "[Clostridium] symbiosum",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Paraclostridium bifermentans",
+    "tax_id": "1490",
+    "matched_term": "Clostridium bifermentans",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "[Clostridium] hylemonae",
+    "tax_id": "89153",
+    "matched_term": "[Clostridium] hylemonae",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "[Clostridium] innocuum",
+    "tax_id": "1522",
+    "matched_term": "[Clostridium] innocuum",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Thomasclavelia ramosa",
+    "tax_id": "1547",
+    "matched_term": "Clostridium ramosum",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Peptacetobacter hiranonis",
+    "tax_id": "89152",
+    "matched_term": "Clostridium hiranonis",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Paraclostridium sordellii",
+    "tax_id": "1505",
+    "matched_term": "Clostridium sordellii",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Hungatella hathewayi",
+    "tax_id": "154046",
+    "matched_term": "Clostridium hathewayi",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Flavonifractor plautii",
+    "tax_id": "292800",
+    "matched_term": "Clostridium orbiscindens",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Enterocloster lavalensis",
+    "tax_id": "460384",
+    "matched_term": "Clostridium lavalense",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Enterocloster citroniae",
+    "tax_id": "358743",
+    "matched_term": "Clostridium citroniae",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Mediterraneibacter glycyrrhizinilyticus",
+    "tax_id": "342942",
+    "matched_term": "Clostridium glycyrrhizinilyticum",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Thomasclavelia cocleata",
+    "tax_id": "69824",
+    "matched_term": "Clostridium cocleatum",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Enterocloster aldenensis",
+    "tax_id": "358742",
+    "matched_term": "Clostridium aldenense",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Acetoanaerobium sticklandii",
+    "tax_id": "1511",
+    "matched_term": "Clostridium sticklandii",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   },
+   {
+    "sci_name": "Intestinibacter bartlettii",
+    "tax_id": "261299",
+    "matched_term": "Clostridium bartlettii",
+    "rank": "SPECIES",
+    "group_name": "firmicutes"
+   }
+  ]
+ }
+}

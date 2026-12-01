@@ -1,0 +1,112 @@
+{
+ "source": "ncbi",
+ "method": "GET",
+ "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/6204/dataset_report",
+ "recordedAt": "2026-12-01T01:49:51.619215Z",
+ "status": 200,
+ "latencyMs": 271,
+ "live": true,
+ "body": {
+  "reports": [
+   {
+    "taxonomy": {
+     "tax_id": 6204,
+     "rank": "SPECIES",
+     "current_scientific_name": {
+      "name": "Taenia solium",
+      "authority": "Linnaeus, 1758"
+     },
+     "curator_common_name": "pork tapeworm",
+     "group_name": "flatworms",
+     "classification": {
+      "kingdom": {
+       "name": "Metazoa",
+       "id": 33208
+      },
+      "phylum": {
+       "name": "Platyhelminthes",
+       "id": 6157
+      },
+      "class": {
+       "name": "Cestoda",
+       "id": 6199
+      },
+      "order": {
+       "name": "Cyclophyllidea",
+       "id": 6201
+      },
+      "family": {
+       "name": "Taeniidae",
+       "id": 6208
+      },
+      "genus": {
+       "name": "Taenia",
+       "id": 6202
+      },
+      "species": {
+       "name": "Taenia solium",
+       "id": 6204
+      },
+      "domain": {
+       "name": "Eukaryota",
+       "id": 2759
+      }
+     },
+     "parents": [
+      1,
+      131567,
+      2759,
+      33154,
+      33208,
+      6072,
+      33213,
+      33317,
+      2697495,
+      1206795,
+      6157,
+      147100,
+      3695485,
+      6199,
+      6200,
+      6201,
+      6208,
+      6202
+     ],
+     "counts": [
+      {
+       "type": "COUNT_TYPE_ASSEMBLY",
+       "count": 3
+      },
+      {
+       "type": "COUNT_TYPE_GENE",
+       "count": 12
+      },
+      {
+       "type": "COUNT_TYPE_PROTEIN_CODING",
+       "count": 12
+      }
+     ],
+     "genomic_moltype": "dsDNA",
+     "current_scientific_name_is_formal": true,
+     "secondary_tax_ids": [
+      133821
+     ],
+     "genetic_code": {
+      "primary": {
+       "id": 1,
+       "name": "Standard"
+      },
+      "mitochondrial": {
+       "id": 9,
+       "name": "Echinoderm Mitochondrial; Flatworm Mitochondrial"
+      }
+     }
+    },
+    "query": [
+     "6204"
+    ]
+   }
+  ],
+  "total_count": 1
+ }
+}

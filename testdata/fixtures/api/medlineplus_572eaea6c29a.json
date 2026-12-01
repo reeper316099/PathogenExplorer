@@ -1,0 +1,80 @@
+{
+ "source": "medlineplus",
+ "method": "GET",
+ "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=L01\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
+ "recordedAt": "2026-12-01T01:48:57.082989Z",
+ "status": 200,
+ "latencyMs": 868,
+ "live": true,
+ "body": {
+  "feed": {
+   "base": "https://medlineplus.gov/",
+   "lang": "en",
+   "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+   "title": {
+    "type": "text",
+    "_value": "MedlinePlus Connect"
+   },
+   "updated": {
+    "_value": "2026-12-01T01:48:57Z"
+   },
+   "id": {
+    "_value": ""
+   },
+   "author": {
+    "name": {
+     "_value": "U.S. National Library of Medicine"
+    },
+    "uri": {
+     "_value": "https://www.nlm.nih.gov"
+    }
+   },
+   "subtitle": {
+    "type": "text",
+    "_value": "MedlinePlus Connect results for ICD-10-CM L01"
+   },
+   "category": [
+    {
+     "scheme": "mainSearchCriteria.v.c",
+     "term": "L01"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.cs",
+     "term": "ICD10CM"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.dn",
+     "term": ""
+    },
+    {
+     "scheme": "informationRecipient",
+     "term": "PAT"
+    }
+   ],
+   "entry": [
+    {
+     "title": {
+      "_value": "Impetigo",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/impetigo.html?utm_source=mplusconnect\u0026utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/impetigo.html?utm_source=mplusconnect\u0026utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "\u003cp\u003eImpetigo is a skin infection caused by bacteria. It is usually caused by \u003ca href=\"https://medlineplus.gov/staphylococcalinfections.html?utm_source=mplusconnect\"\u003estaphylococcal\u003c/a\u003e (staph) bacteria, but it can also be caused by \u003ca href=\"https://medlineplus.gov/streptococcalinfections.html?utm_source=mplusconnect\"\u003estreptococcal\u003c/a\u003e (strep) bacteria. It is most common in children between the ages of two and six. It usually starts when bacteria get into a break in the skin, such as a cut, scratch, or insect bite. \u003c/p\u003e\n\n\u003cp\u003eSymptoms start with red or pimple-like sores surrounded by red skin. These sores can be anywhere, but usually they occur on your face, arms and legs. The sores fill with pus, then break open after a few days and form a thick crust. They are often itchy, but scratching them can spread the sores. \u003c/p\u003e\n\n\u003cp\u003eImpetigo can spread by contact with sores or nasal discharge from an infected person. You can treat impetigo with antibiotics. \u003c/p\u003e"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:48:57Z"
+     }
+    }
+   ]
+  }
+ }
+}

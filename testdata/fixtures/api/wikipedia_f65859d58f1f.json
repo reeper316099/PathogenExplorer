@@ -1,0 +1,58 @@
+{
+ "source": "wikipedia",
+ "method": "GET",
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Candida_albicans",
+ "recordedAt": "2026-12-01T01:49:31.679359Z",
+ "status": 200,
+ "latencyMs": 49,
+ "live": true,
+ "body": {
+  "type": "standard",
+  "title": "Candida albicans",
+  "displaytitle": "\u003ci\u003eCandida albicans\u003c/i\u003e",
+  "namespace": {
+   "id": 0,
+   "text": ""
+  },
+  "wikibase_item": "Q310443",
+  "titles": {
+   "canonical": "Candida_albicans",
+   "normalized": "Candida albicans",
+   "display": "\u003ci\u003eCandida albicans\u003c/i\u003e"
+  },
+  "pageid": 411673,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/SEM_of_C_albicans.tif/lossy-page1-330px-SEM_of_C_albicans.tif.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 330,
+   "height": 248
+  },
+  "originalimage": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/SEM_of_C_albicans.tif/lossy-page1-960px-SEM_of_C_albicans.tif.jpg?utm_source=en.wikipedia.org\u0026utm_campaign=api\u0026utm_content=thumbnail",
+   "width": 1024,
+   "height": 768
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1385820655",
+  "tid": "88579b7a-e0de-11f1-ba99-434da1928b9c",
+  "timestamp": "2026-11-15T10:23:00Z",
+  "description": "Species of fungus",
+  "description_source": "local",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Candida_albicans",
+    "revisions": "https://en.wikipedia.org/wiki/Candida_albicans?action=history",
+    "edit": "https://en.wikipedia.org/wiki/Candida_albicans?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Candida_albicans"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Candida_albicans",
+    "revisions": "https://en.wikipedia.org/wiki/Special:History/Candida_albicans",
+    "edit": "https://en.wikipedia.org/wiki/Candida_albicans?action=edit",
+    "talk": "https://en.wikipedia.org/wiki/Talk:Candida_albicans"
+   }
+  },
+  "extract": "Candida albicans is an opportunistic pathogenic yeast that is a common member of the human gut flora. It can also survive outside the human body. It is detected in the gastrointestinal tract and mouth in 40–60% of healthy adults. It is usually a commensal organism, but it can become pathogenic in immunocompromised individuals under a variety of conditions. It is one of the few species of the genus Candida that cause the human infection candidiasis, which results from an overgrowth of the fungus. Candidiasis is, for example, often observed in HIV-infected patients.\nC. albicans is the most common fungal species isolated from biofilms either formed on (permanent) implanted medical devices or on human tissue. C. albicans, C. tropicalis, C. parapsilosis, and C. glabrata are together responsible for 50–90% of all cases of candidiasis in humans. A mortality rate of 40% has been reported for patients with systemic candidiasis due to C. albicans. By one estimate, invasive candidiasis contracted in a hospital causes 2,800 to 11,200 deaths yearly in the US.",
+  "extract_html": "\u003cp\u003e\u003ci\u003e\u003cb\u003eCandida albicans\u003c/b\u003e\u003c/i\u003e is an opportunistic pathogenic yeast that is a common member of the human gut flora. It can also survive outside the human body. It is detected in the gastrointestinal tract and mouth in 40–60% of healthy adults. It is usually a commensal organism, but it can become pathogenic in immunocompromised individuals under a variety of conditions. It is one of the few species of the genus \u003ci\u003eCandida\u003c/i\u003e that cause the human infection candidiasis, which results from an overgrowth of the fungus. Candidiasis is, for example, often observed in HIV-infected patients.\n\u003ci\u003eC. albicans\u003c/i\u003e is the most common fungal species isolated from biofilms either formed on (permanent) implanted medical devices or on human tissue. \u003ci\u003eC. albicans\u003c/i\u003e, \u003cspan\u003e\u003ci\u003eC. tropicalis\u003c/i\u003e\u003c/span\u003e, \u003cspan\u003e\u003ci\u003eC. parapsilosis\u003c/i\u003e\u003c/span\u003e, and \u003cspan\u003e\u003ci\u003eC. glabrata\u003c/i\u003e\u003c/span\u003e are together responsible for 50–90% of all cases of candidiasis in humans. A mortality rate of 40% has been reported for patients with systemic candidiasis due to \u003ci\u003eC. albicans\u003c/i\u003e. By one estimate, invasive candidiasis contracted in a hospital causes 2,800 to 11,200 deaths yearly in the US.\u003c/p\u003e"
+ }
+}

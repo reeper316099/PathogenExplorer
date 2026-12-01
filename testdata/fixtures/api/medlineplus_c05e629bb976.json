@@ -1,0 +1,80 @@
+{
+ "source": "medlineplus",
+ "method": "GET",
+ "url": "https://connect.medlineplus.gov/service?informationRecipient.languageCode.c=en\u0026knowledgeResponseType=application%2Fjson\u0026mainSearchCriteria.v.c=U07.1\u0026mainSearchCriteria.v.cs=2.16.840.1.113883.6.90",
+ "recordedAt": "2026-12-01T01:49:10.77803Z",
+ "status": 200,
+ "latencyMs": 43,
+ "live": true,
+ "body": {
+  "feed": {
+   "base": "https://medlineplus.gov/",
+   "lang": "en",
+   "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+   "title": {
+    "type": "text",
+    "_value": "MedlinePlus Connect"
+   },
+   "updated": {
+    "_value": "2026-12-01T01:49:10Z"
+   },
+   "id": {
+    "_value": ""
+   },
+   "author": {
+    "name": {
+     "_value": "U.S. National Library of Medicine"
+    },
+    "uri": {
+     "_value": "https://www.nlm.nih.gov"
+    }
+   },
+   "subtitle": {
+    "type": "text",
+    "_value": "MedlinePlus Connect results for ICD-10-CM U07.1"
+   },
+   "category": [
+    {
+     "scheme": "mainSearchCriteria.v.c",
+     "term": "U07.1"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.cs",
+     "term": "ICD10CM"
+    },
+    {
+     "scheme": "mainSearchCriteria.v.dn",
+     "term": ""
+    },
+    {
+     "scheme": "informationRecipient",
+     "term": "PAT"
+    }
+   ],
+   "entry": [
+    {
+     "title": {
+      "_value": "COVID-19 (Coronavirus Disease 2019)",
+      "type": "text"
+     },
+     "link": [
+      {
+       "href": "https://medlineplus.gov/covid19coronavirusdisease2019.html?utm_source=mplusconnect\u0026utm_medium=service",
+       "rel": "alternate"
+      }
+     ],
+     "id": {
+      "_value": "tag: medlineplus.gov, 2026-01-12:/covid19coronavirusdisease2019.html?utm_source=mplusconnect\u0026utm_medium=application"
+     },
+     "summary": {
+      "type": "html",
+      "_value": "\u003cp\u003eCOVID-19 (coronavirus disease 2019) is an illness caused by a virus. This virus is a coronavirus called SARS-CoV-2. It spreads when a person who has the infection breathes out droplets and very small particles that contain the virus. On this page, you'll find links to resources on important issues such as symptoms, risks, and how you can protect yourself and your family.\u003c/p\u003e\n\n\u003cp\u003eWe also have pages on:\u003c/p\u003e\n\u003cul\u003e \n\u003cli\u003e\u003ca href=\"https://medlineplus.gov/covid19testing.html?utm_source=mplusconnect\"\u003eCOVID-19 testing\u003c/a\u003e\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://medlineplus.gov/covid19vaccines.html?utm_source=mplusconnect\"\u003eCOVID-19 vaccines\u003c/a\u003e\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"https://medlineplus.gov/longcovid.html?utm_source=mplusconnect\"\u003eLong COVID\u003c/a\u003e\u003c/li\u003e\n\u003c/ul\u003e"
+     },
+     "updated": {
+      "_value": "2026-12-01T01:49:10Z"
+     }
+    }
+   ]
+  }
+ }
+}
