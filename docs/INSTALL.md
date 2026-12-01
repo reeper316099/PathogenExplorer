@@ -11,7 +11,7 @@ Download the file for your system from the GitHub **Releases** page. Each releas
 | Windows (no install) | `…-windows-amd64-portable.exe` | Run it directly |
 | Ubuntu 24.04+, Debian 13+ | `…-linux-amd64.deb` | `sudo apt install ./PathogenExplorer-…-linux-amd64.deb` |
 | Fedora / RHEL-family | `…-linux-x86_64.rpm` | `sudo dnf install ./PathogenExplorer-…-linux-x86_64.rpm` |
-| Other Linux | `…-linux-x86_64.AppImage` | `chmod +x` it, then run it |
+| Other Linux | `…-linux-x86_64.tar.gz` | Unpack it and run `./pathogenexplorer`. Install GTK 4 and WebKitGTK 6.0 first (see the included README.txt) |
 
 To check a download (macOS/Linux):
 
@@ -61,8 +61,9 @@ missing, the installer runs Microsoft's WebView2 bootstrapper, which needs an in
 ### Linux
 
 - Linux has no signing gate.
-- **AppImage:** needs FUSE 2. On Ubuntu 24.04, run `sudo apt install libfuse2t64`. Or run it with
-  `--appimage-extract-and-run`.
+- **.tar.gz:** uses your system's GTK 4 and WebKitGTK 6.0, so install those first. The commands
+  for Ubuntu/Debian, Fedora and Arch are in its `README.txt`.
+- **No AppImage** (from v0.1.1). Building one downloaded unpinned tools during every release.
 - **.deb and .rpm:** these pull in GTK 4 and WebKitGTK 6.0 (`libgtk-4-1`, `libwebkitgtk-6.0-4`).
   That's why they need Ubuntu 24.04+ or Debian 13+. Older distributions don't ship WebKitGTK 6.0.
 

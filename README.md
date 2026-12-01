@@ -28,7 +28,7 @@ Get the latest version from **[Releases](https://github.com/reeper316099/Pathoge
 |---|---|
 | macOS 13 Ventura+ (Apple Silicon and Intel) | `PathogenExplorer-vX.Y.Z-macos-universal.dmg` (a `.zip` is also available) |
 | Windows 10/11 | `…-windows-amd64-setup.exe` (no admin needed) or `…-portable.exe` |
-| Linux | `…-linux-x86_64.AppImage`, `…-linux-amd64.deb` (Ubuntu 24.04+ / Debian 13+), `…-linux-x86_64.rpm` |
+| Linux | `…-linux-amd64.deb` (Ubuntu 24.04+ / Debian 13+), `…-linux-x86_64.rpm` (Fedora), or `…-linux-x86_64.tar.gz` (any distro with GTK 4 + WebKitGTK 6.0) |
 
 **The apps are unsigned**, so macOS and Windows will warn you the first time:
 - **macOS:** open the `.dmg` and drag the app to Applications. Open the app once and click

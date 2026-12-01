@@ -12,6 +12,10 @@ All notable changes to PathogenExplorer. Versions follow [Semantic Versioning](h
   app's colours, on every platform. 0.1.0 still used the Wails framework's placeholder icon. The DMG
   window has its own background with install and first-launch instructions.
 
+- **Linux: a `.tar.gz` replaces the AppImage.** Building the AppImage meant downloading moving,
+  unpinned tools during every release (and one such download broke a release build). The `.deb`
+  and `.rpm` are unchanged. The `.tar.gz` runs on any distribution with GTK 4 and WebKitGTK 6.0.
+
 ### Fixes
 
 - **The About page, exports and the User-Agent now show the real version.** In 0.1.0 they said

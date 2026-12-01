@@ -94,19 +94,35 @@ jobs:
           cp bin/pathogenexplorer-amd64-installer.exe "dist/PathogenExplorer-${TAG}-windows-amd64-setup.exe"
           cp bin/pathogenexplorer.exe "dist/PathogenExplorer-${TAG}-windows-amd64-portable.exe"
 
-      - name: Package Linux (AppImage, .deb, .rpm)
+      # No AppImage: Wails' AppImage step downloads linuxdeploy and the AppImage runtime from
+      # moving "continuous" builds at package time, which is neither pinned nor reliable (it broke
+      # the first v0.1.1 run). A plain .tar.gz needs no downloads.
+      - name: Package Linux (.deb, .rpm, .tar.gz)
         if: runner.os == 'Linux'
         env:
           TAG: ${{ github.ref_type == 'tag' && github.ref_name || 'dev' }}
         run: |
-          wails3 task linux:create:appimage
           wails3 task linux:create:deb
           wails3 task linux:create:rpm
           mkdir -p dist
           ls -la bin
-          for f in bin/*.AppImage; do cp "$f" "dist/PathogenExplorer-${TAG}-linux-x86_64.AppImage"; done
           for f in bin/*.deb; do cp "$f" "dist/PathogenExplorer-${TAG}-linux-amd64.deb"; done
           for f in bin/*.rpm; do cp "$f" "dist/PathogenExplorer-${TAG}-linux-x86_64.rpm"; done
+          stage="stage/PathogenExplorer-${TAG}-linux-x86_64"
+          mkdir -p "$stage"
+          cp bin/pathogenexplorer build/appicon.png build/linux/pathogenexplorer.desktop LICENSE "$stage/"
+          printf '%s\n' \
+            "PathogenExplorer ${TAG} for Linux (x86_64)" \
+            "" \
+            "Needs GTK 4 and WebKitGTK 6.0 from your distribution, for example:" \
+            "  Ubuntu 24.04+ / Debian 13+: sudo apt install libgtk-4-1 libwebkitgtk-6.0-4" \
+            "  Fedora: sudo dnf install gtk4 webkitgtk6.0" \
+            "  Arch: sudo pacman -S gtk4 webkitgtk-6.0" \
+            "" \
+            "Run: ./pathogenexplorer" \
+            "Educational reference only. Not medical advice." > "$stage/README.txt"
+          tar -C stage -czf "dist/PathogenExplorer-${TAG}-linux-x86_64.tar.gz" "PathogenExplorer-${TAG}-linux-x86_64"
+          tar -tzf "dist/PathogenExplorer-${TAG}-linux-x86_64.tar.gz"
 
       - name: List packages
         shell: bash
