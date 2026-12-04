@@ -233,6 +233,19 @@ for more than 30 s, the user sees "rate limited" instead of waiting.
 - When NCBI has merged the requested ID into another, the tags move to the current ID.
 - LRU eviction still applies at 200 MB; an evicted organism's card says "Not saved offline".
 
+**Built-in data.** `tools/builddata` builds every curated organism's profile with the app's own
+builder and packs them into `data/builtin.json.gz`, embedded in the program.
+- An organism with a failed section after four tries is left out (fetched live instead) and listed
+  in the gather report. The loader refuses a pack containing a failed section.
+- A built-in profile is returned as is: no network, no cache, no expiry. Nothing writes to it.
+- Search: an exact match (ID, name, synonym, common name) on a built-in organism asks NCBI nothing.
+  Otherwise NCBI is asked, and if it can't be reached the curated matches are shown with a note.
+
+**Current data checks.** One source at a time, only when asked, through the same merge and safety
+rules. The facts that source supplies are compared as sets with the built-in ones ("same" or
+"differs" per field). Any failed request, or only a saved copy being available, makes the check
+"failed", so a network problem is never shown as removed data. The last successful result is kept.
+
 **Folders.** Labels, not containers: an organism can be in several or none (then it is shown at the
 top level). Nesting is limited to 6 levels; a folder can't move into itself; sibling names are
 unique ignoring case. "Delete folder only" moves subfolders up a level and keeps every organism

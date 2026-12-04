@@ -13,6 +13,15 @@ attribution it asks for, and how politely we call it. The in-app **About** page 
   The app badges every value with its kind.
 - **No API keys.** Nothing here needs an account or a paid service.
 
+## Built into the app
+
+Profiles for the curated organisms are gathered from the sources below with `tools/builddata` and
+shipped inside the app, with the same provenance (source, record ID, link, fetch date, licence) on
+every value. The gather date is shown on each profile and on the About page; the report is in
+`docs/verification/`. Redistribution relies on each licence below: NCBI (no restrictions), Wikidata
+(CC0), Wikipedia extracts (CC BY-SA 4.0, unmodified, linked), MedlinePlus summaries (public domain,
+credited) and BacDive (CC BY 4.0, credited).
+
 ## Summary
 
 | Source | Host the app calls | Our rate limit | Published limit | Cached for | Licence | Kind |

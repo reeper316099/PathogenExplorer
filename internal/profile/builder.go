@@ -53,9 +53,26 @@ func NewBuilder(g sources.Getter, log *diag.Logger, s *seed.Seed) *Builder {
 		WP: wikipedia.New(g, log), MP: medlineplus.New(g, log), BD: bacdive.New(g, log), Seed: s}
 }
 
+// Parts says which sources a build asks. NCBI's taxonomy record is always asked, because it is
+// what tells the others which organism (and which related taxa) to look up.
+type Parts struct {
+	Names, BacDive, Genome, Organisms, Summary, Diseases, PatientInfo bool
+}
+
+// AllParts is a full profile.
+var AllParts = Parts{Names: true, BacDive: true, Genome: true, Organisms: true, Summary: true, Diseases: true, PatientInfo: true}
+
 // Build loads every section for id and merges them. Only a missing taxonomy record (or a failure
 // to load it) is an error; any other failing section is reported in profile.Errors.
 func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenProfile, error) {
+	return b.BuildParts(ctx, id, AllParts)
+}
+
+// BuildParts is Build restricted to the chosen sources. Sections that were not asked for come
+// out empty, so a partial profile must only be read for the sources it asked. BacDive needs
+// Names (the type strain numbers), the Wikipedia summary needs Organisms (the article title) and
+// patient information needs Diseases (the ICD-10-CM codes); callers set both.
+func (b *Builder) BuildParts(ctx context.Context, id model.TaxonID, want Parts) (model.PathogenProfile, error) {
 	lr, err := b.Tax.ByID(ctx, id)
 	if err != nil {
 		return model.PathogenProfile{}, err
@@ -86,6 +103,9 @@ func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenPr
 	}
 
 	run(func() { // names, then BacDive for bacteria
+		if !want.Names {
+			return
+		}
 		nr, err := b.Tax.Names(ctx, t.ID)
 		if err != nil {
 			fail("names", err)
@@ -94,7 +114,7 @@ func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenPr
 		mu.Lock()
 		in.Names = &nr
 		mu.Unlock()
-		if group != model.GroupBacteria || t.Rank != "species" || len(nr.TypeStrainKeys) == 0 {
+		if !want.BacDive || group != model.GroupBacteria || t.Rank != "species" || len(nr.TypeStrainKeys) == 0 {
 			return
 		}
 		m, err := b.BD.ForSpecies(ctx, t.ID, nr.TypeStrainKeys)
@@ -107,6 +127,9 @@ func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenPr
 		mu.Unlock()
 	})
 	run(func() { // genome assemblies and level counts
+		if !want.Genome {
+			return
+		}
 		rep, err := b.Genome.Assemblies(ctx, t.ID, in.GenomeRule)
 		if err != nil {
 			fail("genome", err)
@@ -127,6 +150,9 @@ func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenPr
 	})
 	ids := WikidataTaxa(t)
 	run(func() { // Wikidata organism facts, then Wikipedia via the sitelink
+		if !want.Organisms {
+			return
+		}
 		org, err := b.WD.Organisms(ctx, ids)
 		if err != nil {
 			fail("wikidata", err)
@@ -136,7 +162,7 @@ func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenPr
 		in.Organisms = &org
 		mu.Unlock()
 		o := org.ByTaxon[t.ID]
-		if o == nil || o.EnwikiTitle == "" {
+		if !want.Summary || o == nil || o.EnwikiTitle == "" {
 			return
 		}
 		s, err := b.WP.ForItem(ctx, o.EnwikiTitle, o.QID)
@@ -149,6 +175,9 @@ func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenPr
 		mu.Unlock()
 	})
 	run(func() { // Wikidata diseases, then MedlinePlus by ICD-10-CM code
+		if !want.Diseases {
+			return
+		}
 		dr, err := b.WD.Diseases(ctx, ids)
 		if err != nil {
 			fail("wikidata", err)
@@ -157,6 +186,9 @@ func (b *Builder) Build(ctx context.Context, id model.TaxonID) (model.PathogenPr
 		mu.Lock()
 		in.Diseases = &dr
 		mu.Unlock()
+		if !want.PatientInfo {
+			return
+		}
 		var topics []medlineplus.Topic
 		seen := map[string]bool{}
 		for _, d := range dr.Diseases {

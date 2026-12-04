@@ -5,8 +5,9 @@ import type { Backend, Cancellable } from "../api/backend";
 import type { Profile } from "../api/schemas";
 import { navigate, TABS, type Tab } from "../router";
 import { coverageMeter } from "./coverageMeter";
+import { currentTab } from "./currentTab";
 import { el } from "./dom";
-import { isItalicName, relativeAge } from "./format";
+import { formatDate, isItalicName, relativeAge } from "./format";
 import { biologyTab } from "./biologyTab";
 import { diseaseTab } from "./diseaseTab";
 import { genomeTab } from "./genomeTab";
@@ -25,6 +26,7 @@ const TAB_LABEL: Record<Tab, string> = {
   biology: "Biology",
   disease: "Disease & Spread",
   treatment: "Treatment & Prevention",
+  current: "Current data",
 };
 
 /** Hooks lets the shell react to profile events (status bar, recents rail). */
@@ -217,9 +219,15 @@ export class ProfileView {
         compareBtn,
         exportMenu,
       ),
-      fromCache
-        ? el("p", { class: "muted cache-note" }, `Loaded from cache (fetched ${relativeAge(fetchedAt)}).`)
-        : null,
+      p.builtIn
+        ? el(
+            "p",
+            { class: "muted builtin-note" },
+            `Built-in data, gathered ${formatDate(p.builtIn.gatheredAt)}. Opens without the internet; see the Current data tab to check the sources.`,
+          )
+        : fromCache
+          ? el("p", { class: "muted cache-note" }, `Loaded from cache (fetched ${relativeAge(fetchedAt)}).`)
+          : null,
       this.drawer.root,
     );
   }
@@ -280,6 +288,8 @@ export class ProfileView {
         return diseaseTab(this.backend, p, retry);
       case "treatment":
         return treatmentTab(this.backend, p);
+      case "current":
+        return currentTab(this.backend, p);
     }
   }
 

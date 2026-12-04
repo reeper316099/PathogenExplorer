@@ -33,6 +33,8 @@ describe("Go ↔ frontend contract", () => {
       apiHosts: null,
       seedCount: 1,
       seedBuiltAt: "x",
+      builtInCount: 0,
+      builtInAt: "",
     });
     expect(r.apiHosts).toEqual([]);
   });

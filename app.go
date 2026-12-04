@@ -12,11 +12,13 @@ import (
 	"time"
 
 	"github.com/reeper316099/pathogenexplorer/internal/browse"
+	"github.com/reeper316099/pathogenexplorer/internal/builtin"
 	"github.com/reeper316099/pathogenexplorer/internal/cache"
 	"github.com/reeper316099/pathogenexplorer/internal/compare"
 	"github.com/reeper316099/pathogenexplorer/internal/export"
 	"github.com/reeper316099/pathogenexplorer/internal/fetch"
 	"github.com/reeper316099/pathogenexplorer/internal/library"
+	"github.com/reeper316099/pathogenexplorer/internal/livecheck"
 	"github.com/reeper316099/pathogenexplorer/internal/model"
 	"github.com/reeper316099/pathogenexplorer/internal/netlayer"
 	"github.com/reeper316099/pathogenexplorer/internal/opener"
@@ -34,6 +36,7 @@ import (
 //   - Search: find organisms by name, synonym, common name or taxon ID (search box).
 //   - GetProfile: load one organism's profile (profile page). Records it in Recents.
 //   - GetLibrary / ToggleFavorite: Recents and Favorites in the left rail; favorite star.
+//   - GetCurrentData / CheckSource: the Current data tab (see app_current.go).
 //   - GetDashboard / EditLibrary / RefreshOrganism: the home dashboard of saved organisms with
 //     their sizes, nested folders, delete, and Refresh (see app_library.go).
 //   - AppInfo: version, platform and contacted hosts (About page).
@@ -63,6 +66,9 @@ type AppService struct {
 	printWindow func() error
 	browse      browse.Overview
 	tree        *browse.Node
+	// pack is the data that ships with the app; checks remembers Current data results.
+	pack   *builtin.Pack
+	checks *livecheck.Store
 }
 
 // maxExportBytes caps any file the app writes.
@@ -70,13 +76,15 @@ const maxExportBytes = 5 << 20
 
 // AppInfo is shown on the About page.
 type AppInfo struct {
-	Name        string   `json:"name"`
-	Version     string   `json:"version"`
-	GoVersion   string   `json:"goVersion"`
-	Platform    string   `json:"platform"`
-	APIHosts    []string `json:"apiHosts"`
-	SeedCount   int      `json:"seedCount"`
-	SeedBuiltAt string   `json:"seedBuiltAt"`
+	BuiltInCount int      `json:"builtInCount"`
+	BuiltInAt    string   `json:"builtInAt"`
+	Name         string   `json:"name"`
+	Version      string   `json:"version"`
+	GoVersion    string   `json:"goVersion"`
+	Platform     string   `json:"platform"`
+	APIHosts     []string `json:"apiHosts"`
+	SeedCount    int      `json:"seedCount"`
+	SeedBuiltAt  string   `json:"seedBuiltAt"`
 }
 
 // NetStatus feeds the status bar.
@@ -148,7 +156,8 @@ func newAppService(f *fetch.Fetcher, c *cache.Cache, s *settings.Store, lib *lib
 	}
 	return &AppService{fetcher: f, cache: c, settings: s, library: lib, opener: o, builder: b,
 		resolver: resolve.New(b.Tax, sd), seed: sd, apiHosts: hosts, saveFile: saveFile,
-		printWindow: printWindow, browse: ov, tree: browse.Tree(sd)}, nil
+		printWindow: printWindow, browse: ov, tree: browse.Tree(sd), pack: builtin.Empty(),
+		checks: livecheck.NewStore(filepath.Join(os.TempDir(), "pathogenexplorer-checks"))}, nil
 }
 
 // validGroup accepts "" (all groups) or one of the model groups.
@@ -219,7 +228,8 @@ func (a *AppService) ToggleFavorite(taxonID int64) (bool, error) {
 func (a *AppService) AppInfo() AppInfo {
 	return AppInfo{Name: version.Name, Version: version.Version, GoVersion: runtime.Version(),
 		Platform: runtime.GOOS + "/" + runtime.GOARCH, APIHosts: append([]string(nil), a.apiHosts...),
-		SeedCount: len(a.seed.File.Entries), SeedBuiltAt: a.seed.File.GeneratedAt}
+		SeedCount: len(a.seed.File.Entries), SeedBuiltAt: a.seed.File.GeneratedAt,
+		BuiltInCount: a.pack.Len(), BuiltInAt: a.pack.GatheredAt()}
 }
 
 // NetStatus reports offline state and cache statistics.

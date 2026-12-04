@@ -40,7 +40,7 @@ protecting are:
 
 ## Bound methods (the attack surface between UI and Go)
 
-Exactly 21 methods are exported, and `TestBoundMethodsAreExactlyTheDocumentedOnes` fails if one is
+Exactly 23 methods are exported, and `TestBoundMethodsAreExactlyTheDocumentedOnes` fails if one is
 added without updating the list. Every argument is validated in Go:
 
 | Argument | Check |
@@ -51,6 +51,7 @@ added without updating the list. Every argument is validated in Go:
 | Theme | one of three values |
 | URLs | opener allowlist |
 | Library changes (`EditLibrary`) | one of seven fixed kinds; folder IDs must match `f` + digits and exist; names 1–60 characters, no control characters, unique among siblings; nesting ≤ 6 levels and never into itself; at most 2,000 taxon IDs per request |
+| Current data (`CheckSource`) | a built-in organism's taxon ID and one of six fixed source names; it only ever asks the allowlisted hosts |
 | Cache tags | taxon IDs only (letters, digits, `-`, `:`; ≤ 40 characters); the tag index is a separate file, so a corrupt one only resets size figures |
 
 Errors come back as typed `APIError` values, never raw stack traces.

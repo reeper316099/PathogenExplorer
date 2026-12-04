@@ -24,6 +24,9 @@ type DashboardItem struct {
 	// OutOfDate is true when some saved data is past its source's freshness period. Nothing is
 	// refreshed or deleted automatically; the user decides when to press Refresh.
 	OutOfDate bool `json:"outOfDate"`
+	// BuiltIn means the organism's profile ships with the app; any saved data is only from
+	// checks on the Current data tab.
+	BuiltIn bool `json:"builtIn"`
 }
 
 // Dashboard is the home page: saved organisms, folders, and cache totals.
@@ -80,8 +83,13 @@ func taxonTag(id model.TaxonID) string { return id.String() }
 // buildProfile builds a profile, tagging every response it uses with the organism, so the
 // dashboard can report sizes. When NCBI has merged the requested ID into another, the tags move
 // to the current ID.
+//
+// A built-in organism is answered from the shipped data without any network request.
 func (a *AppService) buildProfile(ctx context.Context, id model.TaxonID) (model.PathogenProfile, error) {
-	p, err := a.builder.Build(fetch.WithTag(ctx, taxonTag(id)), id)
+	if p, ok := a.builtInProfile(id); ok {
+		return p, nil
+	}
+	p, err := a.builder.Build(a.tagged(ctx, id), id)
 	if err != nil {
 		return p, err
 	}
@@ -89,7 +97,31 @@ func (a *AppService) buildProfile(ctx context.Context, id model.TaxonID) (model.
 		// Only the dashboard's size figures depend on this; the profile itself is fine.
 		_ = a.cache.Retag(taxonTag(id), taxonTag(p.TaxonID)) // best effort, see above
 	}
+	// An old (merged) ID can turn out to be a built-in organism: show the shipped data, with the
+	// note that explains the redirect.
+	if bp, ok := a.builtInProfile(p.TaxonID); ok {
+		for _, n := range p.Notes {
+			if n.Kind == "merged" {
+				bp.Notes = append([]model.TaxonNote{n}, bp.Notes...)
+			}
+		}
+		return bp, nil
+	}
 	return p, nil
+}
+
+// tagged marks the requests made with ctx as belonging to an organism.
+func (a *AppService) tagged(ctx context.Context, id model.TaxonID) context.Context {
+	return fetch.WithTag(ctx, taxonTag(id))
+}
+
+// builtInProfile returns the shipped profile for id, marked as such.
+func (a *AppService) builtInProfile(id model.TaxonID) (model.PathogenProfile, bool) {
+	p, ok := a.pack.Profile(id)
+	if ok {
+		p.BuiltIn = &model.BuiltInInfo{GatheredAt: a.pack.GatheredAt()}
+	}
+	return p, ok
 }
 
 // libraryItem is the library record for a freshly built profile.
@@ -107,7 +139,11 @@ func (a *AppService) dashboard() Dashboard {
 		CacheBytes: stats.Bytes, CacheMax: stats.MaxBytes,
 		Limits: DashboardLimits{MaxDepth: library.MaxDepth, MaxFolderName: library.MaxFolderName}}
 	for _, it := range d.Items {
-		out.Items = append(out.Items, dashboardItem(it, usage[taxonTag(it.TaxonID)]))
+		di := dashboardItem(it, usage[taxonTag(it.TaxonID)])
+		if a.pack.Has(it.TaxonID) {
+			di.BuiltIn, di.OutOfDate, di.DataFrom = true, false, a.pack.GatheredAt()
+		}
+		out.Items = append(out.Items, di)
 	}
 	return out
 }
@@ -193,6 +229,9 @@ func (a *AppService) EditLibrary(op LibraryOp) (Dashboard, error) {
 		if _, derr := a.cache.DeleteTag(taxonTag(id)); derr != nil {
 			cacheErrs = append(cacheErrs, derr)
 		}
+		if derr := a.checks.Delete(id); derr != nil {
+			cacheErrs = append(cacheErrs, derr)
+		}
 	}
 	if len(cacheErrs) > 0 {
 		// The organisms are gone from the library; only some saved files could not be removed.
@@ -226,6 +265,9 @@ func (a *AppService) RefreshOrganism(ctx context.Context, taxonID int64) (Refres
 	}
 	if !saved {
 		return RefreshResult{}, invalid("That organism is not saved.")
+	}
+	if a.pack.Has(id) {
+		return RefreshResult{}, invalid("Built-in data does not change. Use the Current data tab to see what a source says today.")
 	}
 	var tr fetch.Tracker
 	p, err := a.buildProfile(fetch.WithTracker(fetch.WithRefresh(ctx), &tr), id)

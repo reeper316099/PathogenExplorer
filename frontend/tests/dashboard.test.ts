@@ -30,6 +30,7 @@ function item(
     entries: 9,
     dataFrom: viewedAt,
     outOfDate: false,
+    builtIn: false,
   };
 }
 

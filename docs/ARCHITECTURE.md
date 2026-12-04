@@ -12,7 +12,7 @@ on Windows, WebKitGTK on Linux). There is no server and no web version.
 │  router · search · profile tabs · compare · browse/tree · exports                       │
 │  every value from Go is re-checked with zod (api/schemas.ts)                            │
 └───────────────┬────────────────────────────────────────────────────────────────────────┘
-                │ generated, typed bindings (frontend/bindings) — 21 methods, nothing else
+                │ generated, typed bindings (frontend/bindings) — 23 methods, nothing else
 ┌───────────────▼────────────────────────────────────────────────────────────────────────┐
 │  AppService (app.go) — the ONLY bound type. Validates every argument, returns typed      │
 │  APIError {kind, message, retryAfterSec}. Context-cancellable calls.                     │
@@ -79,6 +79,8 @@ on Windows, WebKitGTK on Linux). There is no server and no web version.
 | `internal/export` | JSON export and citation text | no |
 | `internal/safety` | Treatment-text filters | no |
 | `internal/opener` | Allowlist for links opened in the system browser | no |
+| `internal/builtin` | The shipped dataset (`data/builtin.json.gz`, made by `tools/builddata`) | no |
+| `internal/livecheck` | Current data tab: ask one source, compare with built-in, remember the result | yes, only when asked |
 | `internal/settings`, `internal/library` | Theme, window geometry; saved organisms (favorites, recents) and nested folders (corruption-safe files, v1 → v2 upgrade) | no |
 | `internal/diag` | Local schema-drift log | no |
 | `internal/testfix` | Fixture recording/replay for tests | recorder only |
@@ -116,6 +118,7 @@ The `PathogenProfile` never contains `null` lists, so an empty list means "not a
 | Settings (theme, window) | `~/Library/Application Support/PathogenExplorer/settings.json` | corrupt file → moved aside, defaults |
 | Saved organisms and folders | `…/PathogenExplorer/library.json` | same corruption handling; version 2 |
 | Which saved organism used each cached response | `~/Library/Caches/PathogenExplorer/http/tags.json` | index only; rebuilt from zero if corrupt |
+| Last Current data results | `…/PathogenExplorer/checks/` | one file per organism; never changes the built-in data |
 | Schema-drift log | `…/PathogenExplorer/diagnostics.log` | 1 MB cap, rotates, no personal data |
 
 On Windows and Linux the same files live in `os.UserCacheDir()` and `os.UserConfigDir()`.

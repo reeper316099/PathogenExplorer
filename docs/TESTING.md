@@ -15,6 +15,8 @@ recorded once (the "fixtures"). Live checks are separate, manual, and say so.
 | Screenshots (light and dark) | `cd frontend && npm run screenshots` | no |
 | Re-record fixtures | `wails3 task fixtures` | **live** |
 | Live smoke test: one request per host, then every test organism cold and warm, per-source PASS/FAIL, schema drift, treatment audit | `wails3 task smoke` | **live** |
+| Gather the built-in data (about 25 min) | `go run ./tools/builddata` | **live** |
+| Spot-check the shipped data against independent sources | `go run ./tools/spotcheck -builtin` | **live** |
 | Rebuild the curated seed list | `go run ./tools/buildseed` | **live** |
 | Fact spot-check vs independent sources (E-utilities, genome FASTA, Wikidata API) | `go run ./tools/spotcheck` | **live** |
 | Export UI test data from fixtures | `go run ./tools/uidata` | no |
@@ -34,6 +36,9 @@ matches the Wails build.
   - It checks that the tag version matches `build/config.yml` and `frontend/package.json`.
   - It tests, then packages for each OS, and attaches the packages plus `SHA256SUMS` to the tag's
     GitHub Release.
+
+If Playwright's own browser isn't installed, `PW_CHANNEL=chrome npm run e2e` uses an installed
+Google Chrome, headless.
 
 ## Coverage
 

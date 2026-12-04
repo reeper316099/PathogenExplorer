@@ -158,6 +158,8 @@ export function renderResult(r: SearchResult): HTMLElement {
   const curated = r.candidates.filter((c) => c.origin !== "ncbiSuggest");
   const suggestions = r.candidates.filter((c) => c.origin === "ncbiSuggest");
   const blocks: HTMLElement[] = [];
+  // Set when NCBI could not be reached and only built-in organisms are listed.
+  if (r.message) blocks.push(el("p", { class: "note", role: "status" }, r.message));
   for (const g of GROUP_ORDER) {
     const items = curated.filter((c) => c.group === g);
     if (items.length > 0) blocks.push(groupBlock(g === "" ? "Group not yet known" : plural(g), items));

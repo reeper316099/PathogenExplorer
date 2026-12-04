@@ -18,6 +18,7 @@ import (
 	"encoding/json"
 	"encoding/xml"
 	"errors"
+	"flag"
 	"fmt"
 	"io"
 	"log"
@@ -31,6 +32,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/reeper316099/pathogenexplorer/internal/builtin"
 	"github.com/reeper316099/pathogenexplorer/internal/cache"
 	"github.com/reeper316099/pathogenexplorer/internal/diag"
 	"github.com/reeper316099/pathogenexplorer/internal/fetch"
@@ -77,6 +79,9 @@ func get(ctx context.Context, u string) ([]byte, error) {
 
 // main builds each profile live and runs the independent checks.
 func main() {
+	// -builtin checks the data that ships with the app instead of a fresh live build.
+	shipped := flag.Bool("builtin", false, "check data/builtin.json.gz instead of building live")
+	flag.Parse()
 	pol := netlayer.DefaultPolicies()
 	pol["eutils.ncbi.nlm.nih.gov"] = netlayer.HostPolicy{RequestsPerSecond: 2, Burst: 1, MaxBodyBytes: 8 << 20, Timeout: 60 * time.Second}
 	pol["www.wikidata.org"] = netlayer.HostPolicy{RequestsPerSecond: 0.5, Burst: 1, MaxBodyBytes: 8 << 20, Timeout: 60 * time.Second}
@@ -102,13 +107,31 @@ func main() {
 	}
 	b := profile.NewBuilder(fetch.New(nc, c), diag.New(""), sd)
 	ctx := context.Background()
+	var pack *builtin.Pack
+	what := "live build"
+	if *shipped {
+		packed, err := os.ReadFile(filepath.Join("data", "builtin.json.gz"))
+		if err != nil {
+			log.Fatal(err)
+		}
+		if pack, err = builtin.Load(packed); err != nil {
+			log.Fatal(err)
+		}
+		what = "built-in data gathered " + pack.GatheredAt()
+	}
 	for _, s := range organisms {
 		id, err := model.ParseTaxonID(s)
 		if err != nil {
 			log.Fatal(err)
 		}
-		p, err := b.Build(ctx, id)
-		if err != nil {
+		var p model.PathogenProfile
+		if pack != nil {
+			var ok bool
+			if p, ok = pack.Profile(id); !ok {
+				fmt.Fprintf(os.Stderr, "%s is not built in; skipped\n", s)
+				continue
+			}
+		} else if p, err = b.Build(ctx, id); err != nil {
 			log.Fatalf("build %s: %v", s, err)
 		}
 		org := p.ScientificName.Value
@@ -116,7 +139,7 @@ func main() {
 		checkGenome(ctx, org, p)
 		checkWikidata(ctx, org, p)
 	}
-	fmt.Printf("Spot-check run %s (LIVE network)\n\n", time.Now().Format(time.RFC3339))
+	fmt.Printf("Spot-check run %s (%s vs LIVE independent sources)\n\n", time.Now().Format(time.RFC3339), what)
 	fmt.Println("| Organism | Field | App value | Independent value | Independent source |")
 	fmt.Println("|---|---|---|---|---|")
 	for _, r := range rows {

@@ -6,10 +6,12 @@ import type {
   Browse,
   TreeNode,
   Comparison,
+  CurrentData,
   Dashboard,
   Group,
   Library,
   LibraryOp,
+  LiveResult,
   MenuCommand,
   NetRetryEvent,
   NetStatus,
@@ -61,6 +63,10 @@ export interface Backend {
   toggleFavorite(taxonId: number): Promise<Result<boolean>>;
   /** The home dashboard: saved organisms with sizes, and folders. */
   getDashboard(): Promise<Result<Dashboard>>;
+  /** The Current data tab's cards (no network). */
+  getCurrentData(taxonId: number): Promise<Result<CurrentData>>;
+  /** Asks one source for its current data; never changes the built-in data. */
+  checkSource(taxonId: number, source: string): Cancellable<LiveResult>;
   /** Applies one folder or organism change; resolves to the updated dashboard. */
   editLibrary(op: LibraryOp): Promise<Result<Dashboard>>;
   /** Downloads a saved organism's data again (saved copies are kept if the network fails). */

@@ -136,6 +136,7 @@ export type Coverage = z.infer<typeof CoverageSchema>;
 
 /** The whole profile (mirrors model.PathogenProfile). */
 export const ProfileSchema = z.object({
+  builtIn: z.object({ gatheredAt: z.string() }).nullish(),
   taxonId: TaxonIdSchema,
   rank: z.string(),
   scientificName: SourcedString,
@@ -328,6 +329,7 @@ export const DashboardItemSchema = LibraryItemSchema.extend({
   entries: count,
   dataFrom: z.string(),
   outOfDate: z.boolean(),
+  builtIn: z.boolean(),
 });
 export type DashboardItem = z.infer<typeof DashboardItemSchema>;
 
@@ -385,6 +387,8 @@ export const AppInfoSchema = z.object({
   apiHosts: list(z.string()),
   seedCount: z.number().int().nonnegative(),
   seedBuiltAt: z.string(),
+  builtInCount: z.number().int().nonnegative(),
+  builtInAt: z.string(),
 });
 export type AppInfo = z.infer<typeof AppInfoSchema>;
 
@@ -423,3 +427,31 @@ export const MenuCommandSchema = z.enum([
   "cache-clear-failed",
 ]);
 export type MenuCommand = z.infer<typeof MenuCommandSchema>;
+
+/** One side-by-side comparison from AppService.CheckSource. */
+export const LiveResultSchema = z.object({
+  source: z.string(),
+  checkedAt: z.string(),
+  status: z.enum(["same", "differs", "failed"]),
+  message: z.string(),
+  fields: list(
+    z.object({ label: z.string(), builtIn: list(z.string()), live: list(z.string()), differs: z.boolean() }),
+  ),
+});
+export type LiveResult = z.infer<typeof LiveResultSchema>;
+
+/** AppService.GetCurrentData. */
+export const CurrentDataSchema = z.object({
+  builtIn: z.boolean(),
+  gatheredAt: z.string(),
+  cards: list(
+    z.object({
+      source: z.object({ key: z.string(), label: z.string(), host: z.string(), needs: z.string() }),
+      applicable: z.boolean(),
+      reason: z.string(),
+      last: LiveResultSchema.nullish(),
+    }),
+  ),
+});
+export type CurrentData = z.infer<typeof CurrentDataSchema>;
+export type CurrentCard = CurrentData["cards"][number];

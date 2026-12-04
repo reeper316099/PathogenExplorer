@@ -101,6 +101,12 @@ type wireText struct {
 	Value string `json:"_value"`
 }
 
+// otherNIHSite reports whether href is an https page on a nih.gov host.
+func otherNIHSite(href string) bool {
+	u, err := url.Parse(href)
+	return err == nil && u.Scheme == "https" && strings.HasSuffix(u.Hostname(), ".nih.gov")
+}
+
 // Parse decodes the Connect JSON feed and extracts safe text from each entry.
 func Parse(log *diag.Logger, u string, body []byte) ([]Topic, error) {
 	var w struct {
@@ -122,8 +128,17 @@ func Parse(log *diag.Logger, u string, body []byte) ([]Topic, error) {
 	}
 	var out []Topic
 	for _, e := range w.Feed.Entry {
-		if e.Title.Value == "" || len(e.Link) == 0 || !strings.HasPrefix(e.Link[0].Href, "https://medlineplus.gov/") {
-			return nil, sources.Drift(log, SourceKey, u, "entry without title or medlineplus.gov link")
+		if e.Title.Value == "" || len(e.Link) == 0 {
+			return nil, sources.Drift(log, SourceKey, u, "entry without title or link")
+		}
+		// Connect also lists related pages on other NIH sites (e.g. niddk.nih.gov). Those are not
+		// MedlinePlus content, so they are left out and the MedlinePlus entries are still used.
+		// A link anywhere else means the response is not what we think it is.
+		if !strings.HasPrefix(e.Link[0].Href, "https://medlineplus.gov/") {
+			if otherNIHSite(e.Link[0].Href) {
+				continue
+			}
+			return nil, sources.Drift(log, SourceKey, u, "entry linking outside medlineplus.gov and nih.gov")
 		}
 		secs, err := Sections(e.Summary.Value)
 		if err != nil {

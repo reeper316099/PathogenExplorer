@@ -12,6 +12,9 @@ const scenario = (params.get("scenario") ?? "normal") as Scenario;
 const backend = new FixtureBackend(scenario);
 if (params.get("theme") === "dark") backend.theme = "dark";
 // ?saved=562,1280 starts with those organisms already saved (dashboard tests and screenshots).
+// ?builtin=562,5833 treats those organisms as built in.
+for (const x of (params.get("builtin") ?? "").split(","))
+  if (/^[0-9]{1,10}$/.test(x)) backend.builtIn.add(Number(x));
 const saved = (params.get("saved") ?? "").split(",").filter((x) => /^[0-9]{1,10}$/.test(x));
 backend.seedSaved(saved.map(Number));
 const root = document.getElementById("app");

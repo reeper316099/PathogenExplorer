@@ -88,8 +88,8 @@ func apiKind(err error) string {
 }
 
 func TestBoundMethodsAreExactlyTheDocumentedOnes(t *testing.T) {
-	want := []string{"AppInfo", "Browse", "ClearCache", "Compare", "EditLibrary", "ExportComparisonCSV", "ExportProfileJSON",
-		"GetCitation", "GetDashboard", "GetLibrary", "GetProfile", "GetSettings", "GetTree", "NetStatus", "OpenExternal",
+	want := []string{"AppInfo", "Browse", "CheckSource", "ClearCache", "Compare", "EditLibrary", "ExportComparisonCSV", "ExportProfileJSON",
+		"GetCitation", "GetCurrentData", "GetDashboard", "GetLibrary", "GetProfile", "GetSettings", "GetTree", "NetStatus", "OpenExternal",
 		"PrintProfile", "RefreshOrganism", "Search", "SetOfflineMode", "SetTheme", "ToggleFavorite"}
 	typ := reflect.TypeFor[*AppService]()
 	var got []string

@@ -18,7 +18,15 @@ export default defineConfig({
     colorScheme: "light",
   },
   projects: [
-    { name: "chromium", use: { ...devices["Desktop Chrome"], viewport: { width: 1280, height: 820 } } },
+    {
+      name: "chromium",
+      use: {
+        ...devices["Desktop Chrome"],
+        viewport: { width: 1280, height: 820 },
+        // PW_CHANNEL=chrome uses an installed Google Chrome instead of Playwright's own browser.
+        ...(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {}),
+      },
+    },
   ],
   webServer: {
     command: `npx vite --port ${String(PORT)} --strictPort`,

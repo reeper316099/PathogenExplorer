@@ -38,6 +38,9 @@ are used under the providers' own licences and terms:
   - BacDive (DSMZ): CC BY 4.0
   - CDC and WHO: linked to only; none of their content is redistributed
 
+The app also ships a gathered copy of this data (data/builtin.json.gz); every
+value in it keeps its source and licence.
+
 The bundled seed list (data/seed-pathogens.json) is derived from public WHO and
 CDC lists and NCBI Taxonomy; see data/NOTICE.md for sources and citations.
 Full details: DATA-SOURCES.md.

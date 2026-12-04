@@ -94,6 +94,14 @@ export function aboutView(backend: Backend): HTMLElement {
         el("dd", {}, v.platform),
         el("dt", {}, "Built with"),
         el("dd", {}, v.goVersion),
+        el("dt", {}, "Built-in data"),
+        el(
+          "dd",
+          {},
+          v.builtInCount
+            ? `${String(v.builtInCount)} organisms, gathered ${v.builtInAt.slice(0, 10)}`
+            : "None",
+        ),
         el("dt", {}, "Curated seed list"),
         el("dd", {}, `${String(v.seedCount)} organisms, generated ${v.seedBuiltAt}`),
         el("dt", {}, "Hosts contacted"),

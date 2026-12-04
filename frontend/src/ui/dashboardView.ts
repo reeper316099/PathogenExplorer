@@ -287,12 +287,20 @@ export class DashboardView {
     open.addEventListener("click", () => {
       navigate({ name: "taxon", id: it.taxonId, tab: "overview" });
     });
-    const size = it.entries
-      ? `${formatBytes(it.bytes)}${it.sharedBytes ? ` (${formatBytes(it.sharedBytes)} shared with other organisms)` : ""}`
-      : "Not saved offline — opens from the internet";
-    const refresh = el("button", { type: "button", class: "button small" }, "Refresh");
+    const size = it.builtIn
+      ? `Built into the app${it.entries ? ` (+ ${formatBytes(it.bytes)} from checks)` : ""}`
+      : it.entries
+        ? `${formatBytes(it.bytes)}${it.sharedBytes ? ` (${formatBytes(it.sharedBytes)} shared with other organisms)` : ""}`
+        : "Not saved offline — opens from the internet";
+    // Built-in data never changes, so its button opens the Current data tab instead of Refresh.
+    const refresh = el(
+      "button",
+      { type: "button", class: "button small" },
+      it.builtIn ? "Current data" : "Refresh",
+    );
     refresh.addEventListener("click", () => {
-      this.refresh(it, refresh);
+      if (it.builtIn) navigate({ name: "taxon", id: it.taxonId, tab: "current" });
+      else this.refresh(it, refresh);
     });
     const card = el(
       "article",
@@ -337,7 +345,11 @@ export class DashboardView {
           el("span", { class: "muted" }, ` · opened ${relativeAge(it.viewedAt)}`),
         ),
         el("dt", {}, "Data from"),
-        el("dd", {}, it.dataFrom ? relativeAge(it.dataFrom) : "—"),
+        el(
+          "dd",
+          {},
+          it.builtIn ? `Built in, ${formatDate(it.dataFrom)}` : it.dataFrom ? relativeAge(it.dataFrom) : "—",
+        ),
         el("dt", {}, "Coverage"),
         el("dd", {}, coverageText(it)),
         el("dt", {}, "Size"),

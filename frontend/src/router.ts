@@ -3,7 +3,7 @@
 import type { Group } from "./api/schemas";
 
 /** Profile tabs. */
-export const TABS = ["overview", "genome", "biology", "disease", "treatment"] as const;
+export const TABS = ["overview", "genome", "biology", "disease", "treatment", "current"] as const;
 export type Tab = (typeof TABS)[number];
 
 /** Browse tabs. */

@@ -78,6 +78,17 @@ For each organism: search it, open the profile, and check:
 - [ ] Quit and reopen the app: folders and saved organisms are still there
 - [ ] Upgrading from 0.1.x: your old recents and favorites appear on the dashboard
 
+## 3c. Built-in data and Current data (about 10 min)
+
+- [ ] Turn Wi-Fi **off**, then open *E. coli*, *P. falciparum* and SARS-CoV-2: every tab loads, with
+      "Built-in data, gathered …" at the top
+- [ ] About shows how many organisms are built in and when they were gathered
+- [ ] **Current data** tab: nothing is checked until you press a button. Offline, a check says it
+      could not check
+- [ ] Turn Wi-Fi on; **Check all sources**: each card says same or differs, and the other tabs are
+      unchanged
+- [ ] Search an organism that is **not** on the curated list: it still loads from the internet
+
 ## 4. Per-OS rendering
 
 - [ ] Fonts, colors, scrollbars and the header gradient look reasonable. Small differences from the

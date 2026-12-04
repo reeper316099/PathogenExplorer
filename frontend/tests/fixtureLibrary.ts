@@ -40,6 +40,7 @@ export class FixtureLibrary {
       entries: 9,
       dataFrom: old?.dataFrom ?? at,
       outOfDate: old?.outOfDate ?? false,
+      builtIn: false,
     };
     this.items = [item, ...this.items.filter((i) => i.taxonId !== p.taxonId)];
   }

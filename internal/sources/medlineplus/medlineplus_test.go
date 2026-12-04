@@ -78,3 +78,18 @@ func TestConnectURLRejectsMalformedCodes(t *testing.T) {
 		}
 	}
 }
+
+// TestParseKeepsMedlinePlusEntriesAndSkipsOtherSites mirrors a real response (ICD-10-CM A05.1):
+// a related page on another NIH site must not make the whole answer count as broken.
+func TestParseKeepsMedlinePlusEntriesAndSkipsOtherSites(t *testing.T) {
+	body := []byte(`{"feed":{"entry":[
+	 {"title":{"_value":"Botulism"},"link":[{"href":"https://medlineplus.gov/botulism.html"}],"summary":{"_value":"<p>Botulism is an illness.</p>"}},
+	 {"title":{"_value":"Food Poisoning"},"link":[{"href":"https://www.niddk.nih.gov/health-information/x"}],"summary":{"_value":"<p>Other site.</p>"}}]}}`)
+	topics, err := Parse(nil, "https://connect.medlineplus.gov/service?x", body)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(topics) != 1 || topics[0].Title != "Botulism" {
+		t.Fatalf("topics = %+v", topics)
+	}
+}

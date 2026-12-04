@@ -38,6 +38,7 @@ const shots: {
   action?: (p: Page) => Promise<void>;
 }[] = [
   { name: "01-home", hash: "#/", ready: ".welcome" },
+  { name: "23-current-data", hash: "#/taxon/5833/current", query: "builtin=5833", ready: ".source-card" },
   { name: "20-dashboard", hash: "#/", query: SAVED, ready: ".item-card", action: organize },
   {
     name: "21-dashboard-folder",

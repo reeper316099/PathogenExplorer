@@ -7,3 +7,8 @@ import _ "embed"
 //
 //go:embed data/seed-pathogens.json
 var seedJSON []byte
+
+// builtinData is the gathered profiles of the curated organisms (tools/builddata).
+//
+//go:embed data/builtin.json.gz
+var builtinData []byte

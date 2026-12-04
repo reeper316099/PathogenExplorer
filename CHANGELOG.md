@@ -2,6 +2,30 @@
 
 All notable changes to PathogenExplorer. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.0]
+
+### What's new
+
+- **The data ships with the app.** Profiles for the curated organisms were gathered from the five
+  sources and built in. They open instantly, work offline from the very first launch, and can't be
+  rate limited. Each one says when its data was gathered, and it never changes by itself.
+- **Current data tab.** A sixth tab with one card per source. Press **Check now** on the ones you
+  care about (or **Check all sources**) to see what that source says today, side by side with the
+  built-in values. Nothing is fetched until you ask, and **the built-in data is never overwritten**.
+  If a source can't be reached, the card says so; it never reports that data was removed.
+- **Search works offline** for built-in organisms.
+
+### Fixes
+
+- **MedlinePlus pages were lost for some diseases** (for example botulism and pink eye). When
+  MedlinePlus also listed a related page on another NIH site, the app rejected the whole answer.
+
+### Good to know
+
+- Built-in data ages. New gathers arrive with new versions of the app.
+- Organisms outside the built-in set are looked up live, as before.
+- Dashboard cards for built-in organisms offer **Current data** instead of Refresh.
+
 ## [0.2.0]
 
 ### What's new

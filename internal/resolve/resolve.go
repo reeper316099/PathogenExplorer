@@ -76,7 +76,19 @@ type Taxonomy interface {
 type Resolver struct {
 	tax  Taxonomy
 	seed *seed.Seed
+	// builtIn reports whether an organism's data ships with the app (nil = none).
+	builtIn func(model.TaxonID) bool
 }
+
+// Offline makes searches for built-in organisms work without any network request: an exact match
+// on one (by ID, name, synonym or common name) is answered from the curated list alone.
+func (r *Resolver) Offline(builtIn func(model.TaxonID) bool) *Resolver {
+	r.builtIn = builtIn
+	return r
+}
+
+// has reports whether id is built in.
+func (r *Resolver) has(id model.TaxonID) bool { return r.builtIn != nil && r.builtIn(id) }
 
 // New creates a resolver.
 func New(tax Taxonomy, s *seed.Seed) *Resolver { return &Resolver{tax: tax, seed: s} }
@@ -109,9 +121,18 @@ func (r *Resolver) Resolve(ctx context.Context, query string, group model.Group)
 		res.Candidates = append(res.Candidates, c)
 	}
 
+	for _, c := range res.Candidates {
+		if c.Exact && r.has(c.TaxonID) {
+			return finish(res, q), nil // the user named a built-in organism: nothing to ask NCBI
+		}
+	}
+
 	// NCBI exact lookup catches names not in the seed (and renamed organisms).
 	taxa, _, err := r.tax.ByName(ctx, q)
 	if err != nil {
+		if len(res.Candidates) > 0 && ctx.Err() == nil {
+			return unreachable(res, q), nil
+		}
 		return Result{}, fmt.Errorf("resolve: NCBI name lookup: %w", err)
 	}
 	for _, t := range taxa {
@@ -138,6 +159,9 @@ func (r *Resolver) Resolve(ctx context.Context, query string, group model.Group)
 	// Prefix suggestions from all of NCBI, kept in their own group and never exact.
 	sugg, _, err := r.tax.Suggest(ctx, q)
 	if err != nil {
+		if len(res.Candidates) > 0 && ctx.Err() == nil {
+			return unreachable(res, q), nil
+		}
 		return Result{}, fmt.Errorf("resolve: NCBI suggest: %w", err)
 	}
 	added := 0
@@ -154,6 +178,18 @@ func (r *Resolver) Resolve(ctx context.Context, query string, group model.Group)
 		added++
 	}
 
+	return finish(res, q), nil
+}
+
+// unreachable returns what the curated list alone found, saying that NCBI was not asked.
+func unreachable(res Result, q string) Result {
+	res = finish(res, q)
+	res.Message = "NCBI could not be reached, so only organisms on the built-in list are shown."
+	return res
+}
+
+// finish decides whether the candidates are unique, ambiguous or none.
+func finish(res Result, q string) Result {
 	exact := 0
 	for _, c := range res.Candidates {
 		if c.Exact {
@@ -170,11 +206,15 @@ func (r *Resolver) Resolve(ctx context.Context, query string, group model.Group)
 		res.Kind = KindNone
 		res.Message = fmt.Sprintf("No organism found for “%s”. Try a scientific name, a common name, or an NCBI taxon ID.", q)
 	}
-	return res, nil
+	return res
 }
 
 // byID handles numeric queries, reporting merges and missing IDs explicitly.
 func (r *Resolver) byID(ctx context.Context, q string, id model.TaxonID) (Result, error) {
+	if e, ok := r.seed.ByID(id); ok && r.has(id) {
+		return Result{Query: q, Kind: KindUnique, Candidates: []Candidate{{TaxonID: id, Name: e.ScientificName, Rank: e.Rank, Group: e.Group,
+			Lists: len(e.Lists), Origin: OriginCurated, Exact: true, Why: "NCBI taxon ID"}}}, nil
+	}
 	lr, err := r.tax.ByID(ctx, id)
 	if err != nil {
 		return Result{}, fmt.Errorf("resolve: NCBI ID lookup: %w", err)

@@ -179,6 +179,8 @@ type TaxonNote struct {
 // PathogenProfile is everything the profile page shows. Lists are never nil (empty = "not
 // available"), so the frontend never has to distinguish null from [].
 type PathogenProfile struct {
+	// BuiltIn is set when this is the data that shipped with the app (nil = fetched live).
+	BuiltIn        *BuiltInInfo          `json:"builtIn,omitempty"`
 	TaxonID        TaxonID               `json:"taxonId"`
 	Rank           string                `json:"rank"` // NCBI rank, or "no rank"
 	ScientificName Sourced[string]       `json:"scientificName"`
@@ -204,6 +206,11 @@ type PathogenProfile struct {
 	Sources        []Provenance          `json:"sources"` // de-duplicated list for the sources drawer
 	// Errors lists sections that could not be loaded (each panel shows its own retry button).
 	Errors []SectionError `json:"errors"`
+}
+
+// BuiltInInfo says when shipped data was gathered.
+type BuiltInInfo struct {
+	GatheredAt string `json:"gatheredAt"`
 }
 
 // SectionError says one section failed to load and why, so the rest of the profile still shows.

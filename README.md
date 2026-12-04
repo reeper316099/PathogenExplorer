@@ -18,6 +18,7 @@ available".
 | ![Search with a choice for "yeast"](docs/screenshots/02-search-yeast-light.png) | ![Genome tab for SARS-CoV-2](docs/screenshots/05-sarscov2-genome-dark.png) |
 | ![Sources drawer](docs/screenshots/09-sources-drawer-light.png) | ![Lineage tree](docs/screenshots/17-lineage-tree-dark.png) |
 | ![My organisms dashboard with folders](docs/screenshots/20-dashboard-light.png) | ![Inside a folder](docs/screenshots/21-dashboard-folder-dark.png) |
+| ![Current data tab](docs/screenshots/23-current-data-light.png) | ![E. coli genome](docs/screenshots/04-ecoli-genome-dark.png) |
 
 All screenshots, in light and dark: [docs/screenshots](docs/screenshots).
 
@@ -45,7 +46,11 @@ Full steps, checksums and Linux notes: [docs/INSTALL.md](docs/INSTALL.md).
   - Tolerates typos ("staphylococus") and maps renamed organisms to their current names
     (*Clostridium difficile* → *Clostridioides difficile*).
   - Each result says why it matched. A vague term like "yeast" gives you a choice, never a guess.
-- **Profiles with five tabs.**
+- **Built-in data.** Profiles for the curated organisms ship inside the app: instant, offline from
+  the first launch, dated, and never changed by itself.
+- **Current data tab.** Ask one source at a time what it says today and compare it with what
+  shipped. Live results never overwrite the built-in data.
+- **Profiles with five data tabs.**
   - **Overview:** names, lineage, rank, summary, curated lists.
   - **Biology:** Gram stain, shape, motility, size.
   - **Genome:** every reference assembly, its size and GC%.
@@ -76,11 +81,12 @@ Full steps, checksums and Linux notes: [docs/INSTALL.md](docs/INSTALL.md).
  │  TypeScript UI  ·  strict CSP: loads nothing from the internet  ·  zod checks every   │
  │  reply from Go                                                                        │
  └───────────────────────────────────────┬──────────────────────────────────────────────┘
-                                         │  21 bound Go methods (typed, generated bindings)
+                                         │  23 bound Go methods (typed, generated bindings)
  ┌───────────────────────────────────────▼──────────────────────────────────────────────┐
  │  Go back end                                                                          │
  │   resolve:  whatever you typed ─► one NCBI taxon ID (handles renames, merges, typos)  │
- │   profile:  ask each source for that ID ─► merge with provenance                      │
+ │   built-in: curated organisms are answered from data shipped in the app (no network)  │
+ │   profile:  otherwise ask each source for that ID ─► merge with provenance                      │
  │             (no silent winners, conflicts kept, genus-level data labeled,             │
  │              coverage counted)                                                        │
  │   fetch:    disk cache (200 MB, SHA-256 checked, TTL per source, stale if offline)    │
@@ -131,9 +137,10 @@ More detail:
 | Check | Result |
 |---|---|
 | Fact spot-check against **independent** sources (NCBI E-utilities, the Wikidata entity API, G+C counted from the genome files), 11 organisms across 5 groups | **88 comparisons, 0 mismatches** (3 issues found on the first run, all fixed) |
+| Built-in data vs independent sources (0.3.0), 8 organisms | **64 comparisons, 0 mismatches** |
 | Live smoke test, 18 organisms + merged and deleted IDs | **All PASS**, 0 schema-drift entries |
-| Go tests with the race detector | 21 packages pass; **86.4%** of `internal/` covered, counting every test (`-coverpkg=./internal/...`). Some packages are mostly tested from others: `merge` is 80.6% from its own unit tests and 98.1% with the profile integration tests; `resolve` is tested only through search and app tests |
-| Frontend | Vitest **79/79**; Playwright **23/23** UI flows (incl. the dashboard and drag and drop) plus **44** light/dark screenshots and the print layout |
+| Go tests with the race detector | 22 packages pass; **86.4%** (measured at 0.2.0) of `internal/` covered, counting every test (`-coverpkg=./internal/...`). Some packages are mostly tested from others: `merge` is 80.6% from its own unit tests and 98.1% with the profile integration tests; `resolve` is tested only through search and app tests |
+| Frontend | Vitest **79/79**; Playwright **71/71** (UI flows incl. dashboard, drag and drop and Current data; light/dark screenshots; print layout) |
 | CI on Ubuntu 24.04, Windows Server 2025, macOS 15 | Lint, tests and builds pass on all three |
 | First profile load, empty cache (live) | 3.2–5.6 s (set by polite rate limits) |
 | Same profile from cache | 20–91 ms |
@@ -188,7 +195,7 @@ through [docs/MANUAL-CHECKLIST.md](docs/MANUAL-CHECKLIST.md).
 
 - The web view has a **strict content security policy**: no remote scripts, styles, images or
   connections.
-- Go exposes exactly **21 methods** to the UI (a test enforces the list), and validates every
+- Go exposes exactly **23 methods** to the UI (a test enforces the list), and validates every
   argument.
 - Network access is limited to an **allowlist of 5 HTTPS hosts**, with size caps and safe redirects.
   External links open in your browser only if they're on a separate link allowlist.
@@ -209,6 +216,8 @@ Full details: [docs/SECURITY.md](docs/SECURITY.md).
 - **The app window has only been tested by hand on macOS (Apple Silicon).** Windows and Linux are
   verified by CI only. Each OS renders the UI with its own web engine, so small visual differences
   are possible.
+- **Not every well-known organism is built in.** SARS-CoV-2, HSV-1 and *Toxoplasma gondii* are not on the curated list, so they load from the internet.
+- **Many virus entries are sparse,** because the list names the virus species while Wikidata files information under the virus below it.
 - **The installers are unsigned.**
 - **A first load takes a few seconds** because the app stays well under each source's rate limit.
 

@@ -12,9 +12,11 @@ import {
   ProfileSchema,
   type Comparison,
   SearchResultSchema,
+  type CurrentData,
   type Dashboard,
   type Library,
   type LibraryOp,
+  type LiveResult,
   type MenuCommand,
   type NetRetryEvent,
   type NetStatus,
@@ -32,6 +34,26 @@ import searchesJSON from "./data/searches.json";
 
 /** Scenario switches behavior for UI tests. */
 export type Scenario = "normal" | "offline" | "ratelimited" | "genome-error" | "slow";
+
+const BUILT_IN_AT = "2026-12-03T00:00:00Z";
+const SOURCE_CARDS = [
+  { key: "ncbiTaxonomy", label: "NCBI taxonomy: names and lineage", host: "api.ncbi.nlm.nih.gov", needs: "" },
+  { key: "ncbiGenome", label: "NCBI genome assemblies", host: "api.ncbi.nlm.nih.gov", needs: "" },
+  {
+    key: "wikidata",
+    label: "Wikidata: diseases, hosts, spread, vaccines",
+    host: "query.wikidata.org",
+    needs: "",
+  },
+  { key: "wikipedia", label: "Wikipedia summary", host: "en.wikipedia.org", needs: "Asks Wikidata first." },
+  {
+    key: "medlineplus",
+    label: "MedlinePlus patient pages and treatment",
+    host: "connect.medlineplus.gov",
+    needs: "",
+  },
+  { key: "bacdive", label: "BacDive: Gram stain, shape, motility", host: "api.bacdive.dsmz.de", needs: "" },
+];
 
 /** loadProfiles validates every exported profile with the production schema. */
 export function loadProfiles(): Map<number, Profile> {
@@ -70,6 +92,11 @@ export class FixtureBackend implements Backend {
   private readonly viewed = new Set<number>();
   /** Saved organisms and folders (same rules as Go's library). */
   readonly library = new FixtureLibrary();
+  /** Profiles treated as built in (empty = everything is "live", as before). */
+  readonly builtIn = new Set<number>();
+  /** Source checks that were asked for, and their remembered results. */
+  readonly checked: string[] = [];
+  private readonly checks = new Map<string, LiveResult>();
   /** now is the clock used for "saved" times; tests may replace it. */
   now = (): Date => new Date();
   private failedOnce = new Set<string>();
@@ -166,6 +193,7 @@ export class FixtureBackend implements Backend {
       }
       this.viewed.add(p.taxonId);
       this.remember(p);
+      if (this.builtIn.has(p.taxonId)) return ok({ ...p, builtIn: { gatheredAt: BUILT_IN_AT } });
       if (this.scenario === "genome-error" && !this.failedOnce.has(`g-${String(taxonId)}`)) {
         this.failedOnce.add(`g-${String(taxonId)}`);
         return ok({
@@ -252,7 +280,65 @@ export class FixtureBackend implements Backend {
   }
 
   getDashboard(): Promise<Result<Dashboard>> {
-    return Promise.resolve(ok(this.library.dashboard()));
+    const d = this.library.dashboard();
+    for (const it of d.items)
+      if (this.builtIn.has(it.taxonId))
+        Object.assign(it, { builtIn: true, bytes: 0, entries: 0, outOfDate: false, dataFrom: BUILT_IN_AT });
+    return Promise.resolve(ok(d));
+  }
+
+  getCurrentData(taxonId: number): Promise<Result<CurrentData>> {
+    if (!this.builtIn.has(taxonId)) return Promise.resolve(ok({ builtIn: false, gatheredAt: "", cards: [] }));
+    const bacterium = this.profiles.get(taxonId)?.group === "bacteria";
+    const cards = SOURCE_CARDS.map((source) => {
+      const applicable = source.key !== "bacdive" || bacterium;
+      return {
+        source,
+        applicable,
+        reason: applicable ? "" : "BacDive only covers bacterial species.",
+        last: this.checks.get(`${String(taxonId)}:${source.key}`),
+      };
+    });
+    return Promise.resolve(ok({ builtIn: true, gatheredAt: BUILT_IN_AT, cards }));
+  }
+
+  checkSource(taxonId: number, source: string): Cancellable<LiveResult> {
+    return this.delayed(() => {
+      this.checked.push(source);
+      const base = {
+        source,
+        checkedAt: this.now()
+          .toISOString()
+          .replace(/\.\d+Z$/, "Z"),
+        message: "",
+        fields: [],
+      };
+      let r: LiveResult;
+      if (this.scenario === "offline")
+        r = { ...base, status: "failed", message: "Could not reach the source. Are you offline?" };
+      else if (source === "wikidata")
+        r = {
+          ...base,
+          status: "differs",
+          fields: [
+            {
+              label: "Hosts",
+              builtIn: ["Homo sapiens"],
+              live: ["Homo sapiens", "Bos taurus"],
+              differs: true,
+            },
+            { label: "Diseases", builtIn: ["malaria"], live: ["malaria"], differs: false },
+          ],
+        };
+      else
+        r = {
+          ...base,
+          status: "same",
+          fields: [{ label: "Rank", builtIn: ["species"], live: ["species"], differs: false }],
+        };
+      this.checks.set(`${String(taxonId)}:${source}`, r);
+      return ok(r);
+    });
   }
 
   editLibrary(op: LibraryOp): Promise<Result<Dashboard>> {
@@ -284,6 +370,8 @@ export class FixtureBackend implements Backend {
         platform: "browser/test",
         seedCount: 145,
         seedBuiltAt: "2026-12-01",
+        builtInCount: this.builtIn.size,
+        builtInAt: this.builtIn.size ? BUILT_IN_AT : "",
         apiHosts: [
           "api.ncbi.nlm.nih.gov",
           "query.wikidata.org",

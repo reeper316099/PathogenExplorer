@@ -14,13 +14,16 @@ import (
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/events"
 
+	"github.com/reeper316099/pathogenexplorer/internal/builtin"
 	"github.com/reeper316099/pathogenexplorer/internal/cache"
 	"github.com/reeper316099/pathogenexplorer/internal/diag"
 	"github.com/reeper316099/pathogenexplorer/internal/fetch"
 	"github.com/reeper316099/pathogenexplorer/internal/library"
+	"github.com/reeper316099/pathogenexplorer/internal/livecheck"
 	"github.com/reeper316099/pathogenexplorer/internal/netlayer"
 	"github.com/reeper316099/pathogenexplorer/internal/opener"
 	"github.com/reeper316099/pathogenexplorer/internal/profile"
+	"github.com/reeper316099/pathogenexplorer/internal/resolve"
 	"github.com/reeper316099/pathogenexplorer/internal/seed"
 	"github.com/reeper316099/pathogenexplorer/internal/settings"
 	"github.com/reeper316099/pathogenexplorer/internal/version"
@@ -106,6 +109,15 @@ func main() {
 	}
 	builder := profile.NewBuilder(fetcher, diag.New(diagPath), sd)
 
+	pack, err := builtin.Load(builtinData)
+	if err != nil {
+		log.Fatalf("built-in data is invalid: %v", err)
+	}
+	checksDir, err := livecheck.DefaultDir()
+	if err != nil {
+		log.Fatal(err)
+	}
+
 	app = application.New(application.Options{
 		Name:        version.Name,
 		Description: "Educational desktop reference for infectious organisms",
@@ -130,6 +142,8 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
+	svc.pack, svc.checks = pack, livecheck.NewStore(checksDir)
+	svc.resolver = resolve.New(builder.Tax, sd).Offline(pack.Has)
 	app.RegisterService(application.NewService(svc))
 
 	opts := windowOptions(store.Get().Window)
